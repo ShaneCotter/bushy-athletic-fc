@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T04:33:02.256Z",
+  "generatedAt": "2026-11-28T20:38:15.960Z",
   "upcomingFixtures": [
     {
       "id": 58307306,
@@ -703,15 +703,25 @@
         {
           "position": 2,
           "teamName": "Malahide United AFC",
-          "played": 10,
-          "won": 7,
+          "played": 11,
+          "won": 8,
           "drawn": 1,
           "lost": 2,
-          "points": 22,
+          "points": 25,
           "isTargetTeam": false
         },
         {
           "position": 3,
+          "teamName": "ParkCeltic Summerhill FC",
+          "played": 10,
+          "won": 5,
+          "drawn": 1,
+          "lost": 4,
+          "points": 16,
+          "isTargetTeam": false
+        },
+        {
+          "position": 4,
           "teamName": "Howth Celtic",
           "played": 8,
           "won": 4,
@@ -721,22 +731,12 @@
           "isTargetTeam": false
         },
         {
-          "position": 4,
-          "teamName": "ParkCeltic Summerhill FC",
-          "played": 9,
-          "won": 4,
-          "drawn": 1,
-          "lost": 4,
-          "points": 13,
-          "isTargetTeam": false
-        },
-        {
           "position": 5,
           "teamName": "York Road",
-          "played": 7,
+          "played": 8,
           "won": 4,
           "drawn": 1,
-          "lost": 2,
+          "lost": 3,
           "points": 13,
           "isTargetTeam": false
         },
@@ -763,10 +763,10 @@
         {
           "position": 8,
           "teamName": "Ely Woodlawn FC",
-          "played": 8,
+          "played": 9,
           "won": 3,
           "drawn": 1,
-          "lost": 4,
+          "lost": 5,
           "points": 10,
           "isTargetTeam": false
         },

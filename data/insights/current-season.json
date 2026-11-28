@@ -1,6 +1,6 @@
 {
   "note": "Extra Clubforce data for occasional team analysis. Not loaded by the public website.",
-  "generatedAt": "2026-11-28T04:33:02.258Z",
+  "generatedAt": "2026-11-28T20:38:15.961Z",
   "league": {
     "id": "51454018",
     "name": "AUL / UCFL Division 2A",
@@ -2409,8 +2409,8 @@
             "allowDetail": true
           }
         },
-        "played": 10,
-        "wins": 7,
+        "played": 11,
+        "wins": 8,
         "draws": 1,
         "losses": 2,
         "winsAET": 0,
@@ -2418,29 +2418,80 @@
         "lossesAP": 0,
         "goalsFor": 0,
         "goalsAgainst": 0,
-        "points": 22,
+        "points": 25,
         "negativePoints": 0,
         "position": 2,
         "highlight": false,
         "m1": {
+          "matchId": 52416839,
+          "result": "W"
+        },
+        "m2": {
           "matchId": 52416834,
           "result": "L"
         },
-        "m2": {
+        "m3": {
           "matchId": 52416826,
           "result": "W"
         },
-        "m3": {
+        "m4": {
           "matchId": 52416813,
           "result": "W"
         },
-        "m4": {
+        "m5": {
           "matchId": 52416800,
           "result": "W"
+        }
+      },
+      {
+        "team": {
+          "id": 84260,
+          "fifaId": "1464R2H",
+          "name": "ParkCeltic Summerhill UCFL Men",
+          "picture": "45769f62-5720-48fa-972e-592594045542",
+          "place": "Summerhill",
+          "allowDetail": true,
+          "parent": {
+            "id": 11621,
+            "fifaId": "1464R2H",
+            "name": "ParkCeltic Summerhill FC",
+            "picture": "45769f62-5720-48fa-972e-592594045542",
+            "place": "Summerhill",
+            "allowDetail": true
+          }
+        },
+        "played": 10,
+        "wins": 5,
+        "draws": 1,
+        "losses": 4,
+        "winsAET": 0,
+        "winsAP": 0,
+        "lossesAP": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "points": 16,
+        "negativePoints": 0,
+        "position": 3,
+        "highlight": false,
+        "m1": {
+          "matchId": 52416837,
+          "result": "W"
+        },
+        "m2": {
+          "matchId": 52416823,
+          "result": "L"
+        },
+        "m3": {
+          "matchId": 52416813,
+          "result": "L"
+        },
+        "m4": {
+          "matchId": 56392073,
+          "result": "L"
         },
         "m5": {
-          "matchId": 52416799,
-          "result": "L"
+          "matchId": 52416797,
+          "result": "W"
         }
       },
       {
@@ -2471,7 +2522,7 @@
         "goalsAgainst": 0,
         "points": 13,
         "negativePoints": 0,
-        "position": 3,
+        "position": 4,
         "highlight": false,
         "m1": {
           "matchId": 52416827,
@@ -2496,57 +2547,6 @@
       },
       {
         "team": {
-          "id": 84260,
-          "fifaId": "1464R2H",
-          "name": "ParkCeltic Summerhill UCFL Men",
-          "picture": "45769f62-5720-48fa-972e-592594045542",
-          "place": "Summerhill",
-          "allowDetail": true,
-          "parent": {
-            "id": 11621,
-            "fifaId": "1464R2H",
-            "name": "ParkCeltic Summerhill FC",
-            "picture": "45769f62-5720-48fa-972e-592594045542",
-            "place": "Summerhill",
-            "allowDetail": true
-          }
-        },
-        "played": 9,
-        "wins": 4,
-        "draws": 1,
-        "losses": 4,
-        "winsAET": 0,
-        "winsAP": 0,
-        "lossesAP": 0,
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "points": 13,
-        "negativePoints": 0,
-        "position": 4,
-        "highlight": false,
-        "m1": {
-          "matchId": 52416823,
-          "result": "L"
-        },
-        "m2": {
-          "matchId": 52416813,
-          "result": "L"
-        },
-        "m3": {
-          "matchId": 56392073,
-          "result": "L"
-        },
-        "m4": {
-          "matchId": 52416797,
-          "result": "W"
-        },
-        "m5": {
-          "matchId": 52416791,
-          "result": "W"
-        }
-      },
-      {
-        "team": {
           "id": 60831,
           "fifaId": "1463X8J",
           "name": "York Road FC",
@@ -2562,10 +2562,10 @@
             "allowDetail": true
           }
         },
-        "played": 7,
+        "played": 8,
         "wins": 4,
         "draws": 1,
-        "losses": 2,
+        "losses": 3,
         "winsAET": 0,
         "winsAP": 0,
         "lossesAP": 0,
@@ -2576,23 +2576,23 @@
         "position": 5,
         "highlight": false,
         "m1": {
-          "matchId": 52416826,
+          "matchId": 52416837,
           "result": "L"
         },
         "m2": {
+          "matchId": 52416826,
+          "result": "L"
+        },
+        "m3": {
           "matchId": 52416804,
           "result": "W"
         },
-        "m3": {
+        "m4": {
           "matchId": 52416795,
           "result": "L"
         },
-        "m4": {
-          "matchId": 52416793,
-          "result": "W"
-        },
         "m5": {
-          "matchId": 52416782,
+          "matchId": 52416793,
           "result": "W"
         }
       },
@@ -2715,10 +2715,10 @@
             "allowDetail": true
           }
         },
-        "played": 8,
+        "played": 9,
         "wins": 3,
         "draws": 1,
-        "losses": 4,
+        "losses": 5,
         "winsAET": 0,
         "winsAP": 0,
         "lossesAP": 0,
@@ -2729,23 +2729,23 @@
         "position": 8,
         "highlight": false,
         "m1": {
+          "matchId": 52416839,
+          "result": "L"
+        },
+        "m2": {
           "matchId": 52416828,
           "result": "W"
         },
-        "m2": {
+        "m3": {
           "matchId": 52416805,
           "result": "W"
         },
-        "m3": {
+        "m4": {
           "matchId": 52416795,
           "result": "W"
         },
-        "m4": {
-          "matchId": 52416792,
-          "result": "L"
-        },
         "m5": {
-          "matchId": 52416784,
+          "matchId": 52416792,
           "result": "L"
         }
       },
