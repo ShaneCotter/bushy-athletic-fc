@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T03:34:44.139Z",
+  "generatedAt": "2026-12-02T11:35:09.656Z",
   "upcomingFixtures": [
     {
       "id": 58307306,
@@ -9,6 +9,15 @@
       "round": "1/64F",
       "opponent": "St. Brendan's United",
       "isHome": false
+    },
+    {
+      "id": 52416848,
+      "competitionId": "51454018",
+      "competitionName": "AUL / UCFL Division 2A",
+      "date": "2026-12-12T11:00:00.000Z",
+      "round": "15",
+      "opponent": "York Road FC",
+      "isHome": true
     }
   ],
   "extraCompetitions": [
@@ -687,7 +696,17 @@
           ]
         }
       ],
-      "fixtures": [],
+      "fixtures": [
+        {
+          "id": 52416848,
+          "competitionId": "51454018",
+          "competitionName": "AUL / UCFL Division 2A",
+          "date": "2026-12-12T11:00:00.000Z",
+          "round": "15",
+          "opponent": "York Road FC",
+          "isHome": true
+        }
+      ],
       "displayName": "2026/27 League (Division 2A)",
       "standings": [
         {
@@ -712,22 +731,22 @@
         },
         {
           "position": 3,
+          "teamName": "Howth Celtic",
+          "played": 9,
+          "won": 5,
+          "drawn": 1,
+          "lost": 3,
+          "points": 16,
+          "isTargetTeam": false
+        },
+        {
+          "position": 4,
           "teamName": "ParkCeltic Summerhill FC",
           "played": 10,
           "won": 5,
           "drawn": 1,
           "lost": 4,
           "points": 16,
-          "isTargetTeam": false
-        },
-        {
-          "position": 4,
-          "teamName": "Howth Celtic",
-          "played": 8,
-          "won": 4,
-          "drawn": 1,
-          "lost": 3,
-          "points": 13,
           "isTargetTeam": false
         },
         {
@@ -793,10 +812,10 @@
         {
           "position": 11,
           "teamName": "Rathmines Roosters",
-          "played": 6,
+          "played": 7,
           "won": 1,
           "drawn": 0,
-          "lost": 5,
+          "lost": 6,
           "points": 3,
           "isTargetTeam": false
         },
