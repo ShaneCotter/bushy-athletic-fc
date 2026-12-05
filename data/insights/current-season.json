@@ -1,6 +1,6 @@
 {
   "note": "Extra Clubforce data for occasional team analysis. Not loaded by the public website.",
-  "generatedAt": "2026-12-04T21:22:51.947Z",
+  "generatedAt": "2026-12-05T04:04:49.000Z",
   "league": {
     "id": "51454018",
     "name": "AUL / UCFL Division 2A",
@@ -2960,7 +2960,25 @@
       "id": "52540339",
       "name": "Challenge Cup - Sponsored by PTSB",
       "players": [],
-      "matches": []
+      "matches": [
+        {
+          "matchId": 58307306,
+          "competitionId": 52540339,
+          "competitionName": "Challenge Cup - Sponsored by PTSB",
+          "date": "2026-12-05T12:00:00.000Z",
+          "round": "1/64F",
+          "homeTeam": "St. Brendan's United",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": null,
+          "awayGoals": null,
+          "teamSide": "away",
+          "events": [],
+          "lineup": {
+            "starters": [],
+            "substitutes": []
+          }
+        }
+      ]
     },
     {
       "id": "52131453",
