@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:04:48.999Z",
+  "generatedAt": "2026-12-05T20:58:52.374Z",
   "upcomingFixtures": [
     {
       "id": 52416848,
@@ -21,14 +21,171 @@
         "id": "52540339",
         "name": "Challenge Cup - Sponsored by PTSB",
         "active": true,
-        "players": {},
+        "players": {
+          "36024": {
+            "personId": 36024,
+            "name": "KEARNS Jamie",
+            "shortName": "KEARNS J.",
+            "shirtNumber": null,
+            "goals": 0,
+            "appearances": 0,
+            "minutes": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "assists": 0,
+            "displayName": "KEARNS J."
+          },
+          "46556": {
+            "personId": 46556,
+            "name": "DUFFY Ian",
+            "shortName": "DUFFY I.",
+            "shirtNumber": null,
+            "goals": 0,
+            "appearances": 0,
+            "minutes": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "assists": 0,
+            "displayName": "DUFFY I."
+          },
+          "249011": {
+            "personId": 249011,
+            "name": "CAREY Liam",
+            "shortName": "CAREY L.",
+            "shirtNumber": null,
+            "goals": 0,
+            "appearances": 0,
+            "minutes": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "assists": 0,
+            "displayName": "CAREY L."
+          },
+          "285560": {
+            "personId": 285560,
+            "name": "MURPHY Daniel",
+            "shortName": "MURPHY D.",
+            "shirtNumber": null,
+            "goals": 0,
+            "appearances": 0,
+            "minutes": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "assists": 0,
+            "displayName": "MURPHY D."
+          },
+          "375724": {
+            "personId": 375724,
+            "name": "HARMAN Luke",
+            "shortName": "HARMAN L.",
+            "shirtNumber": null,
+            "goals": 0,
+            "appearances": 0,
+            "minutes": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "assists": 0,
+            "displayName": "HARMAN L."
+          },
+          "386490": {
+            "personId": 386490,
+            "name": "LENAHAN Ben",
+            "shortName": "LENAHAN B.",
+            "shirtNumber": null,
+            "goals": 0,
+            "appearances": 0,
+            "minutes": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "assists": 0,
+            "displayName": "LENAHAN B."
+          },
+          "386492": {
+            "personId": 386492,
+            "name": "ROGERS Jack",
+            "shortName": "ROGERS J.",
+            "shirtNumber": null,
+            "goals": 0,
+            "appearances": 0,
+            "minutes": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "assists": 0,
+            "displayName": "ROGERS J."
+          },
+          "422938": {
+            "personId": 422938,
+            "name": "DUNNE Stephen",
+            "shortName": "DUNNE  S.",
+            "shirtNumber": null,
+            "goals": 0,
+            "appearances": 0,
+            "minutes": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "assists": 0,
+            "displayName": "DUNNE  S."
+          },
+          "564503": {
+            "personId": 564503,
+            "name": "DUNNE Mark",
+            "shortName": "DUNNE M.",
+            "shirtNumber": null,
+            "goals": 0,
+            "appearances": 0,
+            "minutes": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "assists": 0,
+            "displayName": "DUNNE Mark"
+          },
+          "568824": {
+            "personId": 568824,
+            "name": "SOPER Mark",
+            "shortName": "SOPER M.",
+            "shirtNumber": null,
+            "goals": 0,
+            "appearances": 0,
+            "minutes": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "assists": 0,
+            "displayName": "SOPER M."
+          },
+          "607261": {
+            "personId": 607261,
+            "name": "SRI-UTTHA Alec",
+            "shortName": "SRI-UTTHA A.",
+            "shirtNumber": null,
+            "goals": 0,
+            "appearances": 0,
+            "minutes": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "assists": 0,
+            "displayName": "SRI-UTTHA A."
+          },
+          "645060": {
+            "personId": 645060,
+            "name": "CARPENTER Ryan",
+            "shortName": "CARPENTER  R.",
+            "shirtNumber": null,
+            "goals": 0,
+            "appearances": 0,
+            "minutes": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "assists": 0,
+            "displayName": "CARPENTER  R."
+          }
+        },
         "teamRecord": {
           "played": 1,
           "won": 0,
-          "drawn": 1,
-          "lost": 0,
-          "goalsFor": 0,
-          "goalsAgainst": 0
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 3,
+          "goalsAgainst": 4
         },
         "matches": [
           {
@@ -39,11 +196,30 @@
             "round": "1/64F",
             "opponent": "St. Brendan's United",
             "isHome": false,
-            "goalsFor": 0,
-            "goalsAgainst": 0,
-            "result": "D",
-            "scoreline": "0-0",
-            "goalScorers": []
+            "goalsFor": 3,
+            "goalsAgainst": 4,
+            "result": "L",
+            "scoreline": "3-4",
+            "goalScorers": [
+              {
+                "personId": 568824,
+                "shortName": "SOPER M.",
+                "minute": 66,
+                "displayName": "SOPER M."
+              },
+              {
+                "personId": 568824,
+                "shortName": "SOPER M.",
+                "minute": 90,
+                "displayName": "SOPER M."
+              },
+              {
+                "personId": 422938,
+                "shortName": "DUNNE  S.",
+                "minute": 90,
+                "displayName": "DUNNE  S."
+              }
+            ]
           }
         ],
         "fixtures": [],
@@ -707,56 +883,66 @@
       "standings": [
         {
           "position": 1,
-          "teamName": "Rialto FC",
-          "played": 9,
+          "teamName": "Malahide United AFC",
+          "played": 12,
           "won": 9,
-          "drawn": 0,
-          "lost": 0,
-          "points": 27,
+          "drawn": 1,
+          "lost": 2,
+          "points": 28,
           "isTargetTeam": false
         },
         {
           "position": 2,
-          "teamName": "Malahide United AFC",
-          "played": 11,
-          "won": 8,
+          "teamName": "Rialto FC",
+          "played": 10,
+          "won": 9,
           "drawn": 1,
-          "lost": 2,
-          "points": 25,
+          "lost": 0,
+          "points": 28,
           "isTargetTeam": false
         },
         {
           "position": 3,
           "teamName": "Howth Celtic",
-          "played": 9,
-          "won": 5,
+          "played": 10,
+          "won": 6,
           "drawn": 1,
           "lost": 3,
-          "points": 16,
+          "points": 19,
           "isTargetTeam": false
         },
         {
           "position": 4,
           "teamName": "ParkCeltic Summerhill FC",
-          "played": 10,
+          "played": 11,
           "won": 5,
           "drawn": 1,
-          "lost": 4,
+          "lost": 5,
           "points": 16,
           "isTargetTeam": false
         },
         {
           "position": 5,
           "teamName": "York Road",
-          "played": 8,
+          "played": 9,
           "won": 4,
-          "drawn": 1,
+          "drawn": 2,
           "lost": 3,
-          "points": 13,
+          "points": 14,
           "isTargetTeam": false
         },
         {
           "position": 6,
+          "teamName": "Ely Woodlawn FC",
+          "played": 10,
+          "won": 4,
+          "drawn": 1,
+          "lost": 5,
+          "points": 13,
+          "isTargetTeam": false
+        },
+        {
+          "position": 7,
           "teamName": "Mulhuddart FC",
           "played": 8,
           "won": 4,
@@ -766,7 +952,7 @@
           "isTargetTeam": false
         },
         {
-          "position": 7,
+          "position": 8,
           "teamName": "Bushy Athletic",
           "played": 9,
           "won": 3,
@@ -776,53 +962,43 @@
           "isTargetTeam": true
         },
         {
-          "position": 8,
-          "teamName": "Ely Woodlawn FC",
-          "played": 9,
-          "won": 3,
-          "drawn": 1,
-          "lost": 5,
-          "points": 10,
-          "isTargetTeam": false
-        },
-        {
           "position": 9,
           "teamName": "Glenmalure Rovers FC",
-          "played": 6,
+          "played": 7,
           "won": 2,
           "drawn": 2,
-          "lost": 2,
+          "lost": 3,
           "points": 8,
           "isTargetTeam": false
         },
         {
           "position": 10,
           "teamName": "St Teresa’s Football Club",
-          "played": 8,
+          "played": 9,
           "won": 2,
           "drawn": 0,
-          "lost": 6,
+          "lost": 7,
           "points": 6,
           "isTargetTeam": false
         },
         {
           "position": 11,
-          "teamName": "Rathmines Roosters",
-          "played": 7,
+          "teamName": "Booterstown United FC",
+          "played": 9,
           "won": 1,
-          "drawn": 0,
+          "drawn": 2,
           "lost": 6,
-          "points": 3,
+          "points": 5,
           "isTargetTeam": false
         },
         {
           "position": 12,
-          "teamName": "Booterstown United FC",
+          "teamName": "Rathmines Roosters",
           "played": 8,
-          "won": 0,
-          "drawn": 2,
-          "lost": 6,
-          "points": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 7,
+          "points": 3,
           "isTargetTeam": false
         }
       ]
