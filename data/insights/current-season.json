@@ -1,6 +1,6 @@
 {
   "note": "Extra Clubforce data for occasional team analysis. Not loaded by the public website.",
-  "generatedAt": "2026-12-06T02:03:20.857Z",
+  "generatedAt": "2026-12-06T20:59:20.925Z",
   "league": {
     "id": "51454018",
     "name": "AUL / UCFL Division 2A",
@@ -2343,6 +2343,57 @@
     "table": [
       {
         "team": {
+          "id": 23895,
+          "fifaId": "1463RTH",
+          "name": "Rialto FC",
+          "picture": "c34447c9-8209-4df7-b153-15746cb32221",
+          "place": "Dublin 8",
+          "allowDetail": true,
+          "parent": {
+            "id": 11747,
+            "fifaId": "1463RTH",
+            "name": "Rialto FC",
+            "picture": "c34447c9-8209-4df7-b153-15746cb32221",
+            "place": "Dublin 8",
+            "allowDetail": true
+          }
+        },
+        "played": 10,
+        "wins": 10,
+        "draws": 0,
+        "losses": 0,
+        "winsAET": 0,
+        "winsAP": 0,
+        "lossesAP": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "points": 30,
+        "negativePoints": 0,
+        "position": 1,
+        "highlight": false,
+        "m1": {
+          "matchId": 52416847,
+          "result": "W"
+        },
+        "m2": {
+          "matchId": 52416835,
+          "result": "W"
+        },
+        "m3": {
+          "matchId": 52416825,
+          "result": "W"
+        },
+        "m4": {
+          "matchId": 52416814,
+          "result": "W"
+        },
+        "m5": {
+          "matchId": 56392073,
+          "result": "W"
+        }
+      },
+      {
+        "team": {
           "id": 50495,
           "fifaId": "1463ZLF",
           "name": "Malahide United AFC UCFL",
@@ -2369,7 +2420,7 @@
         "goalsAgainst": 0,
         "points": 28,
         "negativePoints": 0,
-        "position": 1,
+        "position": 2,
         "highlight": false,
         "m1": {
           "matchId": 52416844,
@@ -2389,57 +2440,6 @@
         },
         "m5": {
           "matchId": 52416813,
-          "result": "W"
-        }
-      },
-      {
-        "team": {
-          "id": 23895,
-          "fifaId": "1463RTH",
-          "name": "Rialto FC",
-          "picture": "c34447c9-8209-4df7-b153-15746cb32221",
-          "place": "Dublin 8",
-          "allowDetail": true,
-          "parent": {
-            "id": 11747,
-            "fifaId": "1463RTH",
-            "name": "Rialto FC",
-            "picture": "c34447c9-8209-4df7-b153-15746cb32221",
-            "place": "Dublin 8",
-            "allowDetail": true
-          }
-        },
-        "played": 10,
-        "wins": 9,
-        "draws": 1,
-        "losses": 0,
-        "winsAET": 0,
-        "winsAP": 0,
-        "lossesAP": 0,
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "points": 28,
-        "negativePoints": 0,
-        "position": 2,
-        "highlight": false,
-        "m1": {
-          "matchId": 52416847,
-          "result": "D"
-        },
-        "m2": {
-          "matchId": 52416835,
-          "result": "W"
-        },
-        "m3": {
-          "matchId": 52416825,
-          "result": "W"
-        },
-        "m4": {
-          "matchId": 52416814,
-          "result": "W"
-        },
-        "m5": {
-          "matchId": 56392073,
           "result": "W"
         }
       },
@@ -2547,57 +2547,6 @@
       },
       {
         "team": {
-          "id": 60831,
-          "fifaId": "1463X8J",
-          "name": "York Road FC",
-          "picture": "e277d662-d32a-44da-809c-f0b47ebad373",
-          "place": "Cabra",
-          "allowDetail": true,
-          "parent": {
-            "id": 12299,
-            "fifaId": "1463X8J",
-            "name": "York Road",
-            "picture": "e277d662-d32a-44da-809c-f0b47ebad373",
-            "place": "Cabra",
-            "allowDetail": true
-          }
-        },
-        "played": 9,
-        "wins": 4,
-        "draws": 2,
-        "losses": 3,
-        "winsAET": 0,
-        "winsAP": 0,
-        "lossesAP": 0,
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "points": 14,
-        "negativePoints": 0,
-        "position": 5,
-        "highlight": false,
-        "m1": {
-          "matchId": 52416847,
-          "result": "D"
-        },
-        "m2": {
-          "matchId": 52416837,
-          "result": "L"
-        },
-        "m3": {
-          "matchId": 52416826,
-          "result": "L"
-        },
-        "m4": {
-          "matchId": 52416804,
-          "result": "W"
-        },
-        "m5": {
-          "matchId": 52416795,
-          "result": "L"
-        }
-      },
-      {
-        "team": {
           "id": 87741,
           "fifaId": "1463SFH",
           "name": "Ely Woodlawn FC",
@@ -2624,7 +2573,7 @@
         "goalsAgainst": 0,
         "points": 13,
         "negativePoints": 0,
-        "position": 6,
+        "position": 5,
         "highlight": false,
         "m1": {
           "matchId": 52416845,
@@ -2645,6 +2594,57 @@
         "m5": {
           "matchId": 52416795,
           "result": "W"
+        }
+      },
+      {
+        "team": {
+          "id": 60831,
+          "fifaId": "1463X8J",
+          "name": "York Road FC",
+          "picture": "e277d662-d32a-44da-809c-f0b47ebad373",
+          "place": "Cabra",
+          "allowDetail": true,
+          "parent": {
+            "id": 12299,
+            "fifaId": "1463X8J",
+            "name": "York Road",
+            "picture": "e277d662-d32a-44da-809c-f0b47ebad373",
+            "place": "Cabra",
+            "allowDetail": true
+          }
+        },
+        "played": 9,
+        "wins": 4,
+        "draws": 1,
+        "losses": 4,
+        "winsAET": 0,
+        "winsAP": 0,
+        "lossesAP": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "points": 13,
+        "negativePoints": 0,
+        "position": 6,
+        "highlight": false,
+        "m1": {
+          "matchId": 52416847,
+          "result": "L"
+        },
+        "m2": {
+          "matchId": 52416837,
+          "result": "L"
+        },
+        "m3": {
+          "matchId": 52416826,
+          "result": "L"
+        },
+        "m4": {
+          "matchId": 52416804,
+          "result": "W"
+        },
+        "m5": {
+          "matchId": 52416795,
+          "result": "L"
         }
       },
       {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:03:20.856Z",
+  "generatedAt": "2026-12-06T20:59:20.924Z",
   "upcomingFixtures": [
     {
       "id": 52416848,
@@ -883,21 +883,21 @@
       "standings": [
         {
           "position": 1,
+          "teamName": "Rialto FC",
+          "played": 10,
+          "won": 10,
+          "drawn": 0,
+          "lost": 0,
+          "points": 30,
+          "isTargetTeam": false
+        },
+        {
+          "position": 2,
           "teamName": "Malahide United AFC",
           "played": 12,
           "won": 9,
           "drawn": 1,
           "lost": 2,
-          "points": 28,
-          "isTargetTeam": false
-        },
-        {
-          "position": 2,
-          "teamName": "Rialto FC",
-          "played": 10,
-          "won": 9,
-          "drawn": 1,
-          "lost": 0,
           "points": 28,
           "isTargetTeam": false
         },
@@ -923,21 +923,21 @@
         },
         {
           "position": 5,
-          "teamName": "York Road",
-          "played": 9,
-          "won": 4,
-          "drawn": 2,
-          "lost": 3,
-          "points": 14,
-          "isTargetTeam": false
-        },
-        {
-          "position": 6,
           "teamName": "Ely Woodlawn FC",
           "played": 10,
           "won": 4,
           "drawn": 1,
           "lost": 5,
+          "points": 13,
+          "isTargetTeam": false
+        },
+        {
+          "position": 6,
+          "teamName": "York Road",
+          "played": 9,
+          "won": 4,
+          "drawn": 1,
+          "lost": 4,
           "points": 13,
           "isTargetTeam": false
         },
