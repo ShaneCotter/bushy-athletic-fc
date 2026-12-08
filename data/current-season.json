@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:47:27.520Z",
+  "generatedAt": "2026-12-08T23:54:48.852Z",
   "upcomingFixtures": [
     {
       "id": 52416848,
@@ -613,28 +613,14 @@
         }
       },
       "teamRecord": {
-        "played": 12,
+        "played": 9,
         "won": 3,
-        "drawn": 4,
+        "drawn": 1,
         "lost": 5,
         "goalsFor": 13,
         "goalsAgainst": 19
       },
       "matches": [
-        {
-          "id": 52416841,
-          "competitionId": "51454018",
-          "competitionName": "AUL / UCFL Division 2A",
-          "date": "2026-11-28T11:00:00.000Z",
-          "round": "13",
-          "opponent": "Glenmalure Rovers FC",
-          "isHome": true,
-          "goalsFor": 0,
-          "goalsAgainst": 0,
-          "result": "D",
-          "scoreline": "0-0",
-          "goalScorers": []
-        },
         {
           "id": 52416835,
           "competitionId": "51454018",
@@ -722,34 +708,6 @@
           "goalsAgainst": 3,
           "result": "L",
           "scoreline": "0-3",
-          "goalScorers": []
-        },
-        {
-          "id": 52416806,
-          "competitionId": "51454018",
-          "competitionName": "AUL / UCFL Division 2A",
-          "date": "2026-10-24T10:30:00.000Z",
-          "round": "8",
-          "opponent": "Booterstown United FC",
-          "isHome": false,
-          "goalsFor": 0,
-          "goalsAgainst": 0,
-          "result": "D",
-          "scoreline": "0-0",
-          "goalScorers": []
-        },
-        {
-          "id": 52416803,
-          "competitionId": "51454018",
-          "competitionName": "AUL / UCFL Division 2A",
-          "date": "2026-10-17T10:00:00.000Z",
-          "round": "7",
-          "opponent": "Rialto FC",
-          "isHome": false,
-          "goalsFor": 0,
-          "goalsAgainst": 0,
-          "result": "D",
-          "scoreline": "0-0",
           "goalScorers": []
         },
         {
