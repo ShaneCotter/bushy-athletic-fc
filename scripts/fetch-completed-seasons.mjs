@@ -29,6 +29,8 @@ if (competitions.length === 0) {
   console.warn(
     `No competitions matched completedSeasonNames: ${CONFIG.completedSeasonNames.join(', ')}`,
   );
+  console.warn('Leaving existing completed-seasons.json unchanged.');
+  process.exit(0);
 }
 
 /** @type {import('../js/types.js').CompetitionStats[]} */

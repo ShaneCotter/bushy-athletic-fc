@@ -39,11 +39,74 @@ function simplifyLineup(lineupSide) {
 }
 
 /**
+ * @param {object} event
+ */
+function isGoalEvent(event) {
+  const type = String(event.type ?? '').toUpperCase();
+  return type === 'GOAL' || type === 'PENALTY' || type.includes('OWN');
+}
+
+function eventBenefitsHome(event) {
+  const type = String(event.type ?? '').toUpperCase();
+  const playerOnHome = Boolean(event.homeTeam);
+  // Clubforce tags own goals with the team that put it in their own net.
+  if (type.includes('OWN')) {
+    return !playerOnHome;
+  }
+  return playerOnHome;
+}
+
+/**
+ * Goal timestamps for analysis. Not used by the public website.
+ *
+ * @param {object[]} events
+ * @param {'home'|'away'|null} teamSide
+ * @param {'scored'|'conceded'} direction
+ */
+function collectGoalTimestamps(events, teamSide, direction) {
+  if (!teamSide) {
+    return [];
+  }
+
+  const teamIsHome = teamSide === 'home';
+  return events
+    .filter((event) => isGoalEvent(event))
+    .filter((event) => {
+      const bushyScored = eventBenefitsHome(event) === teamIsHome;
+      return direction === 'conceded' ? !bushyScored : bushyScored;
+    })
+    .sort((a, b) => (a.minute ?? 0) - (b.minute ?? 0))
+    .map((event) => ({
+      minute: event.minute,
+      type: event.type,
+      personId: event.personId,
+      playerName: event.playerName,
+      ownGoal: String(event.type ?? '').toUpperCase().includes('OWN'),
+    }));
+}
+
+/**
  * @param {object[]} matchDetails
  */
 export function buildMatchInsights(matchDetails) {
   return matchDetails.map(({ match, lineups, events, competition }) => {
     const side = getTeamSide(match);
+    const simplifiedEvents = (Array.isArray(events) ? events : []).map(
+      simplifyEvent,
+    );
+    const homeGoals =
+      match.homeTeamResult?.current ?? match.homeGoals ?? match.result?.home ?? null;
+    const awayGoals =
+      match.awayTeamResult?.current ?? match.awayGoals ?? match.result?.away ?? null;
+    const goalsScored = collectGoalTimestamps(simplifiedEvents, side, 'scored');
+    const goalsConceded = collectGoalTimestamps(
+      simplifiedEvents,
+      side,
+      'conceded',
+    );
+    const officialAgainst =
+      side === 'home' ? awayGoals : side === 'away' ? homeGoals : null;
+
     return {
       matchId: match.id,
       competitionId: competition?.id ?? match.competition?.id,
@@ -54,10 +117,16 @@ export function buildMatchInsights(matchDetails) {
       round: match.round ?? null,
       homeTeam: match.homeTeam?.name,
       awayTeam: match.awayTeam?.name,
-      homeGoals: match.homeGoals ?? match.result?.home ?? null,
-      awayGoals: match.awayGoals ?? match.result?.away ?? null,
+      homeGoals,
+      awayGoals,
       teamSide: side,
-      events: (Array.isArray(events) ? events : []).map(simplifyEvent),
+      goalsScored,
+      goalsConceded,
+      goalsConcededMissing:
+        officialAgainst == null
+          ? null
+          : Math.max(0, Number(officialAgainst) - goalsConceded.length),
+      events: simplifiedEvents,
       lineup: side ? simplifyLineup(lineups?.[side]) : null,
     };
   });

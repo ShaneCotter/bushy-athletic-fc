@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-08-28T15:01:45.010Z",
+  "generatedAt": "2026-09-14T17:10:17.065Z",
   "seasons": [
     {
       "id": "37464242",
       "name": "UCFL Division 3A",
-      "displayName": "UCFL Division 3A (2025/26)",
+      "displayName": "2025/26 League (Division 3A)",
       "stats": {
         "id": "37464242",
         "name": "UCFL Division 3A",
@@ -20,7 +20,8 @@
             "minutes": 1286,
             "yellowCards": 4,
             "redCards": 0,
-            "assists": 0
+            "assists": 0,
+            "displayName": "KEARNS J."
           },
           "43314": {
             "personId": 43314,
@@ -32,7 +33,8 @@
             "minutes": 221,
             "yellowCards": 0,
             "redCards": 0,
-            "assists": 1
+            "assists": 1,
+            "displayName": "NEILAN D."
           },
           "46556": {
             "personId": 46556,
@@ -44,91 +46,8 @@
             "minutes": 884,
             "yellowCards": 0,
             "redCards": 0,
-            "assists": 0
-          },
-          "66128": {
-            "personId": 66128,
-            "name": "POWELL Killian",
-            "shortName": "POWELL K.",
-            "shirtNumber": null,
-            "goals": 0,
-            "appearances": 2,
-            "minutes": 180,
-            "yellowCards": 0,
-            "redCards": 0,
-            "assists": 0
-          },
-          "71329": {
-            "personId": 71329,
-            "name": "HORACE Cian",
-            "shortName": "CIAN",
-            "shirtNumber": null,
-            "goals": 0,
-            "appearances": 1,
-            "minutes": 11,
-            "yellowCards": 0,
-            "redCards": 0,
-            "assists": 0
-          },
-          "162900": {
-            "personId": 162900,
-            "name": "TOWEY Shane",
-            "shortName": "TOWEY S.",
-            "shirtNumber": null,
-            "goals": 12,
-            "appearances": 12,
-            "minutes": 769,
-            "yellowCards": 1,
-            "redCards": 0,
-            "assists": 0
-          },
-          "213475": {
-            "personId": 213475,
-            "name": "DUFFY Conor",
-            "shortName": "DUFFY C.",
-            "shirtNumber": null,
-            "goals": 1,
-            "appearances": 2,
-            "minutes": 9,
-            "yellowCards": 0,
-            "redCards": 0,
-            "assists": 0
-          },
-          "216869": {
-            "personId": 216869,
-            "name": "BROWN Shane",
-            "shortName": "BROWN S.",
-            "shirtNumber": null,
-            "goals": 7,
-            "appearances": 19,
-            "minutes": 1608,
-            "yellowCards": 3,
-            "redCards": 0,
-            "assists": 1
-          },
-          "221866": {
-            "personId": 221866,
-            "name": "DALY Jason",
-            "shortName": "DALY J.",
-            "shirtNumber": null,
-            "goals": 1,
-            "appearances": 5,
-            "minutes": 390,
-            "yellowCards": 0,
-            "redCards": 0,
-            "assists": 1
-          },
-          "249002": {
-            "personId": 249002,
-            "name": "Unknown",
-            "shortName": "Unknown",
-            "shirtNumber": null,
-            "goals": 0,
-            "appearances": 1,
-            "minutes": 1,
-            "yellowCards": 0,
-            "redCards": 0,
-            "assists": 0
+            "assists": 0,
+            "displayName": "DUFFY I."
           },
           "291285": {
             "personId": 291285,
@@ -140,31 +59,8 @@
             "minutes": 72,
             "yellowCards": 0,
             "redCards": 0,
-            "assists": 0
-          },
-          "307867": {
-            "personId": 307867,
-            "name": "DEVEREUX Gavin",
-            "shortName": "DEVEREUX G.",
-            "shirtNumber": null,
-            "goals": 0,
-            "appearances": 3,
-            "minutes": 77,
-            "yellowCards": 1,
-            "redCards": 0,
-            "assists": 0
-          },
-          "386490": {
-            "personId": 386490,
-            "name": "LENAHAN Ben",
-            "shortName": "LENAHAN B.",
-            "shirtNumber": null,
-            "goals": 0,
-            "appearances": 8,
-            "minutes": 635,
-            "yellowCards": 0,
-            "redCards": 0,
-            "assists": 0
+            "assists": 0,
+            "displayName": "MAHER S."
           },
           "422938": {
             "personId": 422938,
@@ -176,7 +72,8 @@
             "minutes": 1780,
             "yellowCards": 3,
             "redCards": 0,
-            "assists": 0
+            "assists": 0,
+            "displayName": "DUNNE  S."
           },
           "501816": {
             "personId": 501816,
@@ -188,19 +85,8 @@
             "minutes": 541,
             "yellowCards": 2,
             "redCards": 0,
-            "assists": 0
-          },
-          "537856": {
-            "personId": 537856,
-            "name": "RYAN Evan",
-            "shortName": "RYAN E.",
-            "shirtNumber": null,
-            "goals": 3,
-            "appearances": 9,
-            "minutes": 552,
-            "yellowCards": 0,
-            "redCards": 0,
-            "assists": 0
+            "assists": 0,
+            "displayName": "PATCHELL G."
           },
           "564503": {
             "personId": 564503,
@@ -212,7 +98,8 @@
             "minutes": 1627,
             "yellowCards": 0,
             "redCards": 0,
-            "assists": 0
+            "assists": 0,
+            "displayName": "DUNNE Mark"
           },
           "565142": {
             "personId": 565142,
@@ -224,7 +111,8 @@
             "minutes": 1151,
             "yellowCards": 0,
             "redCards": 0,
-            "assists": 1
+            "assists": 1,
+            "displayName": "HAND R."
           },
           "568824": {
             "personId": 568824,
@@ -236,7 +124,8 @@
             "minutes": 828,
             "yellowCards": 3,
             "redCards": 1,
-            "assists": 0
+            "assists": 0,
+            "displayName": "SOPER M."
           },
           "607261": {
             "personId": 607261,
@@ -248,19 +137,8 @@
             "minutes": 1329,
             "yellowCards": 2,
             "redCards": 0,
-            "assists": 1
-          },
-          "625203": {
-            "personId": 625203,
-            "name": "KIERNAN Alan",
-            "shortName": "KIERNAN A.",
-            "shirtNumber": null,
-            "goals": 0,
-            "appearances": 17,
-            "minutes": 1530,
-            "yellowCards": 0,
-            "redCards": 0,
-            "assists": 0
+            "assists": 1,
+            "displayName": "SRI-UTTHA A."
           },
           "658488": {
             "personId": 658488,
@@ -272,7 +150,8 @@
             "minutes": 941,
             "yellowCards": 1,
             "redCards": 0,
-            "assists": 0
+            "assists": 0,
+            "displayName": "KIERNAN D."
           },
           "660084": {
             "personId": 660084,
@@ -284,7 +163,8 @@
             "minutes": 1319,
             "yellowCards": 1,
             "redCards": 0,
-            "assists": 0
+            "assists": 0,
+            "displayName": "HENDERSON R."
           },
           "660085": {
             "personId": 660085,
@@ -296,7 +176,8 @@
             "minutes": 1467,
             "yellowCards": 1,
             "redCards": 0,
-            "assists": 0
+            "assists": 0,
+            "displayName": "MCKENNA  R."
           },
           "660467": {
             "personId": 660467,
@@ -308,19 +189,8 @@
             "minutes": 799,
             "yellowCards": 0,
             "redCards": 0,
-            "assists": 0
-          },
-          "679674": {
-            "personId": 679674,
-            "name": "SUTCLIFFE Daniel",
-            "shortName": "SUTCLIFFE D.",
-            "shirtNumber": null,
-            "goals": 1,
-            "appearances": 9,
-            "minutes": 784,
-            "yellowCards": 2,
-            "redCards": 0,
-            "assists": 0
+            "assists": 0,
+            "displayName": "DOYLE  L."
           }
         },
         "teamRecord": {
@@ -346,8 +216,10 @@
             "scoreline": "1-0",
             "goalScorers": [
               {
+                "personId": 162900,
                 "shortName": "TOWEY S.",
-                "minute": 86
+                "minute": 86,
+                "displayName": "TOWEY S."
               }
             ]
           },
@@ -365,12 +237,16 @@
             "scoreline": "2-1",
             "goalScorers": [
               {
+                "personId": 422938,
                 "shortName": "DUNNE  S.",
-                "minute": 63
+                "minute": 63,
+                "displayName": "DUNNE  S."
               },
               {
+                "personId": 660467,
                 "shortName": "DOYLE  L.",
-                "minute": 66
+                "minute": 66,
+                "displayName": "DOYLE  L."
               }
             ]
           },
@@ -388,8 +264,10 @@
             "scoreline": "3-0",
             "goalScorers": [
               {
+                "personId": 162900,
                 "shortName": "TOWEY S.",
-                "minute": 8
+                "minute": 8,
+                "displayName": "TOWEY S."
               }
             ]
           },
@@ -407,28 +285,40 @@
             "scoreline": "6-1",
             "goalScorers": [
               {
+                "personId": 422938,
                 "shortName": "DUNNE  S.",
-                "minute": 27
+                "minute": 27,
+                "displayName": "DUNNE  S."
               },
               {
+                "personId": 607261,
                 "shortName": "SRI-UTTHA A.",
-                "minute": 45
+                "minute": 45,
+                "displayName": "SRI-UTTHA A."
               },
               {
+                "personId": 46556,
                 "shortName": "DUFFY I.",
-                "minute": 58
+                "minute": 58,
+                "displayName": "DUFFY I."
               },
               {
+                "personId": 537856,
                 "shortName": "RYAN E.",
-                "minute": 68
+                "minute": 68,
+                "displayName": "RYAN E."
               },
               {
+                "personId": 46556,
                 "shortName": "DUFFY I.",
-                "minute": 76
+                "minute": 76,
+                "displayName": "DUFFY I."
               },
               {
+                "personId": 46556,
                 "shortName": "DUFFY I.",
-                "minute": 84
+                "minute": 84,
+                "displayName": "DUFFY I."
               }
             ]
           },
@@ -460,24 +350,34 @@
             "scoreline": "5-0",
             "goalScorers": [
               {
+                "personId": 660084,
                 "shortName": "HENDERSON R.",
-                "minute": 26
+                "minute": 26,
+                "displayName": "HENDERSON R."
               },
               {
+                "personId": 46556,
                 "shortName": "DUFFY I.",
-                "minute": 43
+                "minute": 43,
+                "displayName": "DUFFY I."
               },
               {
+                "personId": 46556,
                 "shortName": "DUFFY I.",
-                "minute": 54
+                "minute": 54,
+                "displayName": "DUFFY I."
               },
               {
+                "personId": 46556,
                 "shortName": "DUFFY I.",
-                "minute": 76
+                "minute": 76,
+                "displayName": "DUFFY I."
               },
               {
+                "personId": 213475,
                 "shortName": "DUFFY C.",
-                "minute": 88
+                "minute": 88,
+                "displayName": "DUFFY C."
               }
             ]
           },
@@ -509,8 +409,10 @@
             "scoreline": "1-2",
             "goalScorers": [
               {
+                "personId": 422938,
                 "shortName": "DUNNE  S.",
-                "minute": 79
+                "minute": 79,
+                "displayName": "DUNNE  S."
               }
             ]
           },
@@ -528,12 +430,16 @@
             "scoreline": "2-0",
             "goalScorers": [
               {
+                "personId": 43314,
                 "shortName": "NEILAN D.",
-                "minute": 6
+                "minute": 6,
+                "displayName": "NEILAN D."
               },
               {
+                "personId": 43314,
                 "shortName": "NEILAN D.",
-                "minute": 21
+                "minute": 21,
+                "displayName": "NEILAN D."
               }
             ]
           },
@@ -551,20 +457,28 @@
             "scoreline": "4-2",
             "goalScorers": [
               {
+                "personId": 607261,
                 "shortName": "SRI-UTTHA A.",
-                "minute": 26
+                "minute": 26,
+                "displayName": "SRI-UTTHA A."
               },
               {
+                "personId": 162900,
                 "shortName": "TOWEY S.",
-                "minute": 43
+                "minute": 43,
+                "displayName": "TOWEY S."
               },
               {
+                "personId": 162900,
                 "shortName": "TOWEY S.",
-                "minute": 51
+                "minute": 51,
+                "displayName": "TOWEY S."
               },
               {
+                "personId": 162900,
                 "shortName": "TOWEY S.",
-                "minute": 90
+                "minute": 90,
+                "displayName": "TOWEY S."
               }
             ]
           },
@@ -582,12 +496,16 @@
             "scoreline": "2-1",
             "goalScorers": [
               {
+                "personId": 162900,
                 "shortName": "TOWEY S.",
-                "minute": 12
+                "minute": 12,
+                "displayName": "TOWEY S."
               },
               {
+                "personId": 162900,
                 "shortName": "TOWEY S.",
-                "minute": 61
+                "minute": 61,
+                "displayName": "TOWEY S."
               }
             ]
           },
@@ -605,16 +523,22 @@
             "scoreline": "3-2",
             "goalScorers": [
               {
+                "personId": 607261,
                 "shortName": "SRI-UTTHA A.",
-                "minute": 27
+                "minute": 27,
+                "displayName": "SRI-UTTHA A."
               },
               {
+                "personId": 422938,
                 "shortName": "DUNNE  S.",
-                "minute": 60
+                "minute": 60,
+                "displayName": "DUNNE  S."
               },
               {
+                "personId": 162900,
                 "shortName": "TOWEY S.",
-                "minute": 63
+                "minute": 63,
+                "displayName": "TOWEY S."
               }
             ]
           },
@@ -632,24 +556,34 @@
             "scoreline": "5-0",
             "goalScorers": [
               {
+                "personId": 422938,
                 "shortName": "DUNNE  S.",
-                "minute": 7
+                "minute": 7,
+                "displayName": "DUNNE  S."
               },
               {
+                "personId": 162900,
                 "shortName": "TOWEY S.",
-                "minute": 13
+                "minute": 13,
+                "displayName": "TOWEY S."
               },
               {
+                "personId": 422938,
                 "shortName": "DUNNE  S.",
-                "minute": 45
+                "minute": 45,
+                "displayName": "DUNNE  S."
               },
               {
+                "personId": 216869,
                 "shortName": "BROWN S.",
-                "minute": 53
+                "minute": 53,
+                "displayName": "BROWN S."
               },
               {
+                "personId": 162900,
                 "shortName": "TOWEY S.",
-                "minute": 58
+                "minute": 58,
+                "displayName": "TOWEY S."
               }
             ]
           },
@@ -667,16 +601,22 @@
             "scoreline": "3-0",
             "goalScorers": [
               {
+                "personId": 422938,
                 "shortName": "DUNNE  S.",
-                "minute": 5
+                "minute": 5,
+                "displayName": "DUNNE  S."
               },
               {
+                "personId": 216869,
                 "shortName": "BROWN S.",
-                "minute": 33
+                "minute": 33,
+                "displayName": "BROWN S."
               },
               {
+                "personId": 46556,
                 "shortName": "DUFFY I.",
-                "minute": 80
+                "minute": 80,
+                "displayName": "DUFFY I."
               }
             ]
           },
@@ -694,16 +634,22 @@
             "scoreline": "3-1",
             "goalScorers": [
               {
+                "personId": 660467,
                 "shortName": "DOYLE  L.",
-                "minute": 2
+                "minute": 2,
+                "displayName": "DOYLE  L."
               },
               {
+                "personId": 36024,
                 "shortName": "KEARNS J.",
-                "minute": 3
+                "minute": 3,
+                "displayName": "KEARNS J."
               },
               {
+                "personId": 162900,
                 "shortName": "TOWEY S.",
-                "minute": 87
+                "minute": 87,
+                "displayName": "TOWEY S."
               }
             ]
           },
@@ -777,12 +723,16 @@
             "scoreline": "2-5",
             "goalScorers": [
               {
+                "personId": 660467,
                 "shortName": "DOYLE  L.",
-                "minute": 19
+                "minute": 19,
+                "displayName": "DOYLE  L."
               },
               {
+                "personId": 162900,
                 "shortName": "TOWEY S.",
-                "minute": 82
+                "minute": 82,
+                "displayName": "TOWEY S."
               }
             ]
           },
@@ -828,28 +778,40 @@
             "scoreline": "6-2",
             "goalScorers": [
               {
+                "personId": 568824,
                 "shortName": "SOPER M.",
-                "minute": 3
+                "minute": 3,
+                "displayName": "SOPER M."
               },
               {
+                "personId": 422938,
                 "shortName": "DUNNE  S.",
-                "minute": 25
+                "minute": 25,
+                "displayName": "DUNNE  S."
               },
               {
+                "personId": 568824,
                 "shortName": "SOPER M.",
-                "minute": 46
+                "minute": 46,
+                "displayName": "SOPER M."
               },
               {
+                "personId": 537856,
                 "shortName": "RYAN E.",
-                "minute": 54
+                "minute": 54,
+                "displayName": "RYAN E."
               },
               {
+                "personId": 216869,
                 "shortName": "BROWN S.",
-                "minute": 55
+                "minute": 55,
+                "displayName": "BROWN S."
               },
               {
+                "personId": 537856,
                 "shortName": "RYAN E.",
-                "minute": 58
+                "minute": 58,
+                "displayName": "RYAN E."
               }
             ]
           },
@@ -895,12 +857,16 @@
             "scoreline": "2-1",
             "goalScorers": [
               {
+                "personId": 422938,
                 "shortName": "DUNNE  S.",
-                "minute": 58
+                "minute": 58,
+                "displayName": "DUNNE  S."
               },
               {
+                "personId": 679674,
                 "shortName": "SUTCLIFFE D.",
-                "minute": 62
+                "minute": 62,
+                "displayName": "SUTCLIFFE D."
               }
             ]
           },
@@ -932,20 +898,28 @@
             "scoreline": "4-2",
             "goalScorers": [
               {
+                "personId": 568824,
                 "shortName": "SOPER M.",
-                "minute": 7
+                "minute": 7,
+                "displayName": "SOPER M."
               },
               {
+                "personId": 422938,
                 "shortName": "DUNNE  S.",
-                "minute": 40
+                "minute": 40,
+                "displayName": "DUNNE  S."
               },
               {
+                "personId": 568824,
                 "shortName": "SOPER M.",
-                "minute": 43
+                "minute": 43,
+                "displayName": "SOPER M."
               },
               {
+                "personId": 216869,
                 "shortName": "BROWN S.",
-                "minute": 70
+                "minute": 70,
+                "displayName": "BROWN S."
               }
             ]
           },
@@ -963,16 +937,22 @@
             "scoreline": "4-3",
             "goalScorers": [
               {
+                "personId": 568824,
                 "shortName": "SOPER M.",
-                "minute": 26
+                "minute": 26,
+                "displayName": "SOPER M."
               },
               {
+                "personId": 216869,
                 "shortName": "BROWN S.",
-                "minute": 45
+                "minute": 45,
+                "displayName": "BROWN S."
               },
               {
+                "personId": 422938,
                 "shortName": "DUNNE  S.",
-                "minute": 80
+                "minute": 80,
+                "displayName": "DUNNE  S."
               }
             ]
           },
@@ -990,12 +970,16 @@
             "scoreline": "2-5",
             "goalScorers": [
               {
+                "personId": 216869,
                 "shortName": "BROWN S.",
-                "minute": 69
+                "minute": 69,
+                "displayName": "BROWN S."
               },
               {
+                "personId": 422938,
                 "shortName": "DUNNE  S.",
-                "minute": 83
+                "minute": 83,
+                "displayName": "DUNNE  S."
               }
             ]
           },
@@ -1013,16 +997,22 @@
             "scoreline": "3-2",
             "goalScorers": [
               {
+                "personId": 221866,
                 "shortName": "DALY J.",
-                "minute": 21
+                "minute": 21,
+                "displayName": "DALY J."
               },
               {
+                "personId": 422938,
                 "shortName": "DUNNE  S.",
-                "minute": 63
+                "minute": 63,
+                "displayName": "DUNNE  S."
               },
               {
+                "personId": 607261,
                 "shortName": "SRI-UTTHA A.",
-                "minute": 70
+                "minute": 70,
+                "displayName": "SRI-UTTHA A."
               }
             ]
           },
@@ -1054,8 +1044,10 @@
             "scoreline": "1-1",
             "goalScorers": [
               {
+                "personId": 216869,
                 "shortName": "BROWN S.",
-                "minute": 64
+                "minute": 64,
+                "displayName": "BROWN S."
               }
             ]
           },
@@ -1075,7 +1067,7 @@
           }
         ],
         "fixtures": [],
-        "displayName": "UCFL Division 3A (2025/26)"
+        "displayName": "2025/26 League (Division 3A)"
       }
     }
   ]

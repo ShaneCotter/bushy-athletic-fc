@@ -54,20 +54,19 @@ node scripts/refresh-data.mjs          # current season only
 node scripts/refresh-data.mjs --all    # current + completed
 ```
 
-GitHub Actions workflow `.github/workflows/refresh-data.yml` runs on Irish local time: **weekdays at 1pm and 11pm**, and **hourly from 1pm through 11pm at weekends**. It can also be started manually. It commits updated files under `data/` so Cloudflare Pages can redeploy.
+GitHub Actions workflow `.github/workflows/refresh-data.yml` runs on Irish local time: **weekdays at 1pm and 11pm**, and **hourly from 1pm through 11pm at weekends**. It can also be started manually. It only refreshes **current season** files (`data/current-season.json` and `data/insights/current-season.json`) so Cloudflare Pages can redeploy. Completed-season snapshots are never updated by the Action.
 
 To enable it after pushing the project:
 
 1. In GitHub, open **Settings → Actions → General**.
 2. Under **Workflow permissions**, select **Read and write permissions** and save.
 3. Open **Actions → Refresh dashboard data → Run workflow**.
-4. Choose `current` for a normal update, or `all` to refresh current and completed seasons.
-5. Confirm the workflow creates a `Refresh Bushy Athletic stats from Clubforce` commit.
-6. If Cloudflare Pages is connected to the repository, that commit automatically triggers a deployment.
+4. Confirm the workflow creates a `Refresh Bushy Athletic stats from Clubforce` commit (only if current-season JSON changed).
+5. If Cloudflare Pages is connected to the repository, that commit automatically triggers a deployment.
 
 Scheduled workflows run from the repository's default branch. GitHub may start scheduled jobs a few minutes after the configured time. If the default branch is protected against direct pushes, allow GitHub Actions to push or change the workflow to open a pull request.
 
-Extra analysis fields (penalties, own goals, captain appearances, full lineups and match events) are written to `data/insights/` and are **not** loaded by the website.
+Extra analysis fields (penalties, own goals, captain appearances, full lineups, match events, and goal timestamps for and against) are written to `data/insights/` and are **not** loaded by the website. Use `goalsConceded` / `goalsScored` on each insight match for timing analysis. Refresh `data/insights/completed-seasons.json` locally with `node scripts/fetch-completed-seasons.mjs` when you need last season updated — do not put that on a schedule.
 
 ## Deploy by itself
 

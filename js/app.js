@@ -11,7 +11,7 @@ import { playerDisplayName } from './display-names.js';
 /** @typedef {import('./types.js').SeasonBundle} SeasonBundle */
 /** @typedef {import('./types.js').MatchSummary} MatchSummary */
 
-const CACHE_KEY = 'ucfl-dashboard-stats-v16';
+const CACHE_KEY = 'ucfl-dashboard-stats-v17';
 const CURRENT_SEASON_URL = 'data/current-season.json';
 const COMPLETED_SEASONS_URL = 'data/completed-seasons.json';
 const RESULTS_PAGE_SIZE = 10;

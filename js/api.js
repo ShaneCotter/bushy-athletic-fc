@@ -26,6 +26,63 @@ async function apiFetch(path, params = {}) {
   return response.json();
 }
 
+const CLUBFORCE_STORE_URL = 'https://apicm.clubforce.com/v2/store';
+const MATCH_DETAIL_FALLBACK_STORES = ['leinsterfa'];
+
+/** @type {Promise<{ api_key: string, organization_id: number }|null>|null} */
+let matchDetailFallbackPromise = null;
+
+async function loadMatchDetailFallback() {
+  if (!matchDetailFallbackPromise) {
+    matchDetailFallbackPromise = (async () => {
+      for (const slug of MATCH_DETAIL_FALLBACK_STORES) {
+        const response = await fetch(`${CLUBFORCE_STORE_URL}/${slug}`).catch(
+          () => null,
+        );
+        if (!response?.ok) {
+          continue;
+        }
+        const store = await response.json();
+        if (store?.comet?.api_key && store?.comet?.organization_id) {
+          return store.comet;
+        }
+      }
+      return null;
+    })();
+  }
+
+  return matchDetailFallbackPromise;
+}
+
+/**
+ * Historic UCFL matches often 404 against the current org, but the events
+ * still exist under another Clubforce store (e.g. Leinster FA).
+ * @param {string} path
+ */
+async function apiFetchMatchDetail(path) {
+  try {
+    return await apiFetch(path);
+  } catch (error) {
+    const comet = await loadMatchDetailFallback();
+    if (!comet) {
+      throw error;
+    }
+
+    const url = new URL(`${API_BASE}${path}`);
+    url.searchParams.set(
+      'organizationIdFilter',
+      String(comet.organization_id),
+    );
+    const response = await fetch(url, {
+      headers: { API_KEY: comet.api_key },
+    });
+    if (!response.ok) {
+      throw error;
+    }
+    return response.json();
+  }
+}
+
 /**
  * @param {object} team
  */
@@ -63,11 +120,126 @@ export function getTeamSide(match) {
   return null;
 }
 
+const IN_PROGRESS_STATUSES = new Set([
+  'LIVE',
+  'IN_PLAY',
+  'FIRST_HALF',
+  'HALF_TIME',
+  'SECOND_HALF',
+  'EXTRA_TIME',
+  'PENALTIES',
+  'BREAK',
+]);
+
+const UNPLAYED_STATUSES = new Set([
+  'CANCELED',
+  'CANCELLED',
+  'POSTPONED',
+  'ABANDONED',
+  'SUSPENDED',
+  'NOT_PLAYED',
+]);
+
+const COMPLETED_STATUSES = new Set(['PLAYED', 'FINISHED', 'OFFICIAL']);
+const COMPLETED_GRACE_MS = 4 * 60 * 60 * 1000;
+
+/**
+ * @param {object} match
+ */
+export function hasRecordedScore(match) {
+  return (
+    Number.isFinite(match?.homeTeamResult?.current) &&
+    Number.isFinite(match?.awayTeamResult?.current)
+  );
+}
+
+/**
+ * @param {object} match
+ */
+export function isMatchInProgress(match) {
+  const status = String(match?.liveStatus ?? '').toUpperCase();
+  if (IN_PROGRESS_STATUSES.has(status)) {
+    return true;
+  }
+
+  // Within 4 hours of kickoff and not yet finalized as PLAYED.
+  const kickoff = match?.dateTimeUTC;
+  if (
+    !COMPLETED_STATUSES.has(status) &&
+    !UNPLAYED_STATUSES.has(status) &&
+    Number.isFinite(kickoff)
+  ) {
+    const elapsed = Date.now() - kickoff;
+    if (elapsed >= 0 && elapsed < COMPLETED_GRACE_MS) {
+      return true;
+    }
+  }
+
+  return false;
+}
+
+/**
+ * Determine whether a match is definitively completed with uploaded data.
+ * Prevents mid-game snapshots, canceled/postponed games, and unplayed
+ * scheduled matches from being stored (or turned into false 0-0 draws).
+ *
+ * @param {object} match
+ * @param {{ lineups?: object|null, events?: object[] }} [details]
+ */
+export function isCompletedMatch(match, details = null) {
+  if (!match) {
+    return false;
+  }
+
+  const status = String(match.liveStatus ?? '').toUpperCase();
+  if (UNPLAYED_STATUSES.has(status) || IN_PROGRESS_STATUSES.has(status)) {
+    return false;
+  }
+
+  if (!hasRecordedScore(match)) {
+    return false;
+  }
+
+  if (COMPLETED_STATUSES.has(status)) {
+    return true;
+  }
+
+  // Fallback for amateur-league matches where scores/lineups/events were
+  // uploaded after full time, but the admin left liveStatus as SCHEDULED.
+  const kickoff = match.dateTimeUTC;
+  if (!Number.isFinite(kickoff) || Date.now() - kickoff < COMPLETED_GRACE_MS) {
+    return false;
+  }
+
+  const side = getTeamSide(match);
+  const hasLineup = Boolean(
+    side && (details?.lineups?.[side]?.players?.length ?? 0) > 0,
+  );
+  const hasEvents =
+    Array.isArray(details?.events) && details.events.length > 0;
+  const hasResultFlag = ['W', 'D', 'L'].includes(
+    String(match.result ?? '').toUpperCase(),
+  );
+  const isZeroZero =
+    match.homeTeamResult.current === 0 && match.awayTeamResult.current === 0;
+
+  if (isZeroZero) {
+    return hasLineup || hasEvents;
+  }
+
+  return hasLineup || hasEvents || hasResultFlag;
+}
+
 /**
  * @param {object} match
  */
 export function isFutureMatch(match) {
   if (!match.dateTimeUTC) {
+    return false;
+  }
+
+  const status = String(match.liveStatus ?? '').toUpperCase();
+  if (UNPLAYED_STATUSES.has(status)) {
     return false;
   }
 
@@ -197,13 +369,37 @@ async function fetchAllPastTeamMatches(competition) {
 async function fetchMatchDetails(competitions, matches, onProgress) {
   const competitionById = new Map(competitions.map((comp) => [comp.id, comp]));
   const pool = createPool(4);
+
+  const candidates = matches.filter((match) => {
+    const status = String(match.liveStatus ?? '').toUpperCase();
+    if (UNPLAYED_STATUSES.has(status)) {
+      onProgress?.(
+        `Skipping unplayed match ${match.id} (${status}): ${match.homeTeam?.name} vs ${match.awayTeam?.name}`,
+      );
+      return false;
+    }
+    if (isMatchInProgress(match)) {
+      onProgress?.(
+        `Skipping in-progress match ${match.id} (${status}): ${match.homeTeam?.name} vs ${match.awayTeam?.name}`,
+      );
+      return false;
+    }
+    if (!hasRecordedScore(match)) {
+      onProgress?.(
+        `Skipping match ${match.id} with no recorded score (${status}): ${match.homeTeam?.name} vs ${match.awayTeam?.name}`,
+      );
+      return false;
+    }
+    return true;
+  });
+
   let processed = 0;
 
-  return Promise.all(
-    matches.map((match) =>
+  const details = await Promise.all(
+    candidates.map((match) =>
       pool(async () => {
         processed += 1;
-        onProgress?.(`Loading match ${processed} of ${matches.length}…`);
+        onProgress?.(`Loading match ${processed} of ${candidates.length}…`);
 
         const competition =
           competitionById.get(match.competition?.id) ??
@@ -211,8 +407,8 @@ async function fetchMatchDetails(competitions, matches, onProgress) {
           match.competition;
 
         const [lineups, events] = await Promise.all([
-          apiFetch(`/match/${match.id}/lineups`).catch(() => null),
-          apiFetch(`/match/${match.id}/events`).catch(() => []),
+          apiFetchMatchDetail(`/match/${match.id}/lineups`).catch(() => null),
+          apiFetchMatchDetail(`/match/${match.id}/events`).catch(() => []),
         ]);
 
         return {
@@ -224,6 +420,16 @@ async function fetchMatchDetails(competitions, matches, onProgress) {
       }),
     ),
   );
+
+  return details.filter((entry) => {
+    if (isCompletedMatch(entry.match, entry)) {
+      return true;
+    }
+    onProgress?.(
+      `Skipping incomplete match ${entry.match.id} (${entry.match.liveStatus}): ${entry.match.homeTeam?.name} vs ${entry.match.awayTeam?.name}`,
+    );
+    return false;
+  });
 }
 
 /**
@@ -487,10 +693,33 @@ export async function discoverPreviousCompetitions(onProgress) {
   const report = (message) => onProgress?.(message);
   report('Searching previous seasons…');
 
-  const allCompetitions = await apiFetch('/competition/list/all');
-  const inactiveCompetitions = allCompetitions.filter((comp) => !comp.active);
+  const wantedNames = new Set(CONFIG.completedSeasonNames ?? []);
+  const wantedIds = new Set(
+    (CONFIG.seasons ?? [])
+      .filter((season) => season.group === 'completed')
+      .map((season) => String(season.id)),
+  );
 
-  return discoverTeamCompetitions(inactiveCompetitions, report);
+  const pastMatches = await fetchAllTeamMatches('past');
+  /** @type {Map<string, object>} */
+  const competitions = new Map();
+
+  for (const match of pastMatches) {
+    const competition = competitionFromMatch(match);
+    if (!competition?.id) {
+      continue;
+    }
+    const id = String(competition.id);
+    const name = competition.name ?? '';
+    if (!wantedIds.has(id) && !wantedNames.has(name)) {
+      continue;
+    }
+    if (!competitions.has(id)) {
+      competitions.set(id, competition);
+    }
+  }
+
+  return [...competitions.values()];
 }
 
 /**
@@ -501,7 +730,11 @@ export async function loadPreviousCompetitionData(competition, onProgress) {
   const report = (message) => onProgress?.(message);
 
   report(`Loading ${competition.name}…`);
-  const matches = await fetchAllPastTeamMatches(competition);
+  const pastMatches = await fetchAllTeamMatches('past');
+  const matches = pastMatches.filter(
+    (match) =>
+      String(competitionFromMatch(match).id) === String(competition.id),
+  );
   const matchDetails = await fetchMatchDetails([competition], matches, report);
   report('Calculating stats…');
 
@@ -653,7 +886,29 @@ export async function enrichCompetitionWithOfficialStats(
     insight.lineupAppearanceEvidence = lineup?.appearances ?? 0;
   }
 
-  if (Object.keys(official.players).length > 0) {
+  const officialTotalApps = Object.values(official.players).reduce(
+    (sum, player) => sum + (player.appearances ?? 0),
+    0,
+  );
+  const lineupTotalApps = Object.values(lineupPlayers).reduce(
+    (sum, player) => sum + (player.appearances ?? 0),
+    0,
+  );
+
+  if (officialTotalApps > 0) {
+    competitionStats.players = official.players;
+  } else if (lineupTotalApps > 0) {
+    // Official /player/{id}/stats stays at 0 until Clubforce flips a match to PLAYED.
+    // Keep lineup-derived appearances/minutes/goals and merge any official cards.
+    for (const [id, player] of Object.entries(lineupPlayers)) {
+      const off = official.players[id];
+      if (!off) {
+        continue;
+      }
+      player.yellowCards = Math.max(player.yellowCards ?? 0, off.yellowCards ?? 0);
+      player.redCards = Math.max(player.redCards ?? 0, off.redCards ?? 0);
+    }
+  } else if (Object.keys(official.players).length > 0) {
     competitionStats.players = official.players;
   }
 

@@ -1,0 +1,5418 @@
+{
+  "note": "Extra Clubforce data for occasional team analysis. Not loaded by the public website.",
+  "generatedAt": "2026-09-14T17:10:17.067Z",
+  "seasons": [
+    {
+      "id": "37464242",
+      "name": "UCFL Division 3A",
+      "players": [
+        {
+          "personId": 660467,
+          "name": "DOYLE Led",
+          "shortName": "DOYLE  L.",
+          "minutesPlayed": 799,
+          "matchesPlayed": 19,
+          "fullMatchesPlayed": 3,
+          "goals": 3,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 0,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 19
+        },
+        {
+          "personId": 46556,
+          "name": "DUFFY Ian",
+          "shortName": "DUFFY I.",
+          "minutesPlayed": 884,
+          "matchesPlayed": 14,
+          "fullMatchesPlayed": 3,
+          "goals": 7,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 0,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 12
+        },
+        {
+          "personId": 564503,
+          "name": "DUNNE Mark",
+          "shortName": "DUNNE M.",
+          "minutesPlayed": 1627,
+          "matchesPlayed": 20,
+          "fullMatchesPlayed": 16,
+          "goals": 0,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 0,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 20
+        },
+        {
+          "personId": 422938,
+          "name": "DUNNE Stephen",
+          "shortName": "DUNNE  S.",
+          "minutesPlayed": 1780,
+          "matchesPlayed": 20,
+          "fullMatchesPlayed": 19,
+          "goals": 13,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 3,
+          "redCards": 0,
+          "captain": 20,
+          "lineupAppearanceEvidence": 20
+        },
+        {
+          "personId": 565142,
+          "name": "HAND Ross",
+          "shortName": "HAND R.",
+          "minutesPlayed": 1151,
+          "matchesPlayed": 17,
+          "fullMatchesPlayed": 9,
+          "goals": 0,
+          "assists": 1,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 0,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 17
+        },
+        {
+          "personId": 660084,
+          "name": "HENDERSON Ryan",
+          "shortName": "HENDERSON R.",
+          "minutesPlayed": 1319,
+          "matchesPlayed": 15,
+          "fullMatchesPlayed": 14,
+          "goals": 1,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 1,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 15
+        },
+        {
+          "personId": 36024,
+          "name": "KEARNS Jamie",
+          "shortName": "KEARNS J.",
+          "minutesPlayed": 1286,
+          "matchesPlayed": 16,
+          "fullMatchesPlayed": 11,
+          "goals": 1,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 4,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 15
+        },
+        {
+          "personId": 658488,
+          "name": "KIERNAN David",
+          "shortName": "KIERNAN D.",
+          "minutesPlayed": 941,
+          "matchesPlayed": 15,
+          "fullMatchesPlayed": 4,
+          "goals": 0,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 1,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 14
+        },
+        {
+          "personId": 291285,
+          "name": "MAHER Sean",
+          "shortName": "MAHER S.",
+          "minutesPlayed": 72,
+          "matchesPlayed": 3,
+          "fullMatchesPlayed": 0,
+          "goals": 0,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 0,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 3
+        },
+        {
+          "personId": 660085,
+          "name": "MCKENNA Ross",
+          "shortName": "MCKENNA  R.",
+          "minutesPlayed": 1467,
+          "matchesPlayed": 17,
+          "fullMatchesPlayed": 14,
+          "goals": 0,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 1,
+          "redCards": 0,
+          "captain": 1,
+          "lineupAppearanceEvidence": 17
+        },
+        {
+          "personId": 43314,
+          "name": "NEILAN Dean",
+          "shortName": "NEILAN D.",
+          "minutesPlayed": 221,
+          "matchesPlayed": 9,
+          "fullMatchesPlayed": 0,
+          "goals": 2,
+          "assists": 1,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 0,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 9
+        },
+        {
+          "personId": 501816,
+          "name": "PATCHELL Glen",
+          "shortName": "PATCHELL G.",
+          "minutesPlayed": 541,
+          "matchesPlayed": 15,
+          "fullMatchesPlayed": 3,
+          "goals": 0,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 2,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 15
+        },
+        {
+          "personId": 568824,
+          "name": "SOPER Mark",
+          "shortName": "SOPER M.",
+          "minutesPlayed": 828,
+          "matchesPlayed": 11,
+          "fullMatchesPlayed": 8,
+          "goals": 5,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 3,
+          "redCards": 1,
+          "captain": 0,
+          "lineupAppearanceEvidence": 11
+        },
+        {
+          "personId": 607261,
+          "name": "SRI-UTTHA Alec",
+          "shortName": "SRI-UTTHA A.",
+          "minutesPlayed": 1329,
+          "matchesPlayed": 19,
+          "fullMatchesPlayed": 5,
+          "goals": 4,
+          "assists": 1,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 2,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 19
+        }
+      ],
+      "matches": [
+        {
+          "matchId": 48498814,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-05-20T18:00:00.000Z",
+          "round": "47",
+          "homeTeam": "Bushy Athletic FC UCFL Division 3B",
+          "awayTeam": "Rialto FC",
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "teamSide": "home",
+          "goalsScored": [
+            {
+              "minute": 86,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 1,
+              "type": "START",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            },
+            {
+              "minute": 46,
+              "type": "START",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            },
+            {
+              "minute": 47,
+              "type": "YELLOW",
+              "personId": 36024,
+              "playerName": "KEARNS Jamie",
+              "homeTeam": true
+            },
+            {
+              "minute": 59,
+              "type": "YELLOW",
+              "personId": 594279,
+              "playerName": "COOLING Dean",
+              "homeTeam": false
+            },
+            {
+              "minute": 65,
+              "type": "YELLOW",
+              "personId": 187290,
+              "playerName": "CARROLL Glen",
+              "homeTeam": false
+            },
+            {
+              "minute": 65,
+              "type": "YELLOW",
+              "personId": 607039,
+              "playerName": "DALY Jamie",
+              "homeTeam": false
+            },
+            {
+              "minute": 67,
+              "type": "SUBSTITUTION",
+              "personId": 453905,
+              "playerName": "ALGUEM Andre",
+              "homeTeam": false
+            },
+            {
+              "minute": 67,
+              "type": "SUBSTITUTION",
+              "personId": 568824,
+              "playerName": "SOPER Mark",
+              "homeTeam": true
+            },
+            {
+              "minute": 69,
+              "type": "YELLOW",
+              "personId": 679674,
+              "playerName": "SUTCLIFFE Daniel",
+              "homeTeam": true
+            },
+            {
+              "minute": 74,
+              "type": "YELLOW",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": true
+            },
+            {
+              "minute": 75,
+              "type": "RED",
+              "personId": 187290,
+              "playerName": "CARROLL Glen",
+              "homeTeam": false
+            },
+            {
+              "minute": 77,
+              "type": "SUBSTITUTION",
+              "personId": 43314,
+              "playerName": "NEILAN Dean",
+              "homeTeam": true
+            },
+            {
+              "minute": 80,
+              "type": "RED",
+              "personId": 594267,
+              "playerName": "DOYLE Reece",
+              "homeTeam": false
+            },
+            {
+              "minute": 81,
+              "type": "YELLOW",
+              "personId": 659664,
+              "playerName": "HUDSON Jake",
+              "homeTeam": false
+            },
+            {
+              "minute": 86,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "homeTeam": true
+            },
+            {
+              "minute": 86,
+              "type": "YELLOW",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": true
+            },
+            {
+              "minute": 88,
+              "type": "SUBSTITUTION",
+              "personId": 660467,
+              "playerName": "DOYLE Led",
+              "homeTeam": true
+            },
+            {
+              "minute": 90,
+              "type": "YELLOW",
+              "personId": 222459,
+              "playerName": "LYNE Robert",
+              "homeTeam": false
+            },
+            {
+              "minute": 90,
+              "type": "YELLOW",
+              "personId": 568824,
+              "playerName": "SOPER Mark",
+              "homeTeam": true
+            },
+            {
+              "minute": null,
+              "type": "RED",
+              "personId": 222459,
+              "playerName": "LYNE Robert",
+              "homeTeam": false
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 625203,
+                "name": "KIERNAN Alan",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 36024,
+                "name": "KEARNS Jamie",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 679674,
+                "name": "SUTCLIFFE Daniel",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 660084,
+                "name": "HENDERSON Ryan",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 46556,
+                "name": "DUFFY Ian",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 162900,
+                "name": "TOWEY Shane",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 568824,
+                "name": "SOPER Mark",
+                "shirtNumber": 14
+              },
+              {
+                "personId": 43314,
+                "name": "NEILAN Dean",
+                "shirtNumber": 15
+              },
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 16
+              },
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 17
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 48202275,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-05-09T10:30:00.000Z",
+          "round": "45",
+          "homeTeam": "Phibsboro Club De Fútbol",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": 1,
+          "awayGoals": 2,
+          "teamSide": "away",
+          "goalsScored": [
+            {
+              "minute": 63,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "ownGoal": false
+            },
+            {
+              "minute": 66,
+              "type": "GOAL",
+              "personId": 660467,
+              "playerName": "DOYLE Led",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 60,
+              "type": "PENALTY",
+              "personId": 72505,
+              "playerName": "PATTERSON Jack",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 1,
+              "type": "START",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            },
+            {
+              "minute": 59,
+              "type": "YELLOW",
+              "personId": 607261,
+              "playerName": "SRI-UTTHA Alec",
+              "homeTeam": false
+            },
+            {
+              "minute": 60,
+              "type": "PENALTY",
+              "personId": 72505,
+              "playerName": "PATTERSON Jack",
+              "homeTeam": true
+            },
+            {
+              "minute": 63,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": false
+            },
+            {
+              "minute": 66,
+              "type": "GOAL",
+              "personId": 660467,
+              "playerName": "DOYLE Led",
+              "homeTeam": false
+            },
+            {
+              "minute": 75,
+              "type": "SUBSTITUTION",
+              "personId": 568824,
+              "playerName": "SOPER Mark",
+              "homeTeam": false
+            },
+            {
+              "minute": 81,
+              "type": "SUBSTITUTION",
+              "personId": 531555,
+              "playerName": "HARE Luke",
+              "homeTeam": true
+            },
+            {
+              "minute": 84,
+              "type": "SUBSTITUTION",
+              "personId": 565142,
+              "playerName": "HAND Ross",
+              "homeTeam": false
+            },
+            {
+              "minute": 90,
+              "type": "SUBSTITUTION",
+              "personId": 501816,
+              "playerName": "PATCHELL Glen",
+              "homeTeam": false
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 625203,
+                "name": "KIERNAN Alan",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 658488,
+                "name": "KIERNAN David",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 36024,
+                "name": "KEARNS Jamie",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 162900,
+                "name": "TOWEY Shane",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 46556,
+                "name": "DUFFY Ian",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 568824,
+                "name": "SOPER Mark",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 14
+              },
+              {
+                "personId": 221866,
+                "name": "DALY Jason",
+                "shirtNumber": 15
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 47899801,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-05-02T13:00:00.000Z",
+          "round": "43",
+          "homeTeam": "St. Mary's FC (Sandyford)",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": 0,
+          "awayGoals": 3,
+          "teamSide": "away",
+          "goalsScored": [
+            {
+              "minute": 8,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 20,
+              "type": "GOAL",
+              "personId": 52452,
+              "playerName": "LOUGHLIN Lorcan",
+              "ownGoal": false
+            },
+            {
+              "minute": 47,
+              "type": "GOAL",
+              "personId": 52452,
+              "playerName": "LOUGHLIN Lorcan",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 8,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "homeTeam": false
+            },
+            {
+              "minute": 20,
+              "type": "GOAL",
+              "personId": 52452,
+              "playerName": "LOUGHLIN Lorcan",
+              "homeTeam": true
+            },
+            {
+              "minute": 24,
+              "type": "YELLOW",
+              "personId": 660084,
+              "playerName": "HENDERSON Ryan",
+              "homeTeam": false
+            },
+            {
+              "minute": 42,
+              "type": "SUBSTITUTION",
+              "personId": 386490,
+              "playerName": "LENAHAN Ben",
+              "homeTeam": false
+            },
+            {
+              "minute": 47,
+              "type": "GOAL",
+              "personId": 52452,
+              "playerName": "LOUGHLIN Lorcan",
+              "homeTeam": true
+            },
+            {
+              "minute": 55,
+              "type": "SUBSTITUTION",
+              "personId": 711775,
+              "playerName": "NOONAN Keith",
+              "homeTeam": true
+            },
+            {
+              "minute": 60,
+              "type": "SUBSTITUTION",
+              "personId": 233541,
+              "playerName": "DOOLAN Aaron",
+              "homeTeam": true
+            },
+            {
+              "minute": 63,
+              "type": "SUBSTITUTION",
+              "personId": 660467,
+              "playerName": "DOYLE Led",
+              "homeTeam": false
+            },
+            {
+              "minute": 67,
+              "type": "SUBSTITUTION",
+              "personId": 178909,
+              "playerName": "KENNY Colm",
+              "homeTeam": true
+            },
+            {
+              "minute": 74,
+              "type": "YELLOW",
+              "personId": 679674,
+              "playerName": "SUTCLIFFE Daniel",
+              "homeTeam": false
+            },
+            {
+              "minute": 90,
+              "type": "SUBSTITUTION",
+              "personId": 291285,
+              "playerName": "MAHER Sean",
+              "homeTeam": false
+            },
+            {
+              "minute": null,
+              "type": "RED",
+              "personId": 386490,
+              "playerName": "LENAHAN Ben",
+              "homeTeam": false
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 625203,
+                "name": "KIERNAN Alan",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 36024,
+                "name": "KEARNS Jamie",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 679674,
+                "name": "SUTCLIFFE Daniel",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 660084,
+                "name": "HENDERSON Ryan",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 46556,
+                "name": "DUFFY Ian",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 162900,
+                "name": "TOWEY Shane",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 291285,
+                "name": "MAHER Sean",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 14
+              },
+              {
+                "personId": 386490,
+                "name": "LENAHAN Ben",
+                "shirtNumber": 15
+              },
+              {
+                "personId": 213475,
+                "name": "DUFFY Conor",
+                "shirtNumber": 16
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 47491165,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-04-25T10:30:00.000Z",
+          "round": "40",
+          "homeTeam": "Bushy Athletic FC UCFL Division 3B",
+          "awayTeam": "Phoenix Athletic FC",
+          "homeGoals": 6,
+          "awayGoals": 1,
+          "teamSide": "home",
+          "goalsScored": [
+            {
+              "minute": 27,
+              "type": "PENALTY",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "ownGoal": false
+            },
+            {
+              "minute": 45,
+              "type": "GOAL",
+              "personId": 607261,
+              "playerName": "SRI-UTTHA Alec",
+              "ownGoal": false
+            },
+            {
+              "minute": 58,
+              "type": "GOAL",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "ownGoal": false
+            },
+            {
+              "minute": 68,
+              "type": "GOAL",
+              "personId": 537856,
+              "playerName": "RYAN Evan",
+              "ownGoal": false
+            },
+            {
+              "minute": 76,
+              "type": "GOAL",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "ownGoal": false
+            },
+            {
+              "minute": 84,
+              "type": "GOAL",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 86,
+              "type": "GOAL",
+              "personId": 729277,
+              "playerName": "ADENIJI Afees",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 27,
+              "type": "PENALTY",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": true
+            },
+            {
+              "minute": 45,
+              "type": "GOAL",
+              "personId": 607261,
+              "playerName": "SRI-UTTHA Alec",
+              "homeTeam": true
+            },
+            {
+              "minute": 53,
+              "type": "SUBSTITUTION",
+              "personId": 553524,
+              "playerName": "TUNNICLIFFE Matthew",
+              "homeTeam": false
+            },
+            {
+              "minute": 54,
+              "type": "SUBSTITUTION",
+              "personId": 64336,
+              "playerName": "LAWLESS Karl",
+              "homeTeam": false
+            },
+            {
+              "minute": 58,
+              "type": "GOAL",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "homeTeam": true
+            },
+            {
+              "minute": 59,
+              "type": "SUBSTITUTION",
+              "personId": 721024,
+              "playerName": "BAFFOE Nevin",
+              "homeTeam": false
+            },
+            {
+              "minute": 59,
+              "type": "SUBSTITUTION",
+              "personId": 729277,
+              "playerName": "ADENIJI Afees",
+              "homeTeam": false
+            },
+            {
+              "minute": 68,
+              "type": "GOAL",
+              "personId": 537856,
+              "playerName": "RYAN Evan",
+              "homeTeam": true
+            },
+            {
+              "minute": 68,
+              "type": "SUBSTITUTION",
+              "personId": 43314,
+              "playerName": "NEILAN Dean",
+              "homeTeam": true
+            },
+            {
+              "minute": 68,
+              "type": "SUBSTITUTION",
+              "personId": 565142,
+              "playerName": "HAND Ross",
+              "homeTeam": true
+            },
+            {
+              "minute": 73,
+              "type": "SUBSTITUTION",
+              "personId": 501816,
+              "playerName": "PATCHELL Glen",
+              "homeTeam": true
+            },
+            {
+              "minute": 76,
+              "type": "GOAL",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "homeTeam": true
+            },
+            {
+              "minute": 80,
+              "type": "SUBSTITUTION",
+              "personId": 66239,
+              "playerName": "ALLIMATTI Abdulkhafil",
+              "homeTeam": false
+            },
+            {
+              "minute": 84,
+              "type": "GOAL",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "homeTeam": true
+            },
+            {
+              "minute": 86,
+              "type": "GOAL",
+              "personId": 729277,
+              "playerName": "ADENIJI Afees",
+              "homeTeam": false
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 625203,
+                "name": "KIERNAN Alan",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 658488,
+                "name": "KIERNAN David",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 679674,
+                "name": "SUTCLIFFE Daniel",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 36024,
+                "name": "KEARNS Jamie",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 537856,
+                "name": "RYAN Evan",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 46556,
+                "name": "DUFFY Ian",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 43314,
+                "name": "NEILAN Dean",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 14
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 47190527,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-04-18T12:15:00.000Z",
+          "round": "37",
+          "homeTeam": "St. Mary's FC (Sandyford)",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": null,
+          "awayGoals": null,
+          "teamSide": "away",
+          "goalsScored": [],
+          "goalsConceded": [],
+          "goalsConcededMissing": null,
+          "events": [],
+          "lineup": {
+            "starters": [],
+            "substitutes": []
+          }
+        },
+        {
+          "matchId": 46926364,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-04-15T17:45:00.000Z",
+          "round": "36",
+          "homeTeam": "Bushy Athletic FC UCFL Division 3B",
+          "awayTeam": "Ballyowen Celtic FC",
+          "homeGoals": 5,
+          "awayGoals": 0,
+          "teamSide": "home",
+          "goalsScored": [
+            {
+              "minute": 26,
+              "type": "GOAL",
+              "personId": 660084,
+              "playerName": "HENDERSON Ryan",
+              "ownGoal": false
+            },
+            {
+              "minute": 43,
+              "type": "GOAL",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "ownGoal": false
+            },
+            {
+              "minute": 54,
+              "type": "GOAL",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "ownGoal": false
+            },
+            {
+              "minute": 76,
+              "type": "GOAL",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "ownGoal": false
+            },
+            {
+              "minute": 88,
+              "type": "GOAL",
+              "personId": 213475,
+              "playerName": "DUFFY Conor",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 1,
+              "type": "START",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            },
+            {
+              "minute": 26,
+              "type": "GOAL",
+              "personId": 660084,
+              "playerName": "HENDERSON Ryan",
+              "homeTeam": true
+            },
+            {
+              "minute": 32,
+              "type": "SUBSTITUTION",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "homeTeam": true
+            },
+            {
+              "minute": 43,
+              "type": "GOAL",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "homeTeam": true
+            },
+            {
+              "minute": null,
+              "type": "END",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            },
+            {
+              "minute": 46,
+              "type": "SUBSTITUTION",
+              "personId": 530397,
+              "playerName": "POWER Joshua",
+              "homeTeam": false
+            },
+            {
+              "minute": 46,
+              "type": "SUBSTITUTION",
+              "personId": 293117,
+              "playerName": "LOWRY John",
+              "homeTeam": false
+            },
+            {
+              "minute": 46,
+              "type": "START",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            },
+            {
+              "minute": 54,
+              "type": "GOAL",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "homeTeam": true
+            },
+            {
+              "minute": 60,
+              "type": "YELLOW",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "homeTeam": true
+            },
+            {
+              "minute": 62,
+              "type": "SUBSTITUTION",
+              "personId": 373636,
+              "playerName": "SHORTT John Conor",
+              "homeTeam": false
+            },
+            {
+              "minute": 62,
+              "type": "SUBSTITUTION",
+              "personId": 353384,
+              "playerName": "PHILPOTT Gary",
+              "homeTeam": false
+            },
+            {
+              "minute": 65,
+              "type": "SUBSTITUTION",
+              "personId": 658488,
+              "playerName": "KIERNAN David",
+              "homeTeam": true
+            },
+            {
+              "minute": 71,
+              "type": "SUBSTITUTION",
+              "personId": 565142,
+              "playerName": "HAND Ross",
+              "homeTeam": true
+            },
+            {
+              "minute": 72,
+              "type": "SUBSTITUTION",
+              "personId": 277507,
+              "playerName": "SMITH Ciaran",
+              "homeTeam": false
+            },
+            {
+              "minute": 76,
+              "type": "GOAL",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "homeTeam": true
+            },
+            {
+              "minute": 84,
+              "type": "SUBSTITUTION",
+              "personId": 213475,
+              "playerName": "DUFFY Conor",
+              "homeTeam": true
+            },
+            {
+              "minute": 88,
+              "type": "GOAL",
+              "personId": 213475,
+              "playerName": "DUFFY Conor",
+              "homeTeam": true
+            },
+            {
+              "minute": null,
+              "type": "FULL_TIME",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 625203,
+                "name": "KIERNAN Alan",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 679674,
+                "name": "SUTCLIFFE Daniel",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 660084,
+                "name": "HENDERSON Ryan",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 537856,
+                "name": "RYAN Evan",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 162900,
+                "name": "TOWEY Shane",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 658488,
+                "name": "KIERNAN David",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 14
+              },
+              {
+                "personId": 46556,
+                "name": "DUFFY Ian",
+                "shirtNumber": 15
+              },
+              {
+                "personId": 213475,
+                "name": "DUFFY Conor",
+                "shirtNumber": 16
+              },
+              {
+                "personId": 291285,
+                "name": "MAHER Sean",
+                "shirtNumber": 17
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 46925985,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-04-13T17:45:00.000Z",
+          "round": "35",
+          "homeTeam": "Bushy Athletic FC UCFL Division 3B",
+          "awayTeam": "Griffeen Valley FC",
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "teamSide": "home",
+          "goalsScored": [],
+          "goalsConceded": [],
+          "goalsConcededMissing": 0,
+          "events": [],
+          "lineup": {
+            "starters": [],
+            "substitutes": []
+          }
+        },
+        {
+          "matchId": 46885381,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-04-11T10:00:00.000Z",
+          "round": "34",
+          "homeTeam": "Whitechurch FC",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "teamSide": "away",
+          "goalsScored": [
+            {
+              "minute": 79,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 34,
+              "type": "GOAL",
+              "personId": 716416,
+              "playerName": "N/A",
+              "ownGoal": false
+            },
+            {
+              "minute": 65,
+              "type": "GOAL",
+              "personId": 716416,
+              "playerName": "N/A",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 34,
+              "type": "GOAL",
+              "personId": 716416,
+              "playerName": "N/A",
+              "homeTeam": true
+            },
+            {
+              "minute": 39,
+              "type": "YELLOW",
+              "personId": 624558,
+              "playerName": "O'CONNOR Ross",
+              "homeTeam": true
+            },
+            {
+              "minute": 40,
+              "type": "YELLOW",
+              "personId": 540729,
+              "playerName": "MURPHY Jack",
+              "homeTeam": true
+            },
+            {
+              "minute": 49,
+              "type": "YELLOW",
+              "personId": 220354,
+              "playerName": "ROSSITER Ben",
+              "homeTeam": true
+            },
+            {
+              "minute": 60,
+              "type": "SUBSTITUTION",
+              "personId": 609048,
+              "playerName": "LINEHAN Daniel",
+              "homeTeam": true
+            },
+            {
+              "minute": 60,
+              "type": "SUBSTITUTION",
+              "personId": 540756,
+              "playerName": "DOYLE Sean",
+              "homeTeam": true
+            },
+            {
+              "minute": 63,
+              "type": "SUBSTITUTION",
+              "personId": 537856,
+              "playerName": "RYAN Evan",
+              "homeTeam": false
+            },
+            {
+              "minute": 65,
+              "type": "GOAL",
+              "personId": 716416,
+              "playerName": "N/A",
+              "homeTeam": true
+            },
+            {
+              "minute": 67,
+              "type": "YELLOW",
+              "personId": 540756,
+              "playerName": "DOYLE Sean",
+              "homeTeam": true
+            },
+            {
+              "minute": 73,
+              "type": "SUBSTITUTION",
+              "personId": 724526,
+              "playerName": "N/A",
+              "homeTeam": true
+            },
+            {
+              "minute": 78,
+              "type": "SUBSTITUTION",
+              "personId": 660467,
+              "playerName": "DOYLE Led",
+              "homeTeam": false
+            },
+            {
+              "minute": 79,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": false
+            },
+            {
+              "minute": 86,
+              "type": "SUBSTITUTION",
+              "personId": 501816,
+              "playerName": "PATCHELL Glen",
+              "homeTeam": false
+            },
+            {
+              "minute": 90,
+              "type": "SUBSTITUTION",
+              "personId": 249002,
+              "playerName": "NEILAN Adam",
+              "homeTeam": false
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 625203,
+                "name": "KIERNAN Alan",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 658488,
+                "name": "KIERNAN David",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 36024,
+                "name": "KEARNS Jamie",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 660084,
+                "name": "HENDERSON Ryan",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 386490,
+                "name": "LENAHAN Ben",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 43314,
+                "name": "NEILAN Dean",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 537856,
+                "name": "RYAN Evan",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 249002,
+                "name": "NEILAN Adam",
+                "shirtNumber": 14
+              },
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 15
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 46524325,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-04-08T17:30:00.000Z",
+          "round": "33",
+          "homeTeam": "Exodus FC",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": 0,
+          "awayGoals": 2,
+          "teamSide": "away",
+          "goalsScored": [
+            {
+              "minute": 6,
+              "type": "GOAL",
+              "personId": 43314,
+              "playerName": "NEILAN Dean",
+              "ownGoal": false
+            },
+            {
+              "minute": 21,
+              "type": "GOAL",
+              "personId": 43314,
+              "playerName": "NEILAN Dean",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 6,
+              "type": "GOAL",
+              "personId": 43314,
+              "playerName": "NEILAN Dean",
+              "homeTeam": false
+            },
+            {
+              "minute": 21,
+              "type": "GOAL",
+              "personId": 43314,
+              "playerName": "NEILAN Dean",
+              "homeTeam": false
+            },
+            {
+              "minute": 45,
+              "type": "SUBSTITUTION",
+              "personId": 477226,
+              "playerName": "ROLON Jonathan",
+              "homeTeam": true
+            },
+            {
+              "minute": 57,
+              "type": "YELLOW",
+              "personId": 471889,
+              "playerName": "ROLON Alan",
+              "homeTeam": true
+            },
+            {
+              "minute": 61,
+              "type": "SUBSTITUTION",
+              "personId": 471890,
+              "playerName": "ALAN Christian",
+              "homeTeam": true
+            },
+            {
+              "minute": 61,
+              "type": "SUBSTITUTION",
+              "personId": 221866,
+              "playerName": "DALY Jason",
+              "homeTeam": false
+            },
+            {
+              "minute": 61,
+              "type": "SUBSTITUTION",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "homeTeam": false
+            },
+            {
+              "minute": 71,
+              "type": "SUBSTITUTION",
+              "personId": 598100,
+              "playerName": "PEREZ Jose",
+              "homeTeam": true
+            },
+            {
+              "minute": 79,
+              "type": "YELLOW",
+              "personId": 471890,
+              "playerName": "ALAN Christian",
+              "homeTeam": true
+            },
+            {
+              "minute": 84,
+              "type": "SUBSTITUTION",
+              "personId": 233632,
+              "playerName": "SANCHEZ Yonnathan",
+              "homeTeam": true
+            },
+            {
+              "minute": 87,
+              "type": "SUBSTITUTION",
+              "personId": 501816,
+              "playerName": "PATCHELL Glen",
+              "homeTeam": false
+            },
+            {
+              "minute": 89,
+              "type": "SUBSTITUTION",
+              "personId": 213475,
+              "playerName": "DUFFY Conor",
+              "homeTeam": false
+            },
+            {
+              "minute": 89,
+              "type": "YELLOW",
+              "personId": 477226,
+              "playerName": "ROLON Jonathan",
+              "homeTeam": true
+            },
+            {
+              "minute": 90,
+              "type": "YELLOW",
+              "personId": 635727,
+              "playerName": "GONZALEZ Adrian",
+              "homeTeam": true
+            },
+            {
+              "minute": 90,
+              "type": "YELLOW",
+              "personId": 597467,
+              "playerName": "MILGRAM Uriel",
+              "homeTeam": true
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 625203,
+                "name": "KIERNAN Alan",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 658488,
+                "name": "KIERNAN David",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 36024,
+                "name": "KEARNS Jamie",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 660084,
+                "name": "HENDERSON Ryan",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 162900,
+                "name": "TOWEY Shane",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 43314,
+                "name": "NEILAN Dean",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 46556,
+                "name": "DUFFY Ian",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 221866,
+                "name": "DALY Jason",
+                "shirtNumber": 14
+              },
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 15
+              },
+              {
+                "personId": 213475,
+                "name": "DUFFY Conor",
+                "shirtNumber": 16
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 46445811,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-04-04T10:30:00.000Z",
+          "round": "32",
+          "homeTeam": "Bushy Athletic FC UCFL Division 3B",
+          "awayTeam": "Santry Forest FC",
+          "homeGoals": 4,
+          "awayGoals": 2,
+          "teamSide": "home",
+          "goalsScored": [
+            {
+              "minute": 26,
+              "type": "GOAL",
+              "personId": 607261,
+              "playerName": "SRI-UTTHA Alec",
+              "ownGoal": false
+            },
+            {
+              "minute": 43,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "ownGoal": false
+            },
+            {
+              "minute": 51,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "ownGoal": false
+            },
+            {
+              "minute": 90,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 4,
+              "type": "GOAL",
+              "personId": 247240,
+              "playerName": "DUNNE Callum",
+              "ownGoal": false
+            },
+            {
+              "minute": 37,
+              "type": "GOAL",
+              "personId": 610606,
+              "playerName": "WALSH Dylan",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 1,
+              "type": "START",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            },
+            {
+              "minute": 4,
+              "type": "GOAL",
+              "personId": 247240,
+              "playerName": "DUNNE Callum",
+              "homeTeam": false
+            },
+            {
+              "minute": 26,
+              "type": "GOAL",
+              "personId": 607261,
+              "playerName": "SRI-UTTHA Alec",
+              "homeTeam": true
+            },
+            {
+              "minute": 37,
+              "type": "GOAL",
+              "personId": 610606,
+              "playerName": "WALSH Dylan",
+              "homeTeam": false
+            },
+            {
+              "minute": 43,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "homeTeam": true
+            },
+            {
+              "minute": 51,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "homeTeam": true
+            },
+            {
+              "minute": 63,
+              "type": "SUBSTITUTION",
+              "personId": 161210,
+              "playerName": "DOLAN Scott",
+              "homeTeam": false
+            },
+            {
+              "minute": 70,
+              "type": "SUBSTITUTION",
+              "personId": 32284,
+              "playerName": "GAFFNEY Daniel",
+              "homeTeam": false
+            },
+            {
+              "minute": 74,
+              "type": "SUBSTITUTION",
+              "personId": 233072,
+              "playerName": "CULLEN Owen",
+              "homeTeam": false
+            },
+            {
+              "minute": 75,
+              "type": "SUBSTITUTION",
+              "personId": 43314,
+              "playerName": "NEILAN Dean",
+              "homeTeam": true
+            },
+            {
+              "minute": 75,
+              "type": "SUBSTITUTION",
+              "personId": 660467,
+              "playerName": "DOYLE Led",
+              "homeTeam": true
+            },
+            {
+              "minute": 90,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "homeTeam": true
+            },
+            {
+              "minute": 90,
+              "type": "SUBSTITUTION",
+              "personId": 307867,
+              "playerName": "DEVEREUX Gavin",
+              "homeTeam": true
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 658488,
+                "name": "KIERNAN David",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 679674,
+                "name": "SUTCLIFFE Daniel",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 660084,
+                "name": "HENDERSON Ryan",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 46556,
+                "name": "DUFFY Ian",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 386490,
+                "name": "LENAHAN Ben",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 162900,
+                "name": "TOWEY Shane",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 221866,
+                "name": "DALY Jason",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 43314,
+                "name": "NEILAN Dean",
+                "shirtNumber": 14
+              },
+              {
+                "personId": 307867,
+                "name": "DEVEREUX Gavin",
+                "shirtNumber": 15
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 46183485,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-04-01T17:30:00.000Z",
+          "round": "31",
+          "homeTeam": "Rialto FC",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": 1,
+          "awayGoals": 2,
+          "teamSide": "away",
+          "goalsScored": [
+            {
+              "minute": 12,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "ownGoal": false
+            },
+            {
+              "minute": 61,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 64,
+              "type": "GOAL",
+              "personId": 187290,
+              "playerName": "CARROLL Glen",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 12,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "homeTeam": false
+            },
+            {
+              "minute": 50,
+              "type": "SUBSTITUTION",
+              "personId": 564503,
+              "playerName": "DUNNE Mark",
+              "homeTeam": false
+            },
+            {
+              "minute": 56,
+              "type": "YELLOW",
+              "personId": 36024,
+              "playerName": "KEARNS Jamie",
+              "homeTeam": false
+            },
+            {
+              "minute": 58,
+              "type": "YELLOW",
+              "personId": 48298,
+              "playerName": "MOORE Desmond",
+              "homeTeam": true
+            },
+            {
+              "minute": 61,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "homeTeam": false
+            },
+            {
+              "minute": 64,
+              "type": "GOAL",
+              "personId": 187290,
+              "playerName": "CARROLL Glen",
+              "homeTeam": true
+            },
+            {
+              "minute": 65,
+              "type": "SUBSTITUTION",
+              "personId": 453905,
+              "playerName": "ALGUEM Andre",
+              "homeTeam": true
+            },
+            {
+              "minute": 72,
+              "type": "SUBSTITUTION",
+              "personId": 43314,
+              "playerName": "NEILAN Dean",
+              "homeTeam": false
+            },
+            {
+              "minute": 73,
+              "type": "SUBSTITUTION",
+              "personId": 676353,
+              "playerName": "CLIFFORD Daniel",
+              "homeTeam": true
+            },
+            {
+              "minute": 76,
+              "type": "YELLOW",
+              "personId": 547015,
+              "playerName": "KELLY Derek",
+              "homeTeam": true
+            },
+            {
+              "minute": 78,
+              "type": "SUBSTITUTION",
+              "personId": 660467,
+              "playerName": "DOYLE Led",
+              "homeTeam": false
+            },
+            {
+              "minute": 80,
+              "type": "SUBSTITUTION",
+              "personId": 617688,
+              "playerName": "LAMBE Keith",
+              "homeTeam": true
+            },
+            {
+              "minute": 87,
+              "type": "YELLOW",
+              "personId": 222459,
+              "playerName": "LYNE Robert",
+              "homeTeam": true
+            },
+            {
+              "minute": 87,
+              "type": "YELLOW",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": false
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 625203,
+                "name": "KIERNAN Alan",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 658488,
+                "name": "KIERNAN David",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 36024,
+                "name": "KEARNS Jamie",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 679674,
+                "name": "SUTCLIFFE Daniel",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 660084,
+                "name": "HENDERSON Ryan",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 46556,
+                "name": "DUFFY Ian",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 162900,
+                "name": "TOWEY Shane",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 43314,
+                "name": "NEILAN Dean",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 14
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 46164501,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-03-28T11:30:00.000Z",
+          "round": "30",
+          "homeTeam": "Bushy Athletic FC UCFL Division 3B",
+          "awayTeam": "Drumcondra AFC UCFL Division 3A",
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "teamSide": "home",
+          "goalsScored": [
+            {
+              "minute": 27,
+              "type": "GOAL",
+              "personId": 607261,
+              "playerName": "SRI-UTTHA Alec",
+              "ownGoal": false
+            },
+            {
+              "minute": 60,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "ownGoal": false
+            },
+            {
+              "minute": 63,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 38,
+              "type": "GOAL",
+              "personId": 157587,
+              "playerName": "SALMON Scott",
+              "ownGoal": false
+            },
+            {
+              "minute": 44,
+              "type": "GOAL",
+              "personId": 157587,
+              "playerName": "SALMON Scott",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 27,
+              "type": "GOAL",
+              "personId": 607261,
+              "playerName": "SRI-UTTHA Alec",
+              "homeTeam": true
+            },
+            {
+              "minute": 38,
+              "type": "GOAL",
+              "personId": 157587,
+              "playerName": "SALMON Scott",
+              "homeTeam": false
+            },
+            {
+              "minute": 44,
+              "type": "GOAL",
+              "personId": 157587,
+              "playerName": "SALMON Scott",
+              "homeTeam": false
+            },
+            {
+              "minute": 57,
+              "type": "SUBSTITUTION",
+              "personId": 667958,
+              "playerName": "DALY Cian",
+              "homeTeam": false
+            },
+            {
+              "minute": 60,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": true
+            },
+            {
+              "minute": 62,
+              "type": "SUBSTITUTION",
+              "personId": 658488,
+              "playerName": "KIERNAN David",
+              "homeTeam": true
+            },
+            {
+              "minute": 63,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "homeTeam": true
+            },
+            {
+              "minute": 67,
+              "type": "YELLOW",
+              "personId": 667958,
+              "playerName": "DALY Cian",
+              "homeTeam": false
+            },
+            {
+              "minute": 76,
+              "type": "YELLOW",
+              "personId": 466645,
+              "playerName": "LAWLESS John",
+              "homeTeam": false
+            },
+            {
+              "minute": 81,
+              "type": "YELLOW",
+              "personId": 291100,
+              "playerName": "WARD FURPHY Adam",
+              "homeTeam": false
+            },
+            {
+              "minute": 84,
+              "type": "SUBSTITUTION",
+              "personId": 43314,
+              "playerName": "NEILAN Dean",
+              "homeTeam": true
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 625203,
+                "name": "KIERNAN Alan",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 36024,
+                "name": "KEARNS Jamie",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 660084,
+                "name": "HENDERSON Ryan",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 162900,
+                "name": "TOWEY Shane",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 46556,
+                "name": "DUFFY Ian",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 43314,
+                "name": "NEILAN Dean",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 658488,
+                "name": "KIERNAN David",
+                "shirtNumber": 14
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 45886896,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-03-21T11:30:00.000Z",
+          "round": "29",
+          "homeTeam": "Phoenix Athletic FC",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": 0,
+          "awayGoals": 5,
+          "teamSide": "away",
+          "goalsScored": [
+            {
+              "minute": 7,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "ownGoal": false
+            },
+            {
+              "minute": 13,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "ownGoal": false
+            },
+            {
+              "minute": 45,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "ownGoal": false
+            },
+            {
+              "minute": 53,
+              "type": "GOAL",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "ownGoal": false
+            },
+            {
+              "minute": 58,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 7,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": false
+            },
+            {
+              "minute": 13,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "homeTeam": false
+            },
+            {
+              "minute": 39,
+              "type": "SUBSTITUTION",
+              "personId": 374484,
+              "playerName": "O'NEILL Marcus",
+              "homeTeam": true
+            },
+            {
+              "minute": 45,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": false
+            },
+            {
+              "minute": 46,
+              "type": "SUBSTITUTION",
+              "personId": 577201,
+              "playerName": "KELESIDIS Alexandros",
+              "homeTeam": true
+            },
+            {
+              "minute": 53,
+              "type": "GOAL",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "homeTeam": false
+            },
+            {
+              "minute": 58,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "homeTeam": false
+            },
+            {
+              "minute": 60,
+              "type": "SUBSTITUTION",
+              "personId": 251711,
+              "playerName": "ILIE Cosmin-Genovel",
+              "homeTeam": true
+            },
+            {
+              "minute": 61,
+              "type": "SUBSTITUTION",
+              "personId": 658488,
+              "playerName": "KIERNAN David",
+              "homeTeam": false
+            },
+            {
+              "minute": 61,
+              "type": "SUBSTITUTION",
+              "personId": 537856,
+              "playerName": "RYAN Evan",
+              "homeTeam": false
+            },
+            {
+              "minute": 64,
+              "type": "SUBSTITUTION",
+              "personId": 230976,
+              "playerName": "BURKE Paul",
+              "homeTeam": true
+            },
+            {
+              "minute": 71,
+              "type": "SUBSTITUTION",
+              "personId": 660467,
+              "playerName": "DOYLE Led",
+              "homeTeam": false
+            },
+            {
+              "minute": 71,
+              "type": "SUBSTITUTION",
+              "personId": 446387,
+              "playerName": "BURKE Jamie",
+              "homeTeam": true
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 625203,
+                "name": "KIERNAN Alan",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 36024,
+                "name": "KEARNS Jamie",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 660084,
+                "name": "HENDERSON Ryan",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 46556,
+                "name": "DUFFY Ian",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 162900,
+                "name": "TOWEY Shane",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 537856,
+                "name": "RYAN Evan",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 658488,
+                "name": "KIERNAN David",
+                "shirtNumber": 14
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 45517196,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-03-14T11:30:00.000Z",
+          "round": "28",
+          "homeTeam": "Bushy Athletic FC UCFL Division 3B",
+          "awayTeam": "Whitechurch FC",
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "teamSide": "home",
+          "goalsScored": [
+            {
+              "minute": 5,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "ownGoal": false
+            },
+            {
+              "minute": 33,
+              "type": "GOAL",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "ownGoal": false
+            },
+            {
+              "minute": 80,
+              "type": "GOAL",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 5,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": true
+            },
+            {
+              "minute": 33,
+              "type": "GOAL",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "homeTeam": true
+            },
+            {
+              "minute": 46,
+              "type": "SUBSTITUTION",
+              "personId": 537856,
+              "playerName": "RYAN Evan",
+              "homeTeam": true
+            },
+            {
+              "minute": 55,
+              "type": "SUBSTITUTION",
+              "personId": 724526,
+              "playerName": "N/A",
+              "homeTeam": false
+            },
+            {
+              "minute": 65,
+              "type": "SUBSTITUTION",
+              "personId": 658488,
+              "playerName": "KIERNAN David",
+              "homeTeam": true
+            },
+            {
+              "minute": 72,
+              "type": "SUBSTITUTION",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "homeTeam": true
+            },
+            {
+              "minute": 72,
+              "type": "SUBSTITUTION",
+              "personId": 624996,
+              "playerName": "BROGAN Sean",
+              "homeTeam": false
+            },
+            {
+              "minute": 80,
+              "type": "SUBSTITUTION",
+              "personId": 43314,
+              "playerName": "NEILAN Dean",
+              "homeTeam": true
+            },
+            {
+              "minute": 80,
+              "type": "SUBSTITUTION",
+              "personId": 501816,
+              "playerName": "PATCHELL Glen",
+              "homeTeam": true
+            },
+            {
+              "minute": 80,
+              "type": "GOAL",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "homeTeam": true
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 625203,
+                "name": "KIERNAN Alan",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 36024,
+                "name": "KEARNS Jamie",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 386490,
+                "name": "LENAHAN Ben",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 568824,
+                "name": "SOPER Mark",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 43314,
+                "name": "NEILAN Dean",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 658488,
+                "name": "KIERNAN David",
+                "shirtNumber": 14
+              },
+              {
+                "personId": 46556,
+                "name": "DUFFY Ian",
+                "shirtNumber": 15
+              },
+              {
+                "personId": 537856,
+                "name": "RYAN Evan",
+                "shirtNumber": 16
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 45353951,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-03-07T13:30:00.000Z",
+          "round": "27",
+          "homeTeam": "Griffeen Valley FC",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": 1,
+          "awayGoals": 3,
+          "teamSide": "away",
+          "goalsScored": [
+            {
+              "minute": 2,
+              "type": "GOAL",
+              "personId": 660467,
+              "playerName": "DOYLE Led",
+              "ownGoal": false
+            },
+            {
+              "minute": 3,
+              "type": "GOAL",
+              "personId": 36024,
+              "playerName": "KEARNS Jamie",
+              "ownGoal": false
+            },
+            {
+              "minute": 87,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 39,
+              "type": "GOAL",
+              "personId": 534163,
+              "playerName": "HUI Daniel",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 2,
+              "type": "GOAL",
+              "personId": 660467,
+              "playerName": "DOYLE Led",
+              "homeTeam": false
+            },
+            {
+              "minute": 3,
+              "type": "GOAL",
+              "personId": 36024,
+              "playerName": "KEARNS Jamie",
+              "homeTeam": false
+            },
+            {
+              "minute": 27,
+              "type": "YELLOW",
+              "personId": 235545,
+              "playerName": "STONE William",
+              "homeTeam": true
+            },
+            {
+              "minute": 37,
+              "type": "YELLOW",
+              "personId": 568824,
+              "playerName": "SOPER Mark",
+              "homeTeam": false
+            },
+            {
+              "minute": 39,
+              "type": "GOAL",
+              "personId": 534163,
+              "playerName": "HUI Daniel",
+              "homeTeam": true
+            },
+            {
+              "minute": 45,
+              "type": "SUBSTITUTION",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "homeTeam": false
+            },
+            {
+              "minute": 63,
+              "type": "YELLOW",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "homeTeam": false
+            },
+            {
+              "minute": 70,
+              "type": "SUBSTITUTION",
+              "personId": 501816,
+              "playerName": "PATCHELL Glen",
+              "homeTeam": false
+            },
+            {
+              "minute": 82,
+              "type": "SUBSTITUTION",
+              "personId": 43314,
+              "playerName": "NEILAN Dean",
+              "homeTeam": false
+            },
+            {
+              "minute": 86,
+              "type": "YELLOW",
+              "personId": 235536,
+              "playerName": "CORCORAN Jack",
+              "homeTeam": true
+            },
+            {
+              "minute": 87,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "homeTeam": false
+            },
+            {
+              "minute": 88,
+              "type": "SUBSTITUTION",
+              "personId": 564503,
+              "playerName": "DUNNE Mark",
+              "homeTeam": false
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 625203,
+                "name": "KIERNAN Alan",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 36024,
+                "name": "KEARNS Jamie",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 679674,
+                "name": "SUTCLIFFE Daniel",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 386490,
+                "name": "LENAHAN Ben",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 568824,
+                "name": "SOPER Mark",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 162900,
+                "name": "TOWEY Shane",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 43314,
+                "name": "NEILAN Dean",
+                "shirtNumber": 14
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 15
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 44692454,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-02-21T11:30:00.000Z",
+          "round": "25",
+          "homeTeam": "Phoenix Athletic FC",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": null,
+          "awayGoals": null,
+          "teamSide": "away",
+          "goalsScored": [],
+          "goalsConceded": [],
+          "goalsConcededMissing": null,
+          "events": [],
+          "lineup": {
+            "starters": [],
+            "substitutes": []
+          }
+        },
+        {
+          "matchId": 44558086,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-02-14T11:30:00.000Z",
+          "round": "24",
+          "homeTeam": "Griffeen Valley FC",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": null,
+          "awayGoals": null,
+          "teamSide": "away",
+          "goalsScored": [],
+          "goalsConceded": [],
+          "goalsConcededMissing": null,
+          "events": [],
+          "lineup": {
+            "starters": [],
+            "substitutes": []
+          }
+        },
+        {
+          "matchId": 37619718,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-01-24T13:30:00.000Z",
+          "round": "21",
+          "homeTeam": "Phoenix Athletic FC",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": null,
+          "awayGoals": null,
+          "teamSide": "away",
+          "goalsScored": [],
+          "goalsConceded": [],
+          "goalsConcededMissing": null,
+          "events": [],
+          "lineup": {
+            "starters": [],
+            "substitutes": []
+          }
+        },
+        {
+          "matchId": 37619710,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2026-01-17T12:00:00.000Z",
+          "round": "20",
+          "homeTeam": "Griffeen Valley FC",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": null,
+          "awayGoals": null,
+          "teamSide": "away",
+          "goalsScored": [],
+          "goalsConceded": [],
+          "goalsConcededMissing": null,
+          "events": [],
+          "lineup": {
+            "starters": [],
+            "substitutes": []
+          }
+        },
+        {
+          "matchId": 37619699,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2025-12-13T11:30:00.000Z",
+          "round": "18",
+          "homeTeam": "Drumcondra AFC UCFL Division 3A",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": 5,
+          "awayGoals": 2,
+          "teamSide": "away",
+          "goalsScored": [
+            {
+              "minute": 19,
+              "type": "GOAL",
+              "personId": 660467,
+              "playerName": "DOYLE Led",
+              "ownGoal": false
+            },
+            {
+              "minute": 82,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 1,
+              "type": "GOAL",
+              "personId": 157587,
+              "playerName": "SALMON Scott",
+              "ownGoal": false
+            },
+            {
+              "minute": 6,
+              "type": "GOAL",
+              "personId": 405966,
+              "playerName": "BERRY Eoin",
+              "ownGoal": false
+            },
+            {
+              "minute": 12,
+              "type": "GOAL",
+              "personId": 405966,
+              "playerName": "BERRY Eoin",
+              "ownGoal": false
+            },
+            {
+              "minute": 54,
+              "type": "GOAL",
+              "personId": 157587,
+              "playerName": "SALMON Scott",
+              "ownGoal": false
+            },
+            {
+              "minute": 90,
+              "type": "GOAL",
+              "personId": 405966,
+              "playerName": "BERRY Eoin",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 1,
+              "type": "GOAL",
+              "personId": 157587,
+              "playerName": "SALMON Scott",
+              "homeTeam": true
+            },
+            {
+              "minute": 6,
+              "type": "GOAL",
+              "personId": 405966,
+              "playerName": "BERRY Eoin",
+              "homeTeam": true
+            },
+            {
+              "minute": 12,
+              "type": "GOAL",
+              "personId": 405966,
+              "playerName": "BERRY Eoin",
+              "homeTeam": true
+            },
+            {
+              "minute": 19,
+              "type": "GOAL",
+              "personId": 660467,
+              "playerName": "DOYLE Led",
+              "homeTeam": false
+            },
+            {
+              "minute": 47,
+              "type": "SUBSTITUTION",
+              "personId": 81709,
+              "playerName": "NOLAN Joshua",
+              "homeTeam": true
+            },
+            {
+              "minute": 54,
+              "type": "GOAL",
+              "personId": 157587,
+              "playerName": "SALMON Scott",
+              "homeTeam": true
+            },
+            {
+              "minute": 57,
+              "type": "SUBSTITUTION",
+              "personId": 264400,
+              "playerName": "MCMANUS Fionn",
+              "homeTeam": true
+            },
+            {
+              "minute": 61,
+              "type": "SUBSTITUTION",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "homeTeam": false
+            },
+            {
+              "minute": 66,
+              "type": "SUBSTITUTION",
+              "personId": 667958,
+              "playerName": "DALY Cian",
+              "homeTeam": true
+            },
+            {
+              "minute": 78,
+              "type": "SUBSTITUTION",
+              "personId": 81794,
+              "playerName": "MOLONEY Daithi",
+              "homeTeam": true
+            },
+            {
+              "minute": 80,
+              "type": "SUBSTITUTION",
+              "personId": 192297,
+              "playerName": "RYAN Jack",
+              "homeTeam": true
+            },
+            {
+              "minute": 82,
+              "type": "GOAL",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "homeTeam": false
+            },
+            {
+              "minute": 82,
+              "type": "YELLOW",
+              "personId": 36024,
+              "playerName": "KEARNS Jamie",
+              "homeTeam": false
+            },
+            {
+              "minute": 90,
+              "type": "GOAL",
+              "personId": 405966,
+              "playerName": "BERRY Eoin",
+              "homeTeam": true
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 66128,
+                "name": "POWELL Killian",
+                "shirtNumber": 16
+              },
+              {
+                "personId": 36024,
+                "name": "KEARNS Jamie",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 221866,
+                "name": "DALY Jason",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 568824,
+                "name": "SOPER Mark",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 162900,
+                "name": "TOWEY Shane",
+                "shirtNumber": 12
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 37619696,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2025-12-06T12:00:00.000Z",
+          "round": "17",
+          "homeTeam": "Griffeen Valley FC",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": null,
+          "awayGoals": null,
+          "teamSide": "away",
+          "goalsScored": [],
+          "goalsConceded": [],
+          "goalsConcededMissing": null,
+          "events": [],
+          "lineup": {
+            "starters": [],
+            "substitutes": []
+          }
+        },
+        {
+          "matchId": 37619686,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2025-11-29T11:30:00.000Z",
+          "round": "16",
+          "homeTeam": "Drumcondra AFC UCFL Division 3A",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": null,
+          "awayGoals": null,
+          "teamSide": "away",
+          "goalsScored": [],
+          "goalsConceded": [],
+          "goalsConcededMissing": null,
+          "events": [],
+          "lineup": {
+            "starters": [],
+            "substitutes": []
+          }
+        },
+        {
+          "matchId": 37619684,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2025-11-22T13:30:00.000Z",
+          "round": "15",
+          "homeTeam": "Bushy Athletic FC UCFL Division 3B",
+          "awayTeam": "Exodus FC",
+          "homeGoals": 6,
+          "awayGoals": 2,
+          "teamSide": "home",
+          "goalsScored": [
+            {
+              "minute": 3,
+              "type": "GOAL",
+              "personId": 568824,
+              "playerName": "SOPER Mark",
+              "ownGoal": false
+            },
+            {
+              "minute": 25,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "ownGoal": false
+            },
+            {
+              "minute": 46,
+              "type": "GOAL",
+              "personId": 568824,
+              "playerName": "SOPER Mark",
+              "ownGoal": false
+            },
+            {
+              "minute": 54,
+              "type": "GOAL",
+              "personId": 537856,
+              "playerName": "RYAN Evan",
+              "ownGoal": false
+            },
+            {
+              "minute": 55,
+              "type": "GOAL",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "ownGoal": false
+            },
+            {
+              "minute": 58,
+              "type": "GOAL",
+              "personId": 537856,
+              "playerName": "RYAN Evan",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 52,
+              "type": "PENALTY",
+              "personId": 635727,
+              "playerName": "GONZALEZ Adrian",
+              "ownGoal": false
+            },
+            {
+              "minute": 72,
+              "type": "PENALTY",
+              "personId": 477226,
+              "playerName": "ROLON Jonathan",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 1,
+              "type": "START",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            },
+            {
+              "minute": 3,
+              "type": "GOAL",
+              "personId": 568824,
+              "playerName": "SOPER Mark",
+              "homeTeam": true
+            },
+            {
+              "minute": 25,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": true
+            },
+            {
+              "minute": 31,
+              "type": "YELLOW",
+              "personId": 598100,
+              "playerName": "PEREZ Jose",
+              "homeTeam": false
+            },
+            {
+              "minute": 33,
+              "type": "YELLOW",
+              "personId": 36024,
+              "playerName": "KEARNS Jamie",
+              "homeTeam": true
+            },
+            {
+              "minute": 46,
+              "type": "START",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            },
+            {
+              "minute": 46,
+              "type": "SUBSTITUTION",
+              "personId": 472748,
+              "playerName": "MINONES Dario",
+              "homeTeam": false
+            },
+            {
+              "minute": 46,
+              "type": "SUBSTITUTION",
+              "personId": 477226,
+              "playerName": "ROLON Jonathan",
+              "homeTeam": false
+            },
+            {
+              "minute": 46,
+              "type": "SUBSTITUTION",
+              "personId": 572761,
+              "playerName": "CACERES Maximiliano",
+              "homeTeam": false
+            },
+            {
+              "minute": 46,
+              "type": "GOAL",
+              "personId": 568824,
+              "playerName": "SOPER Mark",
+              "homeTeam": true
+            },
+            {
+              "minute": 52,
+              "type": "PENALTY",
+              "personId": 635727,
+              "playerName": "GONZALEZ Adrian",
+              "homeTeam": false
+            },
+            {
+              "minute": 54,
+              "type": "GOAL",
+              "personId": 537856,
+              "playerName": "RYAN Evan",
+              "homeTeam": true
+            },
+            {
+              "minute": 55,
+              "type": "GOAL",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "homeTeam": true
+            },
+            {
+              "minute": 58,
+              "type": "GOAL",
+              "personId": 537856,
+              "playerName": "RYAN Evan",
+              "homeTeam": true
+            },
+            {
+              "minute": 60,
+              "type": "YELLOW",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": true
+            },
+            {
+              "minute": 63,
+              "type": "SUBSTITUTION",
+              "personId": 317344,
+              "playerName": "DEGENER Joaco",
+              "homeTeam": false
+            },
+            {
+              "minute": 63,
+              "type": "SUBSTITUTION",
+              "personId": 46556,
+              "playerName": "DUFFY Ian",
+              "homeTeam": true
+            },
+            {
+              "minute": 63,
+              "type": "SUBSTITUTION",
+              "personId": 658488,
+              "playerName": "KIERNAN David",
+              "homeTeam": true
+            },
+            {
+              "minute": 69,
+              "type": "YELLOW",
+              "personId": 471889,
+              "playerName": "ROLON Alan",
+              "homeTeam": false
+            },
+            {
+              "minute": 71,
+              "type": "SUBSTITUTION",
+              "personId": 565142,
+              "playerName": "HAND Ross",
+              "homeTeam": true
+            },
+            {
+              "minute": 71,
+              "type": "SUBSTITUTION",
+              "personId": 660467,
+              "playerName": "DOYLE Led",
+              "homeTeam": true
+            },
+            {
+              "minute": 71,
+              "type": "YELLOW",
+              "personId": 658488,
+              "playerName": "KIERNAN David",
+              "homeTeam": true
+            },
+            {
+              "minute": 72,
+              "type": "PENALTY",
+              "personId": 477226,
+              "playerName": "ROLON Jonathan",
+              "homeTeam": false
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 625203,
+                "name": "KIERNAN Alan",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 36024,
+                "name": "KEARNS Jamie",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 679674,
+                "name": "SUTCLIFFE Daniel",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 660084,
+                "name": "HENDERSON Ryan",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 537856,
+                "name": "RYAN Evan",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 568824,
+                "name": "SOPER Mark",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 46556,
+                "name": "DUFFY Ian",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 14
+              },
+              {
+                "personId": 658488,
+                "name": "KIERNAN David",
+                "shirtNumber": 15
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 37619670,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2025-11-08T12:00:00.000Z",
+          "round": "13",
+          "homeTeam": "Griffeen Valley FC",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": null,
+          "awayGoals": null,
+          "teamSide": "away",
+          "goalsScored": [],
+          "goalsConceded": [],
+          "goalsConcededMissing": null,
+          "events": [],
+          "lineup": {
+            "starters": [],
+            "substitutes": []
+          }
+        },
+        {
+          "matchId": 37619665,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2025-11-01T11:30:00.000Z",
+          "round": "12",
+          "homeTeam": "Exodus FC",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": null,
+          "awayGoals": null,
+          "teamSide": "away",
+          "goalsScored": [],
+          "goalsConceded": [],
+          "goalsConcededMissing": null,
+          "events": [],
+          "lineup": {
+            "starters": [],
+            "substitutes": []
+          }
+        },
+        {
+          "matchId": 37619660,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2025-10-25T11:00:00.000Z",
+          "round": "11",
+          "homeTeam": "Ballyowen Celtic FC",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": 1,
+          "awayGoals": 2,
+          "teamSide": "away",
+          "goalsScored": [
+            {
+              "minute": 58,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "ownGoal": false
+            },
+            {
+              "minute": 62,
+              "type": "GOAL",
+              "personId": 679674,
+              "playerName": "SUTCLIFFE Daniel",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 73,
+              "type": "PENALTY",
+              "personId": 373636,
+              "playerName": "SHORTT John Conor",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 1,
+              "type": "START",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            },
+            {
+              "minute": null,
+              "type": "END",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            },
+            {
+              "minute": 46,
+              "type": "START",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            },
+            {
+              "minute": 51,
+              "type": "YELLOW",
+              "personId": 605233,
+              "playerName": "O'DONNELL Andrew",
+              "homeTeam": true
+            },
+            {
+              "minute": 58,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": false
+            },
+            {
+              "minute": 62,
+              "type": "GOAL",
+              "personId": 679674,
+              "playerName": "SUTCLIFFE Daniel",
+              "homeTeam": false
+            },
+            {
+              "minute": 62,
+              "type": "SUBSTITUTION",
+              "personId": 530397,
+              "playerName": "POWER Joshua",
+              "homeTeam": true
+            },
+            {
+              "minute": 70,
+              "type": "YELLOW",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "homeTeam": false
+            },
+            {
+              "minute": 73,
+              "type": "PENALTY",
+              "personId": 373636,
+              "playerName": "SHORTT John Conor",
+              "homeTeam": true
+            },
+            {
+              "minute": 74,
+              "type": "SUBSTITUTION",
+              "personId": 353384,
+              "playerName": "PHILPOTT Gary",
+              "homeTeam": true
+            },
+            {
+              "minute": 74,
+              "type": "SUBSTITUTION",
+              "personId": 660467,
+              "playerName": "DOYLE Led",
+              "homeTeam": false
+            },
+            {
+              "minute": 74,
+              "type": "SUBSTITUTION",
+              "personId": 537856,
+              "playerName": "RYAN Evan",
+              "homeTeam": false
+            },
+            {
+              "minute": 76,
+              "type": "RED",
+              "personId": 469517,
+              "playerName": "MOORE Ian",
+              "homeTeam": true
+            },
+            {
+              "minute": 79,
+              "type": "SUBSTITUTION",
+              "personId": 234647,
+              "playerName": "BAGNALL Wayne",
+              "homeTeam": true
+            },
+            {
+              "minute": 86,
+              "type": "YELLOW",
+              "personId": 607261,
+              "playerName": "SRI-UTTHA Alec",
+              "homeTeam": false
+            },
+            {
+              "minute": 86,
+              "type": "YELLOW",
+              "personId": 501816,
+              "playerName": "PATCHELL Glen",
+              "homeTeam": false
+            },
+            {
+              "minute": 86,
+              "type": "SUBSTITUTION",
+              "personId": 607261,
+              "playerName": "SRI-UTTHA Alec",
+              "homeTeam": false
+            },
+            {
+              "minute": 86,
+              "type": "SUBSTITUTION",
+              "personId": 501816,
+              "playerName": "PATCHELL Glen",
+              "homeTeam": false
+            },
+            {
+              "minute": 90,
+              "type": "YELLOW",
+              "personId": 660085,
+              "playerName": "MCKENNA Ross",
+              "homeTeam": false
+            },
+            {
+              "minute": null,
+              "type": "FULL_TIME",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 66128,
+                "name": "POWELL Killian",
+                "shirtNumber": 18
+              },
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 679674,
+                "name": "SUTCLIFFE Daniel",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 660084,
+                "name": "HENDERSON Ryan",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 46556,
+                "name": "DUFFY Ian",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 568824,
+                "name": "SOPER Mark",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 36024,
+                "name": "KEARNS Jamie",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 14
+              },
+              {
+                "personId": 537856,
+                "name": "RYAN Evan",
+                "shirtNumber": 15
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 37619653,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2025-10-18T10:30:00.000Z",
+          "round": "10",
+          "homeTeam": "Drumcondra AFC UCFL Division 3A",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": null,
+          "awayGoals": null,
+          "teamSide": "away",
+          "goalsScored": [],
+          "goalsConceded": [],
+          "goalsConcededMissing": null,
+          "events": [],
+          "lineup": {
+            "starters": [],
+            "substitutes": []
+          }
+        },
+        {
+          "matchId": 37619596,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2025-10-11T10:30:00.000Z",
+          "round": "1",
+          "homeTeam": "Bushy Athletic FC UCFL Division 3B",
+          "awayTeam": "St. Mary's FC (Sandyford)",
+          "homeGoals": 4,
+          "awayGoals": 2,
+          "teamSide": "home",
+          "goalsScored": [
+            {
+              "minute": 7,
+              "type": "GOAL",
+              "personId": 568824,
+              "playerName": "SOPER Mark",
+              "ownGoal": false
+            },
+            {
+              "minute": 40,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "ownGoal": false
+            },
+            {
+              "minute": 43,
+              "type": "GOAL",
+              "personId": 568824,
+              "playerName": "SOPER Mark",
+              "ownGoal": false
+            },
+            {
+              "minute": 70,
+              "type": "GOAL",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 11,
+              "type": "GOAL",
+              "personId": 52452,
+              "playerName": "LOUGHLIN Lorcan",
+              "ownGoal": false
+            },
+            {
+              "minute": 70,
+              "type": "PENALTY",
+              "personId": 238517,
+              "playerName": "MASTERSON Peter",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 7,
+              "type": "GOAL",
+              "personId": 568824,
+              "playerName": "SOPER Mark",
+              "homeTeam": true
+            },
+            {
+              "minute": 11,
+              "type": "GOAL",
+              "personId": 52452,
+              "playerName": "LOUGHLIN Lorcan",
+              "homeTeam": false
+            },
+            {
+              "minute": 35,
+              "type": "YELLOW",
+              "personId": 540790,
+              "playerName": "YOUNG Shaunie",
+              "homeTeam": false
+            },
+            {
+              "minute": 40,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": true
+            },
+            {
+              "minute": 43,
+              "type": "GOAL",
+              "personId": 568824,
+              "playerName": "SOPER Mark",
+              "homeTeam": true
+            },
+            {
+              "minute": 48,
+              "type": "SUBSTITUTION",
+              "personId": 609020,
+              "playerName": "REDMOND Laurence",
+              "homeTeam": false
+            },
+            {
+              "minute": 56,
+              "type": "YELLOW",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "homeTeam": true
+            },
+            {
+              "minute": 59,
+              "type": "SUBSTITUTION",
+              "personId": 607261,
+              "playerName": "SRI-UTTHA Alec",
+              "homeTeam": true
+            },
+            {
+              "minute": 59,
+              "type": "SUBSTITUTION",
+              "personId": 36024,
+              "playerName": "KEARNS Jamie",
+              "homeTeam": true
+            },
+            {
+              "minute": 59,
+              "type": "SUBSTITUTION",
+              "personId": 229618,
+              "playerName": "TOBIN Cal",
+              "homeTeam": false
+            },
+            {
+              "minute": 69,
+              "type": "SUBSTITUTION",
+              "personId": 162900,
+              "playerName": "TOWEY Shane",
+              "homeTeam": true
+            },
+            {
+              "minute": 70,
+              "type": "GOAL",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "homeTeam": true
+            },
+            {
+              "minute": 70,
+              "type": "PENALTY",
+              "personId": 238517,
+              "playerName": "MASTERSON Peter",
+              "homeTeam": false
+            },
+            {
+              "minute": 79,
+              "type": "SUBSTITUTION",
+              "personId": 660467,
+              "playerName": "DOYLE Led",
+              "homeTeam": true
+            },
+            {
+              "minute": 85,
+              "type": "SUBSTITUTION",
+              "personId": 501816,
+              "playerName": "PATCHELL Glen",
+              "homeTeam": true
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 625203,
+                "name": "KIERNAN Alan",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 658488,
+                "name": "KIERNAN David",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 660084,
+                "name": "HENDERSON Ryan",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 46556,
+                "name": "DUFFY Ian",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 568824,
+                "name": "SOPER Mark",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 386490,
+                "name": "LENAHAN Ben",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 14
+              },
+              {
+                "personId": 679674,
+                "name": "SUTCLIFFE Daniel",
+                "shirtNumber": 15
+              },
+              {
+                "personId": 36024,
+                "name": "KEARNS Jamie",
+                "shirtNumber": 16
+              },
+              {
+                "personId": 537856,
+                "name": "RYAN Evan",
+                "shirtNumber": 17
+              },
+              {
+                "personId": 162900,
+                "name": "TOWEY Shane",
+                "shirtNumber": 18
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 37619640,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2025-09-27T10:00:00.000Z",
+          "round": "8",
+          "homeTeam": "Santry Forest FC",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": 3,
+          "awayGoals": 4,
+          "teamSide": "away",
+          "goalsScored": [
+            {
+              "minute": 26,
+              "type": "GOAL",
+              "personId": 568824,
+              "playerName": "SOPER Mark",
+              "ownGoal": false
+            },
+            {
+              "minute": 45,
+              "type": "GOAL",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "ownGoal": false
+            },
+            {
+              "minute": 52,
+              "type": "OWN_GOAL",
+              "personId": 557964,
+              "playerName": "QUINN Adam",
+              "ownGoal": true
+            },
+            {
+              "minute": 80,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 4,
+              "type": "GOAL",
+              "personId": 610606,
+              "playerName": "WALSH Dylan",
+              "ownGoal": false
+            },
+            {
+              "minute": 12,
+              "type": "GOAL",
+              "personId": 295419,
+              "playerName": "HEFFERNAN Paul",
+              "ownGoal": false
+            },
+            {
+              "minute": 21,
+              "type": "GOAL",
+              "personId": 610606,
+              "playerName": "WALSH Dylan",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 1,
+              "type": "START",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            },
+            {
+              "minute": 4,
+              "type": "GOAL",
+              "personId": 610606,
+              "playerName": "WALSH Dylan",
+              "homeTeam": true
+            },
+            {
+              "minute": 12,
+              "type": "GOAL",
+              "personId": 295419,
+              "playerName": "HEFFERNAN Paul",
+              "homeTeam": true
+            },
+            {
+              "minute": 21,
+              "type": "GOAL",
+              "personId": 610606,
+              "playerName": "WALSH Dylan",
+              "homeTeam": true
+            },
+            {
+              "minute": 26,
+              "type": "GOAL",
+              "personId": 568824,
+              "playerName": "SOPER Mark",
+              "homeTeam": false
+            },
+            {
+              "minute": 45,
+              "type": "GOAL",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "homeTeam": false
+            },
+            {
+              "minute": 52,
+              "type": "OWN_GOAL",
+              "personId": 557964,
+              "playerName": "QUINN Adam",
+              "homeTeam": true
+            },
+            {
+              "minute": 56,
+              "type": "SUBSTITUTION",
+              "personId": 662386,
+              "playerName": "CHRISTIAN Jake",
+              "homeTeam": true
+            },
+            {
+              "minute": 67,
+              "type": "YELLOW",
+              "personId": 233072,
+              "playerName": "CULLEN Owen",
+              "homeTeam": true
+            },
+            {
+              "minute": 72,
+              "type": "SUBSTITUTION",
+              "personId": 161210,
+              "playerName": "DOLAN Scott",
+              "homeTeam": true
+            },
+            {
+              "minute": 80,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": false
+            },
+            {
+              "minute": 80,
+              "type": "SUBSTITUTION",
+              "personId": 501816,
+              "playerName": "PATCHELL Glen",
+              "homeTeam": false
+            },
+            {
+              "minute": 82,
+              "type": "SUBSTITUTION",
+              "personId": 65185,
+              "playerName": "DEMPSEY Reece",
+              "homeTeam": true
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 625203,
+                "name": "KIERNAN Alan",
+                "shirtNumber": 19
+              },
+              {
+                "personId": 658488,
+                "name": "KIERNAN David",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 660084,
+                "name": "HENDERSON Ryan",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 568824,
+                "name": "SOPER Mark",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 386490,
+                "name": "LENAHAN Ben",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 307867,
+                "name": "DEVEREUX Gavin",
+                "shirtNumber": 14
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 37619637,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2025-09-20T10:00:00.000Z",
+          "round": "7",
+          "homeTeam": "Bushy Athletic FC UCFL Division 3B",
+          "awayTeam": "York Road FC",
+          "homeGoals": 2,
+          "awayGoals": 5,
+          "teamSide": "home",
+          "goalsScored": [
+            {
+              "minute": 69,
+              "type": "GOAL",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "ownGoal": false
+            },
+            {
+              "minute": 83,
+              "type": "PENALTY",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 23,
+              "type": "GOAL",
+              "personId": 34473,
+              "playerName": "O'CONNOR Keith",
+              "ownGoal": false
+            },
+            {
+              "minute": 25,
+              "type": "GOAL",
+              "personId": 535247,
+              "playerName": "KIRCH Niels",
+              "ownGoal": false
+            },
+            {
+              "minute": 55,
+              "type": "GOAL",
+              "personId": 535247,
+              "playerName": "KIRCH Niels",
+              "ownGoal": false
+            },
+            {
+              "minute": 71,
+              "type": "GOAL",
+              "personId": 34473,
+              "playerName": "O'CONNOR Keith",
+              "ownGoal": false
+            },
+            {
+              "minute": 74,
+              "type": "GOAL",
+              "personId": 386999,
+              "playerName": "MURPHY David",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 1,
+              "type": "START",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            },
+            {
+              "minute": 23,
+              "type": "GOAL",
+              "personId": 34473,
+              "playerName": "O'CONNOR Keith",
+              "homeTeam": false
+            },
+            {
+              "minute": 25,
+              "type": "GOAL",
+              "personId": 535247,
+              "playerName": "KIRCH Niels",
+              "homeTeam": false
+            },
+            {
+              "minute": 41,
+              "type": "YELLOW",
+              "personId": 34473,
+              "playerName": "O'CONNOR Keith",
+              "homeTeam": false
+            },
+            {
+              "minute": 45,
+              "type": "YELLOW",
+              "personId": 347003,
+              "playerName": "MCDONNELL Aaron",
+              "homeTeam": false
+            },
+            {
+              "minute": 46,
+              "type": "START",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            },
+            {
+              "minute": 55,
+              "type": "GOAL",
+              "personId": 535247,
+              "playerName": "KIRCH Niels",
+              "homeTeam": false
+            },
+            {
+              "minute": 56,
+              "type": "SUBSTITUTION",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "homeTeam": true
+            },
+            {
+              "minute": 56,
+              "type": "SUBSTITUTION",
+              "personId": 660467,
+              "playerName": "DOYLE Led",
+              "homeTeam": true
+            },
+            {
+              "minute": 57,
+              "type": "SUBSTITUTION",
+              "personId": 323504,
+              "playerName": "DOUGLAS Sean",
+              "homeTeam": false
+            },
+            {
+              "minute": 57,
+              "type": "SUBSTITUTION",
+              "personId": 77028,
+              "playerName": "ADENIYI Toluwalase",
+              "homeTeam": false
+            },
+            {
+              "minute": 61,
+              "type": "SUBSTITUTION",
+              "personId": 36024,
+              "playerName": "KEARNS Jamie",
+              "homeTeam": true
+            },
+            {
+              "minute": 69,
+              "type": "GOAL",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "homeTeam": true
+            },
+            {
+              "minute": 71,
+              "type": "YELLOW",
+              "personId": 568824,
+              "playerName": "SOPER Mark",
+              "homeTeam": true
+            },
+            {
+              "minute": 71,
+              "type": "GOAL",
+              "personId": 34473,
+              "playerName": "O'CONNOR Keith",
+              "homeTeam": false
+            },
+            {
+              "minute": 74,
+              "type": "GOAL",
+              "personId": 386999,
+              "playerName": "MURPHY David",
+              "homeTeam": false
+            },
+            {
+              "minute": 74,
+              "type": "SUBSTITUTION",
+              "personId": 346899,
+              "playerName": "ROONEY Johnny",
+              "homeTeam": false
+            },
+            {
+              "minute": 82,
+              "type": "YELLOW",
+              "personId": 555155,
+              "playerName": "CONNORS Michael",
+              "homeTeam": false
+            },
+            {
+              "minute": 83,
+              "type": "PENALTY",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": true
+            },
+            {
+              "minute": 83,
+              "type": "SUBSTITUTION",
+              "personId": 190175,
+              "playerName": "BROWNE Martin",
+              "homeTeam": false
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 625203,
+                "name": "KIERNAN Alan",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 660084,
+                "name": "HENDERSON Ryan",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 658488,
+                "name": "KIERNAN David",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 221866,
+                "name": "DALY Jason",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 568824,
+                "name": "SOPER Mark",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 291285,
+                "name": "MAHER Sean",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 36024,
+                "name": "KEARNS Jamie",
+                "shirtNumber": 14
+              },
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 15
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 37619630,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2025-09-13T10:00:00.000Z",
+          "round": "6",
+          "homeTeam": "Bushy Athletic FC UCFL Division 3B",
+          "awayTeam": "Phibsboro Club De Fútbol",
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "teamSide": "home",
+          "goalsScored": [
+            {
+              "minute": 21,
+              "type": "GOAL",
+              "personId": 221866,
+              "playerName": "DALY Jason",
+              "ownGoal": false
+            },
+            {
+              "minute": 63,
+              "type": "PENALTY",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "ownGoal": false
+            },
+            {
+              "minute": 70,
+              "type": "GOAL",
+              "personId": 607261,
+              "playerName": "SRI-UTTHA Alec",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 17,
+              "type": "GOAL",
+              "personId": 169174,
+              "playerName": "AARON Mc Govern",
+              "ownGoal": false
+            },
+            {
+              "minute": 65,
+              "type": "GOAL",
+              "personId": 621255,
+              "playerName": "NÓBREGA Fernando",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 16,
+              "type": "YELLOW",
+              "personId": 261580,
+              "playerName": "SHERIDAN Paul",
+              "homeTeam": false
+            },
+            {
+              "minute": 17,
+              "type": "GOAL",
+              "personId": 169174,
+              "playerName": "AARON Mc Govern",
+              "homeTeam": false
+            },
+            {
+              "minute": 21,
+              "type": "GOAL",
+              "personId": 221866,
+              "playerName": "DALY Jason",
+              "homeTeam": true
+            },
+            {
+              "minute": 55,
+              "type": "YELLOW",
+              "personId": 501816,
+              "playerName": "PATCHELL Glen",
+              "homeTeam": true
+            },
+            {
+              "minute": 60,
+              "type": "SUBSTITUTION",
+              "personId": 307867,
+              "playerName": "DEVEREUX Gavin",
+              "homeTeam": true
+            },
+            {
+              "minute": 60,
+              "type": "SUBSTITUTION",
+              "personId": 660467,
+              "playerName": "DOYLE Led",
+              "homeTeam": true
+            },
+            {
+              "minute": 63,
+              "type": "PENALTY",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": true
+            },
+            {
+              "minute": 65,
+              "type": "SUBSTITUTION",
+              "personId": 291285,
+              "playerName": "MAHER Sean",
+              "homeTeam": true
+            },
+            {
+              "minute": 65,
+              "type": "SUBSTITUTION",
+              "personId": 401071,
+              "playerName": "DA SILVA MOREIRA Lucas Matheus",
+              "homeTeam": false
+            },
+            {
+              "minute": 65,
+              "type": "GOAL",
+              "personId": 621255,
+              "playerName": "NÓBREGA Fernando",
+              "homeTeam": false
+            },
+            {
+              "minute": 70,
+              "type": "GOAL",
+              "personId": 607261,
+              "playerName": "SRI-UTTHA Alec",
+              "homeTeam": true
+            },
+            {
+              "minute": 72,
+              "type": "SUBSTITUTION",
+              "personId": 228581,
+              "playerName": "LYNCH Ben",
+              "homeTeam": false
+            },
+            {
+              "minute": 76,
+              "type": "YELLOW",
+              "personId": 378869,
+              "playerName": "ALEXANDER James",
+              "homeTeam": false
+            },
+            {
+              "minute": 80,
+              "type": "YELLOW",
+              "personId": 307867,
+              "playerName": "DEVEREUX Gavin",
+              "homeTeam": true
+            },
+            {
+              "minute": 80,
+              "type": "SUBSTITUTION",
+              "personId": 71329,
+              "playerName": "HORACE Cian",
+              "homeTeam": true
+            },
+            {
+              "minute": 80,
+              "type": "YELLOW",
+              "personId": 621255,
+              "playerName": "NÓBREGA Fernando",
+              "homeTeam": false
+            },
+            {
+              "minute": 88,
+              "type": "YELLOW",
+              "personId": 666403,
+              "playerName": "HAFIDI Moussa",
+              "homeTeam": false
+            },
+            {
+              "minute": 88,
+              "type": "SECOND_YELLOW",
+              "personId": 261580,
+              "playerName": "SHERIDAN Paul",
+              "homeTeam": false
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 625203,
+                "name": "KIERNAN Alan",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 660085,
+                "name": "MCKENNA Ross",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 660084,
+                "name": "HENDERSON Ryan",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 537856,
+                "name": "RYAN Evan",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 568824,
+                "name": "SOPER Mark",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 221866,
+                "name": "DALY Jason",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 291285,
+                "name": "MAHER Sean",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 71329,
+                "name": "HORACE Cian",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 307867,
+                "name": "DEVEREUX Gavin",
+                "shirtNumber": 14
+              },
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 15
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 37619623,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2025-09-06T11:00:00.000Z",
+          "round": "5",
+          "homeTeam": "Phibsboro Club De Fútbol",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": null,
+          "awayGoals": null,
+          "teamSide": "away",
+          "goalsScored": [],
+          "goalsConceded": [],
+          "goalsConcededMissing": null,
+          "events": [],
+          "lineup": {
+            "starters": [],
+            "substitutes": []
+          }
+        },
+        {
+          "matchId": 37619608,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2025-08-30T11:00:00.000Z",
+          "round": "3",
+          "homeTeam": "York Road FC",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "teamSide": "away",
+          "goalsScored": [
+            {
+              "minute": 64,
+              "type": "GOAL",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 68,
+              "type": "GOAL",
+              "personId": 481662,
+              "playerName": "WAITMAN Eric",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 1,
+              "type": "START",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            },
+            {
+              "minute": 15,
+              "type": "SUBSTITUTION",
+              "personId": 190177,
+              "playerName": "N/A",
+              "homeTeam": true
+            },
+            {
+              "minute": 46,
+              "type": "START",
+              "personId": null,
+              "playerName": null,
+              "homeTeam": false
+            },
+            {
+              "minute": 46,
+              "type": "SUBSTITUTION",
+              "personId": 291285,
+              "playerName": "MAHER Sean",
+              "homeTeam": false
+            },
+            {
+              "minute": 49,
+              "type": "SUBSTITUTION",
+              "personId": 557072,
+              "playerName": "O'BRIEN Joseph",
+              "homeTeam": true
+            },
+            {
+              "minute": 59,
+              "type": "SUBSTITUTION",
+              "personId": 346899,
+              "playerName": "ROONEY Johnny",
+              "homeTeam": true
+            },
+            {
+              "minute": 64,
+              "type": "YELLOW",
+              "personId": 240855,
+              "playerName": "OMOTAJE Owen",
+              "homeTeam": true
+            },
+            {
+              "minute": 64,
+              "type": "GOAL",
+              "personId": 216869,
+              "playerName": "BROWN Shane",
+              "homeTeam": false
+            },
+            {
+              "minute": 68,
+              "type": "GOAL",
+              "personId": 481662,
+              "playerName": "WAITMAN Eric",
+              "homeTeam": true
+            },
+            {
+              "minute": 86,
+              "type": "YELLOW",
+              "personId": 224496,
+              "playerName": "WEISS Alexander",
+              "homeTeam": true
+            }
+          ],
+          "lineup": {
+            "starters": [
+              {
+                "personId": 658488,
+                "name": "KIERNAN David",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 537856,
+                "name": "RYAN Evan",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 216869,
+                "name": "BROWN Shane",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 386490,
+                "name": "LENAHAN Ben",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 660467,
+                "name": "DOYLE Led",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 221866,
+                "name": "DALY Jason",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 307867,
+                "name": "DEVEREUX Gavin",
+                "shirtNumber": 11
+              },
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 13
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 291285,
+                "name": "MAHER Sean",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 16
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 37619607,
+          "competitionId": 37464242,
+          "competitionName": "UCFL Division 3A",
+          "date": "2025-08-27T17:45:00.000Z",
+          "round": "2",
+          "homeTeam": "Griffeen Valley FC",
+          "awayTeam": "Bushy Athletic FC UCFL Division 3B",
+          "homeGoals": null,
+          "awayGoals": null,
+          "teamSide": "away",
+          "goalsScored": [],
+          "goalsConceded": [],
+          "goalsConcededMissing": null,
+          "events": [],
+          "lineup": {
+            "starters": [],
+            "substitutes": []
+          }
+        }
+      ]
+    }
+  ]
+}

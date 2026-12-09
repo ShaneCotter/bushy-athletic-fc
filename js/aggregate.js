@@ -1,4 +1,4 @@
-import { CONFIG, getTeamSide } from './api.js';
+import { CONFIG, getTeamSide, hasRecordedScore } from './api.js';
 import { applySquadDisplayNames } from './display-names.js';
 
 /** @typedef {import('./types.js').PlayerStats} PlayerStats */
@@ -209,7 +209,7 @@ function applyLineupStats(players, sideLineup, events, isHome) {
       upsertPlayer(players, { ...base, yellowCards: 1, appearances: 0, minutes: 0 });
     }
 
-    if (type === 'SECOND_YELLOW') {
+    if (type === 'RED' || type === 'SECOND_YELLOW') {
       upsertPlayer(players, { ...base, redCards: 1, appearances: 0, minutes: 0 });
     }
   }
@@ -334,11 +334,26 @@ function buildMatchSummary(competition, match, side, events = []) {
   const { goalsFor, goalsAgainst } = getGoals(match, side);
   const opponent =
     side === 'home' ? match.awayTeam.name : match.homeTeam.name;
+  const teamResult = side === 'home' ? match.homeTeamResult : match.awayTeamResult;
+  const oppResult = side === 'home' ? match.awayTeamResult : match.homeTeamResult;
+
   let result = 'D';
+  let scoreline = `${goalsFor}-${goalsAgainst}`;
+
   if (goalsFor > goalsAgainst) {
     result = 'W';
   } else if (goalsFor < goalsAgainst) {
     result = 'L';
+  } else if (
+    Number.isFinite(teamResult?.penalties) &&
+    Number.isFinite(oppResult?.penalties)
+  ) {
+    if (teamResult.penaltyWin || teamResult.penalties > oppResult.penalties) {
+      result = 'W';
+    } else if (oppResult.penaltyWin || teamResult.penalties < oppResult.penalties) {
+      result = 'L';
+    }
+    scoreline = `${goalsFor}-${goalsAgainst} (${teamResult.penalties}-${oppResult.penalties} pens)`;
   }
 
   return {
@@ -354,7 +369,7 @@ function buildMatchSummary(competition, match, side, events = []) {
     goalsFor,
     goalsAgainst,
     result,
-    scoreline: `${goalsFor}-${goalsAgainst}`,
+    scoreline,
     goalScorers: collectTeamGoalScorers(events, side === 'home'),
   };
 }
@@ -418,7 +433,7 @@ export function aggregateSeason(matchDetails, active) {
 
   for (const { competition, match, lineups, events } of matchDetails) {
     const side = getTeamSide(match);
-    if (!side) {
+    if (!side || !hasRecordedScore(match)) {
       continue;
     }
 

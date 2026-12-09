@@ -10,16 +10,6 @@ on:
     - cron: '0 13-23 * * 0,6'
       timezone: Europe/Dublin
   workflow_dispatch:
-    inputs:
-      scope:
-        description: Which snapshots to refresh
-        required: true
-        default: current
-        type: choice
-        options:
-          - current
-          - completed
-          - all
 
 permissions:
   contents: write
@@ -37,15 +27,10 @@ jobs:
           node-version: '20'
 
       - name: Fetch current season
-        if: ${{ github.event_name == 'schedule' || github.event.inputs.scope == 'current' || github.event.inputs.scope == 'all' }}
         run: node scripts/fetch-current-season.mjs
-
-      - name: Fetch completed seasons
-        if: ${{ github.event.inputs.scope == 'completed' || github.event.inputs.scope == 'all' }}
-        run: node scripts/fetch-completed-seasons.mjs
 
       - name: Commit updated snapshots
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: Refresh Bushy Athletic stats from Clubforce
-          file_pattern: data/*.json data/insights/*.json
+          file_pattern: data/current-season.json data/insights/current-season.json

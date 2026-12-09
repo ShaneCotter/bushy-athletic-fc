@@ -1,6 +1,6 @@
 {
   "note": "Extra Clubforce data for occasional team analysis. Not loaded by the public website.",
-  "generatedAt": "2026-12-08T23:54:48.852Z",
+  "generatedAt": "2026-12-09T10:39:33.051Z",
   "league": {
     "id": "51454018",
     "name": "AUL / UCFL Division 2A",
@@ -431,9 +431,35 @@
         "round": "12",
         "homeTeam": "Bushy Athletic FC UCFL Division 3B",
         "awayTeam": "Rialto FC",
-        "homeGoals": null,
-        "awayGoals": null,
+        "homeGoals": 1,
+        "awayGoals": 2,
         "teamSide": "home",
+        "goalsScored": [
+          {
+            "minute": 5,
+            "type": "GOAL",
+            "personId": 386492,
+            "playerName": "ROGERS Jack",
+            "ownGoal": false
+          }
+        ],
+        "goalsConceded": [
+          {
+            "minute": 16,
+            "type": "PENALTY",
+            "personId": 711524,
+            "playerName": "WADE Jamie",
+            "ownGoal": false
+          },
+          {
+            "minute": 38,
+            "type": "GOAL",
+            "personId": 763783,
+            "playerName": "BENTHAM Caolan",
+            "ownGoal": false
+          }
+        ],
+        "goalsConcededMissing": 0,
         "events": [
           {
             "minute": 5,
@@ -664,9 +690,42 @@
         "round": "11",
         "homeTeam": "Rathmines Roosters FC",
         "awayTeam": "Bushy Athletic FC UCFL Division 3B",
-        "homeGoals": null,
-        "awayGoals": null,
+        "homeGoals": 1,
+        "awayGoals": 3,
         "teamSide": "away",
+        "goalsScored": [
+          {
+            "minute": 9,
+            "type": "GOAL",
+            "personId": 607261,
+            "playerName": "SRI-UTTHA Alec",
+            "ownGoal": false
+          },
+          {
+            "minute": 34,
+            "type": "GOAL",
+            "personId": 65260,
+            "playerName": "DUNNE Max",
+            "ownGoal": false
+          },
+          {
+            "minute": 88,
+            "type": "GOAL",
+            "personId": 65260,
+            "playerName": "DUNNE Max",
+            "ownGoal": false
+          }
+        ],
+        "goalsConceded": [
+          {
+            "minute": 37,
+            "type": "GOAL",
+            "personId": 533523,
+            "playerName": "KENNEDY Jason",
+            "ownGoal": false
+          }
+        ],
+        "goalsConcededMissing": 0,
         "events": [
           {
             "minute": 9,
@@ -890,9 +949,20 @@
         "round": "10",
         "homeTeam": "ParkCeltic Summerhill UCFL Men",
         "awayTeam": "Bushy Athletic FC UCFL Division 3B",
-        "homeGoals": null,
-        "awayGoals": null,
+        "homeGoals": 0,
+        "awayGoals": 1,
         "teamSide": "away",
+        "goalsScored": [
+          {
+            "minute": 34,
+            "type": "GOAL",
+            "personId": 386490,
+            "playerName": "LENAHAN Ben",
+            "ownGoal": false
+          }
+        ],
+        "goalsConceded": [],
+        "goalsConcededMissing": 0,
         "events": [
           {
             "minute": 34,
@@ -1069,9 +1139,34 @@
         "round": "9",
         "homeTeam": "St Teresa’s FC",
         "awayTeam": "Bushy Athletic FC UCFL Division 3B",
-        "homeGoals": null,
-        "awayGoals": null,
+        "homeGoals": 3,
+        "awayGoals": 0,
         "teamSide": "away",
+        "goalsScored": [],
+        "goalsConceded": [
+          {
+            "minute": 17,
+            "type": "GOAL",
+            "personId": 241924,
+            "playerName": "DOUGLAS Sam",
+            "ownGoal": false
+          },
+          {
+            "minute": 43,
+            "type": "GOAL",
+            "personId": 353250,
+            "playerName": "LYNCH Leyton",
+            "ownGoal": false
+          },
+          {
+            "minute": 59,
+            "type": "GOAL",
+            "personId": 235149,
+            "playerName": "FITZGERALD Kenzie",
+            "ownGoal": false
+          }
+        ],
+        "goalsConcededMissing": 0,
         "events": [
           {
             "minute": 1,
@@ -1292,9 +1387,27 @@
         "round": "6",
         "homeTeam": "Bushy Athletic FC UCFL Division 3B",
         "awayTeam": "ParkCeltic Summerhill UCFL Men",
-        "homeGoals": null,
-        "awayGoals": null,
+        "homeGoals": 0,
+        "awayGoals": 2,
         "teamSide": "home",
+        "goalsScored": [],
+        "goalsConceded": [
+          {
+            "minute": 16,
+            "type": "GOAL",
+            "personId": 341439,
+            "playerName": "BYRNE Harry",
+            "ownGoal": false
+          },
+          {
+            "minute": 43,
+            "type": "GOAL",
+            "personId": 103888,
+            "playerName": "HERBERT Cian",
+            "ownGoal": false
+          }
+        ],
+        "goalsConcededMissing": 0,
         "events": [
           {
             "minute": 16,
@@ -1476,9 +1589,20 @@
         "round": "5",
         "homeTeam": "Mulhuddart FC AUL",
         "awayTeam": "Bushy Athletic FC UCFL Division 3B",
-        "homeGoals": null,
-        "awayGoals": null,
+        "homeGoals": 0,
+        "awayGoals": 1,
         "teamSide": "away",
+        "goalsScored": [
+          {
+            "minute": 42,
+            "type": "GOAL",
+            "personId": 568824,
+            "playerName": "SOPER Mark",
+            "ownGoal": false
+          }
+        ],
+        "goalsConceded": [],
+        "goalsConcededMissing": 0,
         "events": [
           {
             "minute": 10,
@@ -1714,9 +1838,12 @@
         "round": "4",
         "homeTeam": "Bushy Athletic FC UCFL Division 3B",
         "awayTeam": "Malahide United AFC UCFL",
-        "homeGoals": null,
-        "awayGoals": null,
+        "homeGoals": 1,
+        "awayGoals": 4,
         "teamSide": "home",
+        "goalsScored": [],
+        "goalsConceded": [],
+        "goalsConcededMissing": 4,
         "events": [],
         "lineup": {
           "starters": [
@@ -1828,9 +1955,63 @@
         "round": "2",
         "homeTeam": "Glenmalure Rovers FC",
         "awayTeam": "Bushy Athletic FC UCFL Division 3B",
-        "homeGoals": null,
-        "awayGoals": null,
+        "homeGoals": 4,
+        "awayGoals": 3,
         "teamSide": "away",
+        "goalsScored": [
+          {
+            "minute": 42,
+            "type": "GOAL",
+            "personId": 422938,
+            "playerName": "DUNNE Stephen",
+            "ownGoal": false
+          },
+          {
+            "minute": 55,
+            "type": "PENALTY",
+            "personId": 422938,
+            "playerName": "DUNNE Stephen",
+            "ownGoal": false
+          },
+          {
+            "minute": 90,
+            "type": "GOAL",
+            "personId": 422938,
+            "playerName": "DUNNE Stephen",
+            "ownGoal": false
+          }
+        ],
+        "goalsConceded": [
+          {
+            "minute": 13,
+            "type": "GOAL",
+            "personId": 229039,
+            "playerName": "MCLOUGHLIN Keith",
+            "ownGoal": false
+          },
+          {
+            "minute": 19,
+            "type": "GOAL",
+            "personId": 283134,
+            "playerName": "O'NEILL Stephen",
+            "ownGoal": false
+          },
+          {
+            "minute": 22,
+            "type": "GOAL",
+            "personId": 283134,
+            "playerName": "O'NEILL Stephen",
+            "ownGoal": false
+          },
+          {
+            "minute": 72,
+            "type": "GOAL",
+            "personId": 243979,
+            "playerName": "MATTHEWS Aran",
+            "ownGoal": false
+          }
+        ],
+        "goalsConcededMissing": 0,
         "events": [
           {
             "minute": 1,
@@ -2068,9 +2249,56 @@
         "round": "1",
         "homeTeam": "Bushy Athletic FC UCFL Division 3B",
         "awayTeam": "Booterstown United FC",
-        "homeGoals": null,
-        "awayGoals": null,
+        "homeGoals": 3,
+        "awayGoals": 3,
         "teamSide": "home",
+        "goalsScored": [
+          {
+            "minute": 31,
+            "type": "GOAL",
+            "personId": 386492,
+            "playerName": "ROGERS Jack",
+            "ownGoal": false
+          },
+          {
+            "minute": 71,
+            "type": "GOAL",
+            "personId": 422938,
+            "playerName": "DUNNE Stephen",
+            "ownGoal": false
+          },
+          {
+            "minute": 76,
+            "type": "GOAL",
+            "personId": 386492,
+            "playerName": "ROGERS Jack",
+            "ownGoal": false
+          }
+        ],
+        "goalsConceded": [
+          {
+            "minute": 20,
+            "type": "GOAL",
+            "personId": 670263,
+            "playerName": "DOWNES Aran",
+            "ownGoal": false
+          },
+          {
+            "minute": 36,
+            "type": "GOAL",
+            "personId": 662737,
+            "playerName": "DALTON Matthew",
+            "ownGoal": false
+          },
+          {
+            "minute": 57,
+            "type": "GOAL",
+            "personId": 225545,
+            "playerName": "CASEY Cian",
+            "ownGoal": false
+          }
+        ],
+        "goalsConcededMissing": 0,
         "events": [
           {
             "minute": 12,
@@ -2299,6 +2527,7 @@
             "allowDetail": true
           }
         },
+        "position": 1,
         "played": 10,
         "wins": 10,
         "draws": 0,
@@ -2310,7 +2539,6 @@
         "goalsAgainst": 0,
         "points": 30,
         "negativePoints": 0,
-        "position": 1,
         "highlight": false,
         "m1": {
           "matchId": 52416847,
@@ -2350,6 +2578,7 @@
             "allowDetail": true
           }
         },
+        "position": 2,
         "played": 12,
         "wins": 9,
         "draws": 1,
@@ -2361,7 +2590,6 @@
         "goalsAgainst": 0,
         "points": 28,
         "negativePoints": 0,
-        "position": 2,
         "highlight": false,
         "m1": {
           "matchId": 52416844,
@@ -2401,6 +2629,7 @@
             "allowDetail": true
           }
         },
+        "position": 3,
         "played": 10,
         "wins": 6,
         "draws": 1,
@@ -2412,7 +2641,6 @@
         "goalsAgainst": 0,
         "points": 19,
         "negativePoints": 0,
-        "position": 3,
         "highlight": false,
         "m1": {
           "matchId": 52416843,
@@ -2452,6 +2680,7 @@
             "allowDetail": true
           }
         },
+        "position": 4,
         "played": 11,
         "wins": 5,
         "draws": 1,
@@ -2463,7 +2692,6 @@
         "goalsAgainst": 0,
         "points": 16,
         "negativePoints": 0,
-        "position": 4,
         "highlight": false,
         "m1": {
           "matchId": 52416843,
@@ -2503,6 +2731,7 @@
             "allowDetail": true
           }
         },
+        "position": 5,
         "played": 10,
         "wins": 4,
         "draws": 1,
@@ -2514,7 +2743,6 @@
         "goalsAgainst": 0,
         "points": 13,
         "negativePoints": 0,
-        "position": 5,
         "highlight": false,
         "m1": {
           "matchId": 52416845,
@@ -2554,6 +2782,7 @@
             "allowDetail": true
           }
         },
+        "position": 6,
         "played": 9,
         "wins": 4,
         "draws": 1,
@@ -2565,7 +2794,6 @@
         "goalsAgainst": 0,
         "points": 13,
         "negativePoints": 0,
-        "position": 6,
         "highlight": false,
         "m1": {
           "matchId": 52416847,
@@ -2605,6 +2833,7 @@
             "allowDetail": true
           }
         },
+        "position": 7,
         "played": 8,
         "wins": 4,
         "draws": 0,
@@ -2616,7 +2845,6 @@
         "goalsAgainst": 0,
         "points": 12,
         "negativePoints": 0,
-        "position": 7,
         "highlight": false,
         "m1": {
           "matchId": 52416834,
@@ -2656,6 +2884,7 @@
             "allowDetail": true
           }
         },
+        "position": 8,
         "played": 9,
         "wins": 3,
         "draws": 1,
@@ -2667,7 +2896,6 @@
         "goalsAgainst": 0,
         "points": 10,
         "negativePoints": 0,
-        "position": 8,
         "highlight": false,
         "m1": {
           "matchId": 52416835,
@@ -2707,6 +2935,7 @@
             "allowDetail": true
           }
         },
+        "position": 9,
         "played": 7,
         "wins": 2,
         "draws": 2,
@@ -2718,7 +2947,6 @@
         "goalsAgainst": 0,
         "points": 8,
         "negativePoints": 0,
-        "position": 9,
         "highlight": false,
         "m1": {
           "matchId": 52416842,
@@ -2758,6 +2986,7 @@
             "allowDetail": true
           }
         },
+        "position": 10,
         "played": 9,
         "wins": 2,
         "draws": 0,
@@ -2769,7 +2998,6 @@
         "goalsAgainst": 0,
         "points": 6,
         "negativePoints": 0,
-        "position": 10,
         "highlight": false,
         "m1": {
           "matchId": 52416845,
@@ -2809,6 +3037,7 @@
             "allowDetail": true
           }
         },
+        "position": 11,
         "played": 9,
         "wins": 1,
         "draws": 2,
@@ -2820,7 +3049,6 @@
         "goalsAgainst": 0,
         "points": 5,
         "negativePoints": 0,
-        "position": 11,
         "highlight": false,
         "m1": {
           "matchId": 52416842,
@@ -2860,6 +3088,7 @@
             "allowDetail": true
           }
         },
+        "position": 12,
         "played": 8,
         "wins": 1,
         "draws": 0,
@@ -2871,7 +3100,6 @@
         "goalsAgainst": 0,
         "points": 3,
         "negativePoints": 0,
-        "position": 12,
         "highlight": false,
         "m1": {
           "matchId": 52416844,
@@ -3103,9 +3331,63 @@
           "round": "1/64F",
           "homeTeam": "St. Brendan's United",
           "awayTeam": "Bushy Athletic FC UCFL Division 3B",
-          "homeGoals": null,
-          "awayGoals": null,
+          "homeGoals": 4,
+          "awayGoals": 3,
           "teamSide": "away",
+          "goalsScored": [
+            {
+              "minute": 66,
+              "type": "GOAL",
+              "personId": 568824,
+              "playerName": "SOPER Mark",
+              "ownGoal": false
+            },
+            {
+              "minute": 90,
+              "type": "GOAL",
+              "personId": 568824,
+              "playerName": "SOPER Mark",
+              "ownGoal": false
+            },
+            {
+              "minute": 90,
+              "type": "GOAL",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 39,
+              "type": "GOAL",
+              "personId": 36314,
+              "playerName": "MURPHY Michael",
+              "ownGoal": false
+            },
+            {
+              "minute": 62,
+              "type": "GOAL",
+              "personId": 766140,
+              "playerName": "N/A",
+              "ownGoal": false
+            },
+            {
+              "minute": 90,
+              "type": "GOAL",
+              "personId": 766140,
+              "playerName": "N/A",
+              "ownGoal": false
+            },
+            {
+              "minute": 90,
+              "type": "GOAL",
+              "personId": 174933,
+              "playerName": "CULLEN Kyle",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
           "events": [
             {
               "minute": 11,
@@ -3318,7 +3600,232 @@
     {
       "id": "52131453",
       "name": "Oneill's.com LFA Junior Cup 26/27",
-      "players": [],
+      "players": [
+        {
+          "personId": 249011,
+          "name": "CAREY Liam",
+          "shortName": "CAREY L.",
+          "minutesPlayed": 57,
+          "matchesPlayed": 1,
+          "fullMatchesPlayed": 0,
+          "goals": 0,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 0,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 1
+        },
+        {
+          "personId": 213475,
+          "name": "DUFFY Conor",
+          "shortName": "DUFFY C.",
+          "minutesPlayed": 21,
+          "matchesPlayed": 1,
+          "fullMatchesPlayed": 0,
+          "goals": 0,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 0,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 1
+        },
+        {
+          "personId": 564503,
+          "name": "DUNNE Mark",
+          "shortName": "DUNNE M.",
+          "minutesPlayed": 110,
+          "matchesPlayed": 1,
+          "fullMatchesPlayed": 1,
+          "goals": 0,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 0,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 1
+        },
+        {
+          "personId": 229068,
+          "name": "DUNNE Micheal",
+          "shortName": "DUNNE M.",
+          "minutesPlayed": 110,
+          "matchesPlayed": 1,
+          "fullMatchesPlayed": 1,
+          "goals": 1,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 0,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 1
+        },
+        {
+          "personId": 422938,
+          "name": "DUNNE Stephen",
+          "shortName": "DUNNE  S.",
+          "minutesPlayed": 110,
+          "matchesPlayed": 1,
+          "fullMatchesPlayed": 1,
+          "goals": 0,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 1,
+          "redCards": 0,
+          "captain": 1,
+          "lineupAppearanceEvidence": 1
+        },
+        {
+          "personId": 565142,
+          "name": "HAND Ross",
+          "shortName": "HAND R.",
+          "minutesPlayed": 36,
+          "matchesPlayed": 1,
+          "fullMatchesPlayed": 0,
+          "goals": 0,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 0,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 1
+        },
+        {
+          "personId": 375724,
+          "name": "HARMAN Luke",
+          "shortName": "HARMAN L.",
+          "minutesPlayed": 110,
+          "matchesPlayed": 1,
+          "fullMatchesPlayed": 1,
+          "goals": 0,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 1,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 1
+        },
+        {
+          "personId": 660084,
+          "name": "HENDERSON Ryan",
+          "shortName": "HENDERSON R.",
+          "minutesPlayed": 74,
+          "matchesPlayed": 1,
+          "fullMatchesPlayed": 0,
+          "goals": 0,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 0,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 1
+        },
+        {
+          "personId": 36024,
+          "name": "KEARNS Jamie",
+          "shortName": "KEARNS J.",
+          "minutesPlayed": 110,
+          "matchesPlayed": 1,
+          "fullMatchesPlayed": 1,
+          "goals": 0,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 1,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 1
+        },
+        {
+          "personId": 501816,
+          "name": "PATCHELL Glen",
+          "shortName": "PATCHELL G.",
+          "minutesPlayed": 53,
+          "matchesPlayed": 1,
+          "fullMatchesPlayed": 0,
+          "goals": 0,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 0,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 1
+        },
+        {
+          "personId": 386492,
+          "name": "ROGERS Jack",
+          "shortName": "ROGERS J.",
+          "minutesPlayed": 110,
+          "matchesPlayed": 1,
+          "fullMatchesPlayed": 1,
+          "goals": 1,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 0,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 1
+        },
+        {
+          "personId": 548582,
+          "name": "SHEILS Kian Patrick",
+          "shortName": "SHEILS K.",
+          "minutesPlayed": 110,
+          "matchesPlayed": 1,
+          "fullMatchesPlayed": 1,
+          "goals": 0,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 0,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 1
+        },
+        {
+          "personId": 607261,
+          "name": "SRI-UTTHA Alec",
+          "shortName": "SRI-UTTHA A.",
+          "minutesPlayed": 110,
+          "matchesPlayed": 1,
+          "fullMatchesPlayed": 1,
+          "goals": 2,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 0,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 1
+        },
+        {
+          "personId": 65260,
+          "name": "Unknown",
+          "shortName": "Unknown",
+          "minutesPlayed": 89,
+          "matchesPlayed": 1,
+          "fullMatchesPlayed": 0,
+          "goals": 0,
+          "assists": 0,
+          "penalties": 0,
+          "ownGoals": 0,
+          "yellowCards": 0,
+          "redCards": 0,
+          "captain": 0,
+          "lineupAppearanceEvidence": 0
+        }
+      ],
       "matches": [
         {
           "matchId": 53027404,
@@ -3328,13 +3835,336 @@
           "round": "1/128F",
           "homeTeam": "Bushy Athletic FC UCFL Division 3B",
           "awayTeam": "Thomastown United",
-          "homeGoals": null,
-          "awayGoals": null,
+          "homeGoals": 4,
+          "awayGoals": 4,
           "teamSide": "home",
-          "events": [],
+          "goalsScored": [
+            {
+              "minute": 19,
+              "type": "GOAL",
+              "personId": 607261,
+              "playerName": "SRI-UTTHA Alec",
+              "ownGoal": false
+            },
+            {
+              "minute": 54,
+              "type": "GOAL",
+              "personId": 229068,
+              "playerName": "DUNNE Micheal",
+              "ownGoal": false
+            },
+            {
+              "minute": 81,
+              "type": "GOAL",
+              "personId": 607261,
+              "playerName": "SRI-UTTHA Alec",
+              "ownGoal": false
+            },
+            {
+              "minute": 96,
+              "type": "GOAL",
+              "personId": 386492,
+              "playerName": "ROGERS Jack",
+              "ownGoal": false
+            }
+          ],
+          "goalsConceded": [
+            {
+              "minute": 24,
+              "type": "GOAL",
+              "personId": 106709,
+              "playerName": "MAHER Jimmy",
+              "ownGoal": false
+            },
+            {
+              "minute": 29,
+              "type": "GOAL",
+              "personId": 169383,
+              "playerName": "HOLDEN David",
+              "ownGoal": false
+            },
+            {
+              "minute": 73,
+              "type": "GOAL",
+              "personId": 505248,
+              "playerName": "O'NEILL Kevin",
+              "ownGoal": false
+            },
+            {
+              "minute": 110,
+              "type": "GOAL",
+              "personId": 35592,
+              "playerName": "DREA James",
+              "ownGoal": false
+            }
+          ],
+          "goalsConcededMissing": 0,
+          "events": [
+            {
+              "minute": 19,
+              "type": "GOAL",
+              "personId": 607261,
+              "playerName": "SRI-UTTHA Alec",
+              "homeTeam": true
+            },
+            {
+              "minute": 24,
+              "type": "GOAL",
+              "personId": 106709,
+              "playerName": "MAHER Jimmy",
+              "homeTeam": false
+            },
+            {
+              "minute": 29,
+              "type": "GOAL",
+              "personId": 169383,
+              "playerName": "HOLDEN David",
+              "homeTeam": false
+            },
+            {
+              "minute": 42,
+              "type": "YELLOW",
+              "personId": 505248,
+              "playerName": "O'NEILL Kevin",
+              "homeTeam": false
+            },
+            {
+              "minute": 52,
+              "type": "YELLOW",
+              "personId": 375724,
+              "playerName": "HARMAN Luke",
+              "homeTeam": true
+            },
+            {
+              "minute": 54,
+              "type": "GOAL",
+              "personId": 229068,
+              "playerName": "DUNNE Micheal",
+              "homeTeam": true
+            },
+            {
+              "minute": 58,
+              "type": "SUBSTITUTION",
+              "personId": 501816,
+              "playerName": "PATCHELL Glen",
+              "homeTeam": true
+            },
+            {
+              "minute": 72,
+              "type": "SUBSTITUTION",
+              "personId": 168320,
+              "playerName": "TERRASA Christian",
+              "homeTeam": false
+            },
+            {
+              "minute": 73,
+              "type": "YELLOW",
+              "personId": 36024,
+              "playerName": "KEARNS Jamie",
+              "homeTeam": true
+            },
+            {
+              "minute": 73,
+              "type": "GOAL",
+              "personId": 505248,
+              "playerName": "O'NEILL Kevin",
+              "homeTeam": false
+            },
+            {
+              "minute": 74,
+              "type": "YELLOW",
+              "personId": 169242,
+              "playerName": "POWER Adam",
+              "homeTeam": false
+            },
+            {
+              "minute": 75,
+              "type": "SUBSTITUTION",
+              "personId": 565142,
+              "playerName": "HAND Ross",
+              "homeTeam": true
+            },
+            {
+              "minute": 80,
+              "type": "SUBSTITUTION",
+              "personId": 35592,
+              "playerName": "DREA James",
+              "homeTeam": false
+            },
+            {
+              "minute": 81,
+              "type": "GOAL",
+              "personId": 607261,
+              "playerName": "SRI-UTTHA Alec",
+              "homeTeam": true
+            },
+            {
+              "minute": 85,
+              "type": "YELLOW",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": true
+            },
+            {
+              "minute": 88,
+              "type": "YELLOW",
+              "personId": 169755,
+              "playerName": "O'HANRAHAN Brian",
+              "homeTeam": false
+            },
+            {
+              "minute": 90,
+              "type": "SUBSTITUTION",
+              "personId": 213475,
+              "playerName": "DUFFY Conor",
+              "homeTeam": true
+            },
+            {
+              "minute": 96,
+              "type": "GOAL",
+              "personId": 386492,
+              "playerName": "ROGERS Jack",
+              "homeTeam": true
+            },
+            {
+              "minute": 110,
+              "type": "GOAL",
+              "personId": 35592,
+              "playerName": "DREA James",
+              "homeTeam": false
+            },
+            {
+              "minute": null,
+              "type": "PENALTY_GOAL",
+              "personId": 106709,
+              "playerName": "MAHER Jimmy",
+              "homeTeam": false
+            },
+            {
+              "minute": null,
+              "type": "PENALTY_GOAL",
+              "personId": 607261,
+              "playerName": "SRI-UTTHA Alec",
+              "homeTeam": true
+            },
+            {
+              "minute": null,
+              "type": "PENALTY_GOAL",
+              "personId": 169242,
+              "playerName": "POWER Adam",
+              "homeTeam": false
+            },
+            {
+              "minute": null,
+              "type": "PENALTY_SAVED",
+              "personId": 422938,
+              "playerName": "DUNNE Stephen",
+              "homeTeam": true
+            },
+            {
+              "minute": null,
+              "type": "PENALTY_GOAL",
+              "personId": 24541,
+              "playerName": "SKEHAN Kelvyn",
+              "homeTeam": false
+            },
+            {
+              "minute": null,
+              "type": "PENALTY_GOAL",
+              "personId": 386492,
+              "playerName": "ROGERS Jack",
+              "homeTeam": true
+            },
+            {
+              "minute": null,
+              "type": "PENALTY_GOAL",
+              "personId": 35592,
+              "playerName": "DREA James",
+              "homeTeam": false
+            },
+            {
+              "minute": null,
+              "type": "PENALTY_FAILED",
+              "personId": 229068,
+              "playerName": "DUNNE Micheal",
+              "homeTeam": true
+            }
+          ],
           "lineup": {
-            "starters": [],
-            "substitutes": []
+            "starters": [
+              {
+                "personId": 548582,
+                "name": "SHEILS Kian Patrick",
+                "shirtNumber": 1
+              },
+              {
+                "personId": 249011,
+                "name": "CAREY Liam",
+                "shirtNumber": 2
+              },
+              {
+                "personId": 375724,
+                "name": "HARMAN Luke",
+                "shirtNumber": 3
+              },
+              {
+                "personId": 36024,
+                "name": "KEARNS Jamie",
+                "shirtNumber": 4
+              },
+              {
+                "personId": 564503,
+                "name": "DUNNE Mark",
+                "shirtNumber": 5
+              },
+              {
+                "personId": 660084,
+                "name": "HENDERSON Ryan",
+                "shirtNumber": 6
+              },
+              {
+                "personId": 65260,
+                "name": "DUNNE Max",
+                "shirtNumber": 7
+              },
+              {
+                "personId": 229068,
+                "name": "DUNNE Micheal",
+                "shirtNumber": 8
+              },
+              {
+                "personId": 422938,
+                "name": "DUNNE Stephen",
+                "shirtNumber": 9
+              },
+              {
+                "personId": 607261,
+                "name": "SRI-UTTHA Alec",
+                "shirtNumber": 10
+              },
+              {
+                "personId": 386492,
+                "name": "ROGERS Jack",
+                "shirtNumber": 11
+              }
+            ],
+            "substitutes": [
+              {
+                "personId": 565142,
+                "name": "HAND Ross",
+                "shirtNumber": 12
+              },
+              {
+                "personId": 501816,
+                "name": "PATCHELL Glen",
+                "shirtNumber": 13
+              },
+              {
+                "personId": 213475,
+                "name": "DUFFY Conor",
+                "shirtNumber": 14
+              }
+            ]
           }
         }
       ]
