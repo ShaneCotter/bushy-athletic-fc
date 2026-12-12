@@ -1,6 +1,6 @@
 {
   "note": "Extra Clubforce data for occasional team analysis. Not loaded by the public website.",
-  "generatedAt": "2026-12-12T06:22:21.375Z",
+  "generatedAt": "2026-12-12T15:53:42.222Z",
   "league": {
     "id": "51454018",
     "name": "AUL / UCFL Division 2A",
@@ -9,8 +9,8 @@
         "personId": 249011,
         "name": "CAREY Liam",
         "shortName": "CAREY L.",
-        "minutesPlayed": 531,
-        "matchesPlayed": 7,
+        "minutesPlayed": 576,
+        "matchesPlayed": 8,
         "fullMatchesPlayed": 3,
         "goals": 0,
         "assists": 0,
@@ -19,14 +19,14 @@
         "yellowCards": 3,
         "redCards": 0,
         "captain": 0,
-        "lineupAppearanceEvidence": 7
+        "lineupAppearanceEvidence": 8
       },
       {
         "personId": 645060,
         "name": "CARPENTER Ryan",
         "shortName": "CARPENTER  R.",
-        "minutesPlayed": 102,
-        "matchesPlayed": 3,
+        "minutesPlayed": 174,
+        "matchesPlayed": 4,
         "fullMatchesPlayed": 0,
         "goals": 0,
         "assists": 0,
@@ -35,7 +35,7 @@
         "yellowCards": 1,
         "redCards": 0,
         "captain": 0,
-        "lineupAppearanceEvidence": 3
+        "lineupAppearanceEvidence": 4
       },
       {
         "personId": 506346,
@@ -105,25 +105,9 @@
         "personId": 46556,
         "name": "DUFFY Ian",
         "shortName": "DUFFY I.",
-        "minutesPlayed": 290,
-        "matchesPlayed": 6,
-        "fullMatchesPlayed": 1,
-        "goals": 0,
-        "assists": 0,
-        "penalties": 0,
-        "ownGoals": 0,
-        "yellowCards": 1,
-        "redCards": 0,
-        "captain": 0,
-        "lineupAppearanceEvidence": 6
-      },
-      {
-        "personId": 564503,
-        "name": "DUNNE Mark",
-        "shortName": "DUNNE M.",
-        "minutesPlayed": 630,
+        "minutesPlayed": 349,
         "matchesPlayed": 7,
-        "fullMatchesPlayed": 7,
+        "fullMatchesPlayed": 1,
         "goals": 0,
         "assists": 0,
         "penalties": 0,
@@ -134,11 +118,27 @@
         "lineupAppearanceEvidence": 7
       },
       {
+        "personId": 564503,
+        "name": "DUNNE Mark",
+        "shortName": "DUNNE M.",
+        "minutesPlayed": 720,
+        "matchesPlayed": 8,
+        "fullMatchesPlayed": 8,
+        "goals": 0,
+        "assists": 0,
+        "penalties": 0,
+        "ownGoals": 0,
+        "yellowCards": 1,
+        "redCards": 0,
+        "captain": 0,
+        "lineupAppearanceEvidence": 8
+      },
+      {
         "personId": 229068,
         "name": "DUNNE Micheal",
         "shortName": "DUNNE M.",
-        "minutesPlayed": 810,
-        "matchesPlayed": 9,
+        "minutesPlayed": 855,
+        "matchesPlayed": 10,
         "fullMatchesPlayed": 9,
         "goals": 0,
         "assists": 0,
@@ -147,23 +147,23 @@
         "yellowCards": 3,
         "redCards": 0,
         "captain": 0,
-        "lineupAppearanceEvidence": 9
+        "lineupAppearanceEvidence": 10
       },
       {
         "personId": 422938,
         "name": "DUNNE Stephen",
         "shortName": "DUNNE  S.",
-        "minutesPlayed": 442,
-        "matchesPlayed": 5,
+        "minutesPlayed": 473,
+        "matchesPlayed": 6,
         "fullMatchesPlayed": 4,
         "goals": 4,
         "assists": 0,
         "penalties": 0,
         "ownGoals": 0,
-        "yellowCards": 0,
+        "yellowCards": 1,
         "redCards": 0,
         "captain": 5,
-        "lineupAppearanceEvidence": 5
+        "lineupAppearanceEvidence": 6
       },
       {
         "personId": 565142,
@@ -185,17 +185,17 @@
         "personId": 375724,
         "name": "HARMAN Luke",
         "shortName": "HARMAN L.",
-        "minutesPlayed": 676,
-        "matchesPlayed": 8,
-        "fullMatchesPlayed": 6,
+        "minutesPlayed": 766,
+        "matchesPlayed": 9,
+        "fullMatchesPlayed": 7,
         "goals": 0,
         "assists": 0,
         "penalties": 0,
         "ownGoals": 0,
-        "yellowCards": 5,
+        "yellowCards": 6,
         "redCards": 0,
         "captain": 0,
-        "lineupAppearanceEvidence": 8
+        "lineupAppearanceEvidence": 9
       },
       {
         "personId": 660084,
@@ -217,9 +217,9 @@
         "personId": 36024,
         "name": "KEARNS Jamie",
         "shortName": "KEARNS J.",
-        "minutesPlayed": 417,
-        "matchesPlayed": 5,
-        "fullMatchesPlayed": 4,
+        "minutesPlayed": 507,
+        "matchesPlayed": 6,
+        "fullMatchesPlayed": 5,
         "goals": 0,
         "assists": 0,
         "penalties": 0,
@@ -227,7 +227,7 @@
         "yellowCards": 1,
         "redCards": 1,
         "captain": 0,
-        "lineupAppearanceEvidence": 5
+        "lineupAppearanceEvidence": 6
       },
       {
         "personId": 658488,
@@ -249,17 +249,17 @@
         "personId": 386490,
         "name": "LENAHAN Ben",
         "shortName": "LENAHAN B.",
-        "minutesPlayed": 432,
-        "matchesPlayed": 5,
-        "fullMatchesPlayed": 3,
-        "goals": 1,
+        "minutesPlayed": 522,
+        "matchesPlayed": 6,
+        "fullMatchesPlayed": 4,
+        "goals": 2,
         "assists": 0,
         "penalties": 0,
         "ownGoals": 0,
         "yellowCards": 1,
         "redCards": 0,
         "captain": 0,
-        "lineupAppearanceEvidence": 5
+        "lineupAppearanceEvidence": 6
       },
       {
         "personId": 660085,
@@ -281,9 +281,9 @@
         "personId": 285560,
         "name": "MURPHY Daniel",
         "shortName": "MURPHY D.",
-        "minutesPlayed": 720,
-        "matchesPlayed": 8,
-        "fullMatchesPlayed": 8,
+        "minutesPlayed": 810,
+        "matchesPlayed": 9,
+        "fullMatchesPlayed": 9,
         "goals": 0,
         "assists": 0,
         "penalties": 0,
@@ -291,14 +291,14 @@
         "yellowCards": 0,
         "redCards": 0,
         "captain": 0,
-        "lineupAppearanceEvidence": 8
+        "lineupAppearanceEvidence": 9
       },
       {
         "personId": 43314,
         "name": "NEILAN Dean",
         "shortName": "NEILAN D.",
-        "minutesPlayed": 28,
-        "matchesPlayed": 2,
+        "minutesPlayed": 51,
+        "matchesPlayed": 3,
         "fullMatchesPlayed": 0,
         "goals": 0,
         "assists": 0,
@@ -307,7 +307,7 @@
         "yellowCards": 0,
         "redCards": 0,
         "captain": 0,
-        "lineupAppearanceEvidence": 2
+        "lineupAppearanceEvidence": 3
       },
       {
         "personId": 501816,
@@ -329,8 +329,8 @@
         "personId": 386492,
         "name": "ROGERS Jack",
         "shortName": "ROGERS J.",
-        "minutesPlayed": 538,
-        "matchesPlayed": 7,
+        "minutesPlayed": 605,
+        "matchesPlayed": 8,
         "fullMatchesPlayed": 3,
         "goals": 3,
         "assists": 0,
@@ -339,14 +339,14 @@
         "yellowCards": 1,
         "redCards": 1,
         "captain": 0,
-        "lineupAppearanceEvidence": 7
+        "lineupAppearanceEvidence": 8
       },
       {
         "personId": 548582,
         "name": "SHEILS Kian Patrick",
         "shortName": "SHEILS K.",
-        "minutesPlayed": 291,
-        "matchesPlayed": 5,
+        "minutesPlayed": 309,
+        "matchesPlayed": 6,
         "fullMatchesPlayed": 3,
         "goals": 0,
         "assists": 0,
@@ -355,31 +355,31 @@
         "yellowCards": 0,
         "redCards": 0,
         "captain": 0,
-        "lineupAppearanceEvidence": 5
+        "lineupAppearanceEvidence": 6
       },
       {
         "personId": 568824,
         "name": "SOPER Mark",
         "shortName": "SOPER M.",
-        "minutesPlayed": 718,
-        "matchesPlayed": 8,
-        "fullMatchesPlayed": 7,
-        "goals": 1,
+        "minutesPlayed": 808,
+        "matchesPlayed": 9,
+        "fullMatchesPlayed": 8,
+        "goals": 2,
         "assists": 0,
         "penalties": 0,
         "ownGoals": 0,
         "yellowCards": 1,
         "redCards": 0,
-        "captain": 4,
-        "lineupAppearanceEvidence": 8
+        "captain": 5,
+        "lineupAppearanceEvidence": 9
       },
       {
         "personId": 607261,
         "name": "SRI-UTTHA Alec",
         "shortName": "SRI-UTTHA A.",
-        "minutesPlayed": 568,
-        "matchesPlayed": 8,
-        "fullMatchesPlayed": 2,
+        "minutesPlayed": 658,
+        "matchesPlayed": 9,
+        "fullMatchesPlayed": 3,
         "goals": 1,
         "assists": 2,
         "penalties": 0,
@@ -387,7 +387,7 @@
         "yellowCards": 1,
         "redCards": 0,
         "captain": 0,
-        "lineupAppearanceEvidence": 8
+        "lineupAppearanceEvidence": 9
       },
       {
         "personId": 679674,
@@ -423,6 +423,222 @@
       }
     ],
     "matches": [
+      {
+        "matchId": 52416848,
+        "competitionId": 51454018,
+        "competitionName": "AUL / UCFL Division 2A",
+        "date": "2026-12-12T11:00:00.000Z",
+        "round": "15",
+        "homeTeam": "Bushy Athletic FC UCFL Division 3B",
+        "awayTeam": "York Road FC",
+        "homeGoals": 2,
+        "awayGoals": 0,
+        "teamSide": "home",
+        "goalsScored": [
+          {
+            "minute": 77,
+            "type": "GOAL",
+            "personId": 568824,
+            "playerName": "SOPER Mark",
+            "ownGoal": false
+          },
+          {
+            "minute": 90,
+            "type": "GOAL",
+            "personId": 386490,
+            "playerName": "LENAHAN Ben",
+            "ownGoal": false
+          }
+        ],
+        "goalsConceded": [],
+        "goalsConcededMissing": 0,
+        "events": [
+          {
+            "minute": 1,
+            "type": "START",
+            "personId": null,
+            "playerName": null,
+            "homeTeam": false
+          },
+          {
+            "minute": 41,
+            "type": "YELLOW",
+            "personId": 252358,
+            "playerName": "OBELE Maxim",
+            "homeTeam": false
+          },
+          {
+            "minute": null,
+            "type": "END",
+            "personId": null,
+            "playerName": null,
+            "homeTeam": false
+          },
+          {
+            "minute": 46,
+            "type": "SUBSTITUTION",
+            "personId": 229068,
+            "playerName": "DUNNE Micheal",
+            "homeTeam": true
+          },
+          {
+            "minute": 55,
+            "type": "SUBSTITUTION",
+            "personId": 765942,
+            "playerName": "N/A",
+            "homeTeam": false
+          },
+          {
+            "minute": 58,
+            "type": "YELLOW",
+            "personId": 375724,
+            "playerName": "HARMAN Luke",
+            "homeTeam": true
+          },
+          {
+            "minute": 59,
+            "type": "YELLOW",
+            "personId": 77028,
+            "playerName": "ADENIYI Toluwalase",
+            "homeTeam": false
+          },
+          {
+            "minute": 60,
+            "type": "SUBSTITUTION",
+            "personId": 422938,
+            "playerName": "DUNNE Stephen",
+            "homeTeam": true
+          },
+          {
+            "minute": 64,
+            "type": "SUBSTITUTION",
+            "personId": 190175,
+            "playerName": "BROWNE Martin",
+            "homeTeam": false
+          },
+          {
+            "minute": 68,
+            "type": "SUBSTITUTION",
+            "personId": 43314,
+            "playerName": "NEILAN Dean",
+            "homeTeam": true
+          },
+          {
+            "minute": 73,
+            "type": "SUBSTITUTION",
+            "personId": 548582,
+            "playerName": "SHEILS Kian Patrick",
+            "homeTeam": true
+          },
+          {
+            "minute": 77,
+            "type": "GOAL",
+            "personId": 568824,
+            "playerName": "SOPER Mark",
+            "homeTeam": true
+          },
+          {
+            "minute": 88,
+            "type": "YELLOW",
+            "personId": 422938,
+            "playerName": "DUNNE Stephen",
+            "homeTeam": true
+          },
+          {
+            "minute": 90,
+            "type": "GOAL",
+            "personId": 386490,
+            "playerName": "LENAHAN Ben",
+            "homeTeam": true
+          }
+        ],
+        "lineup": {
+          "starters": [
+            {
+              "personId": 285560,
+              "name": "MURPHY Daniel",
+              "shirtNumber": 1
+            },
+            {
+              "personId": 645060,
+              "name": "CARPENTER Ryan",
+              "shirtNumber": 2
+            },
+            {
+              "personId": 375724,
+              "name": "HARMAN Luke",
+              "shirtNumber": 3
+            },
+            {
+              "personId": 36024,
+              "name": "KEARNS Jamie",
+              "shirtNumber": 4
+            },
+            {
+              "personId": 564503,
+              "name": "DUNNE Mark",
+              "shirtNumber": 5
+            },
+            {
+              "personId": 249011,
+              "name": "CAREY Liam",
+              "shirtNumber": 6
+            },
+            {
+              "personId": 46556,
+              "name": "DUFFY Ian",
+              "shirtNumber": 7
+            },
+            {
+              "personId": 607261,
+              "name": "SRI-UTTHA Alec",
+              "shirtNumber": 8
+            },
+            {
+              "personId": 568824,
+              "name": "SOPER Mark",
+              "shirtNumber": 9
+            },
+            {
+              "personId": 386490,
+              "name": "LENAHAN Ben",
+              "shirtNumber": 10
+            },
+            {
+              "personId": 386492,
+              "name": "ROGERS Jack",
+              "shirtNumber": 11
+            }
+          ],
+          "substitutes": [
+            {
+              "personId": 229068,
+              "name": "DUNNE Micheal",
+              "shirtNumber": 12
+            },
+            {
+              "personId": 548582,
+              "name": "SHEILS Kian Patrick",
+              "shirtNumber": 13
+            },
+            {
+              "personId": 658488,
+              "name": "KIERNAN David",
+              "shirtNumber": 14
+            },
+            {
+              "personId": 43314,
+              "name": "NEILAN Dean",
+              "shirtNumber": 15
+            },
+            {
+              "personId": 422938,
+              "name": "DUNNE Stephen",
+              "shirtNumber": 16
+            }
+          ]
+        }
+      },
       {
         "matchId": 52416835,
         "competitionId": 51454018,
@@ -2681,8 +2897,8 @@
           }
         },
         "position": 4,
-        "played": 11,
-        "wins": 5,
+        "played": 12,
+        "wins": 6,
         "draws": 1,
         "losses": 5,
         "winsAET": 0,
@@ -2690,180 +2906,27 @@
         "lossesAP": 0,
         "goalsFor": 0,
         "goalsAgainst": 0,
-        "points": 16,
+        "points": 19,
         "negativePoints": 0,
         "highlight": false,
         "m1": {
+          "matchId": 52416850,
+          "result": "W"
+        },
+        "m2": {
           "matchId": 52416843,
           "result": "L"
         },
-        "m2": {
+        "m3": {
           "matchId": 52416837,
           "result": "W"
         },
-        "m3": {
+        "m4": {
           "matchId": 52416823,
           "result": "L"
         },
-        "m4": {
+        "m5": {
           "matchId": 52416813,
-          "result": "L"
-        },
-        "m5": {
-          "matchId": 56392073,
-          "result": "L"
-        }
-      },
-      {
-        "team": {
-          "id": 87741,
-          "fifaId": "1463SFH",
-          "name": "Ely Woodlawn FC",
-          "picture": "8fbe1676-540a-42a0-8296-c9ba06b1d9df",
-          "place": "Santry",
-          "allowDetail": true,
-          "parent": {
-            "id": 10867,
-            "fifaId": "1463SFH",
-            "name": "Ely Woodlawn FC",
-            "picture": "8fbe1676-540a-42a0-8296-c9ba06b1d9df",
-            "place": "Santry",
-            "allowDetail": true
-          }
-        },
-        "position": 5,
-        "played": 10,
-        "wins": 4,
-        "draws": 1,
-        "losses": 5,
-        "winsAET": 0,
-        "winsAP": 0,
-        "lossesAP": 0,
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "points": 13,
-        "negativePoints": 0,
-        "highlight": false,
-        "m1": {
-          "matchId": 52416845,
-          "result": "W"
-        },
-        "m2": {
-          "matchId": 52416839,
-          "result": "L"
-        },
-        "m3": {
-          "matchId": 52416828,
-          "result": "W"
-        },
-        "m4": {
-          "matchId": 52416805,
-          "result": "W"
-        },
-        "m5": {
-          "matchId": 52416795,
-          "result": "W"
-        }
-      },
-      {
-        "team": {
-          "id": 60831,
-          "fifaId": "1463X8J",
-          "name": "York Road FC",
-          "picture": "e277d662-d32a-44da-809c-f0b47ebad373",
-          "place": "Cabra",
-          "allowDetail": true,
-          "parent": {
-            "id": 12299,
-            "fifaId": "1463X8J",
-            "name": "York Road",
-            "picture": "e277d662-d32a-44da-809c-f0b47ebad373",
-            "place": "Cabra",
-            "allowDetail": true
-          }
-        },
-        "position": 6,
-        "played": 9,
-        "wins": 4,
-        "draws": 1,
-        "losses": 4,
-        "winsAET": 0,
-        "winsAP": 0,
-        "lossesAP": 0,
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "points": 13,
-        "negativePoints": 0,
-        "highlight": false,
-        "m1": {
-          "matchId": 52416847,
-          "result": "L"
-        },
-        "m2": {
-          "matchId": 52416837,
-          "result": "L"
-        },
-        "m3": {
-          "matchId": 52416826,
-          "result": "L"
-        },
-        "m4": {
-          "matchId": 52416804,
-          "result": "W"
-        },
-        "m5": {
-          "matchId": 52416795,
-          "result": "L"
-        }
-      },
-      {
-        "team": {
-          "id": 63560,
-          "fifaId": "1463TBH",
-          "name": "Mulhuddart FC AUL",
-          "picture": "40ef0bd5-3f89-4886-b890-b4a74fd1f28e",
-          "place": "Mulhuddart",
-          "allowDetail": true,
-          "parent": {
-            "id": 11501,
-            "fifaId": "1463TBH",
-            "name": "Mulhuddart FC",
-            "picture": "40ef0bd5-3f89-4886-b890-b4a74fd1f28e",
-            "place": "Mulhuddart",
-            "allowDetail": true
-          }
-        },
-        "position": 7,
-        "played": 8,
-        "wins": 4,
-        "draws": 0,
-        "losses": 4,
-        "winsAET": 0,
-        "winsAP": 0,
-        "lossesAP": 0,
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "points": 12,
-        "negativePoints": 0,
-        "highlight": false,
-        "m1": {
-          "matchId": 52416834,
-          "result": "W"
-        },
-        "m2": {
-          "matchId": 52416825,
-          "result": "L"
-        },
-        "m3": {
-          "matchId": 52416812,
-          "result": "W"
-        },
-        "m4": {
-          "matchId": 52416801,
-          "result": "L"
-        },
-        "m5": {
-          "matchId": 52416790,
           "result": "L"
         }
       },
@@ -2884,9 +2947,9 @@
             "allowDetail": true
           }
         },
-        "position": 8,
-        "played": 9,
-        "wins": 3,
+        "position": 5,
+        "played": 10,
+        "wins": 4,
         "draws": 1,
         "losses": 5,
         "winsAET": 0,
@@ -2894,28 +2957,181 @@
         "lossesAP": 0,
         "goalsFor": 0,
         "goalsAgainst": 0,
-        "points": 10,
+        "points": 13,
         "negativePoints": 0,
         "highlight": false,
         "m1": {
+          "matchId": 52416848,
+          "result": "W"
+        },
+        "m2": {
           "matchId": 52416835,
           "result": "L"
         },
-        "m2": {
+        "m3": {
           "matchId": 52416829,
           "result": "W"
         },
-        "m3": {
+        "m4": {
           "matchId": 52416823,
           "result": "W"
         },
-        "m4": {
+        "m5": {
           "matchId": 52416816,
+          "result": "L"
+        }
+      },
+      {
+        "team": {
+          "id": 87741,
+          "fifaId": "1463SFH",
+          "name": "Ely Woodlawn FC",
+          "picture": "8fbe1676-540a-42a0-8296-c9ba06b1d9df",
+          "place": "Santry",
+          "allowDetail": true,
+          "parent": {
+            "id": 10867,
+            "fifaId": "1463SFH",
+            "name": "Ely Woodlawn FC",
+            "picture": "8fbe1676-540a-42a0-8296-c9ba06b1d9df",
+            "place": "Santry",
+            "allowDetail": true
+          }
+        },
+        "position": 6,
+        "played": 11,
+        "wins": 4,
+        "draws": 1,
+        "losses": 6,
+        "winsAET": 0,
+        "winsAP": 0,
+        "lossesAP": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "points": 13,
+        "negativePoints": 0,
+        "highlight": false,
+        "m1": {
+          "matchId": 52416850,
+          "result": "L"
+        },
+        "m2": {
+          "matchId": 52416845,
+          "result": "W"
+        },
+        "m3": {
+          "matchId": 52416839,
+          "result": "L"
+        },
+        "m4": {
+          "matchId": 52416828,
+          "result": "W"
+        },
+        "m5": {
+          "matchId": 52416805,
+          "result": "W"
+        }
+      },
+      {
+        "team": {
+          "id": 63560,
+          "fifaId": "1463TBH",
+          "name": "Mulhuddart FC AUL",
+          "picture": "40ef0bd5-3f89-4886-b890-b4a74fd1f28e",
+          "place": "Mulhuddart",
+          "allowDetail": true,
+          "parent": {
+            "id": 11501,
+            "fifaId": "1463TBH",
+            "name": "Mulhuddart FC",
+            "picture": "40ef0bd5-3f89-4886-b890-b4a74fd1f28e",
+            "place": "Mulhuddart",
+            "allowDetail": true
+          }
+        },
+        "position": 7,
+        "played": 9,
+        "wins": 4,
+        "draws": 1,
+        "losses": 4,
+        "winsAET": 0,
+        "winsAP": 0,
+        "lossesAP": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "points": 13,
+        "negativePoints": 0,
+        "highlight": false,
+        "m1": {
+          "matchId": 52416851,
+          "result": "D"
+        },
+        "m2": {
+          "matchId": 52416834,
+          "result": "W"
+        },
+        "m3": {
+          "matchId": 52416825,
+          "result": "L"
+        },
+        "m4": {
+          "matchId": 52416812,
+          "result": "W"
+        },
+        "m5": {
+          "matchId": 52416801,
+          "result": "L"
+        }
+      },
+      {
+        "team": {
+          "id": 60831,
+          "fifaId": "1463X8J",
+          "name": "York Road FC",
+          "picture": "e277d662-d32a-44da-809c-f0b47ebad373",
+          "place": "Cabra",
+          "allowDetail": true,
+          "parent": {
+            "id": 12299,
+            "fifaId": "1463X8J",
+            "name": "York Road",
+            "picture": "e277d662-d32a-44da-809c-f0b47ebad373",
+            "place": "Cabra",
+            "allowDetail": true
+          }
+        },
+        "position": 8,
+        "played": 10,
+        "wins": 4,
+        "draws": 1,
+        "losses": 5,
+        "winsAET": 0,
+        "winsAP": 0,
+        "lossesAP": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "points": 13,
+        "negativePoints": 0,
+        "highlight": false,
+        "m1": {
+          "matchId": 52416848,
+          "result": "L"
+        },
+        "m2": {
+          "matchId": 52416847,
+          "result": "L"
+        },
+        "m3": {
+          "matchId": 52416837,
+          "result": "L"
+        },
+        "m4": {
+          "matchId": 52416826,
           "result": "L"
         },
         "m5": {
-          "matchId": 52416797,
-          "result": "L"
+          "matchId": 52416804,
+          "result": "W"
         }
       },
       {
@@ -2971,6 +3187,57 @@
       },
       {
         "team": {
+          "id": 63724,
+          "fifaId": "1464ULH",
+          "name": "Booterstown United FC",
+          "picture": "75e2491b-49fe-4d68-8725-cb10b12fc737",
+          "place": "Blackrock",
+          "allowDetail": true,
+          "parent": {
+            "id": 10286,
+            "fifaId": "1464ULH",
+            "name": "Booterstown United FC",
+            "picture": "75e2491b-49fe-4d68-8725-cb10b12fc737",
+            "place": "Blackrock",
+            "allowDetail": true
+          }
+        },
+        "position": 10,
+        "played": 10,
+        "wins": 1,
+        "draws": 3,
+        "losses": 6,
+        "winsAET": 0,
+        "winsAP": 0,
+        "lossesAP": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "points": 6,
+        "negativePoints": 0,
+        "highlight": false,
+        "m1": {
+          "matchId": 52416851,
+          "result": "D"
+        },
+        "m2": {
+          "matchId": 52416842,
+          "result": "W"
+        },
+        "m3": {
+          "matchId": 52416812,
+          "result": "L"
+        },
+        "m4": {
+          "matchId": 52416800,
+          "result": "L"
+        },
+        "m5": {
+          "matchId": 52416794,
+          "result": "L"
+        }
+      },
+      {
+        "team": {
           "id": 84244,
           "fifaId": "14ECGDF",
           "name": "St Teresa’s FC",
@@ -2986,7 +3253,7 @@
             "allowDetail": true
           }
         },
-        "position": 10,
+        "position": 11,
         "played": 9,
         "wins": 2,
         "draws": 0,
@@ -3018,57 +3285,6 @@
         "m5": {
           "matchId": 52416794,
           "result": "W"
-        }
-      },
-      {
-        "team": {
-          "id": 63724,
-          "fifaId": "1464ULH",
-          "name": "Booterstown United FC",
-          "picture": "75e2491b-49fe-4d68-8725-cb10b12fc737",
-          "place": "Blackrock",
-          "allowDetail": true,
-          "parent": {
-            "id": 10286,
-            "fifaId": "1464ULH",
-            "name": "Booterstown United FC",
-            "picture": "75e2491b-49fe-4d68-8725-cb10b12fc737",
-            "place": "Blackrock",
-            "allowDetail": true
-          }
-        },
-        "position": 11,
-        "played": 9,
-        "wins": 1,
-        "draws": 2,
-        "losses": 6,
-        "winsAET": 0,
-        "winsAP": 0,
-        "lossesAP": 0,
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "points": 5,
-        "negativePoints": 0,
-        "highlight": false,
-        "m1": {
-          "matchId": 52416842,
-          "result": "W"
-        },
-        "m2": {
-          "matchId": 52416812,
-          "result": "L"
-        },
-        "m3": {
-          "matchId": 52416800,
-          "result": "L"
-        },
-        "m4": {
-          "matchId": 52416794,
-          "result": "L"
-        },
-        "m5": {
-          "matchId": 52416788,
-          "result": "L"
         }
       },
       {
