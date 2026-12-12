@@ -1,16 +1,6 @@
 {
-  "generatedAt": "2026-12-11T06:24:48.480Z",
-  "upcomingFixtures": [
-    {
-      "id": 52416848,
-      "competitionId": "51454018",
-      "competitionName": "AUL / UCFL Division 2A",
-      "date": "2026-12-12T11:00:00.000Z",
-      "round": "15",
-      "opponent": "York Road FC",
-      "isHome": true
-    }
-  ],
+  "generatedAt": "2026-12-12T06:22:21.374Z",
+  "upcomingFixtures": [],
   "extraCompetitions": [
     {
       "id": "52540339",
@@ -1034,17 +1024,7 @@
           ]
         }
       ],
-      "fixtures": [
-        {
-          "id": 52416848,
-          "competitionId": "51454018",
-          "competitionName": "AUL / UCFL Division 2A",
-          "date": "2026-12-12T11:00:00.000Z",
-          "round": "15",
-          "opponent": "York Road FC",
-          "isHome": true
-        }
-      ],
+      "fixtures": [],
       "displayName": "2026/27 League (Division 2A)",
       "standings": [
         {
