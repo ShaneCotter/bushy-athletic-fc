@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-15T10:34:41.542Z",
-  "upcomingFixtures": [],
+  "generatedAt": "2026-12-16T06:20:09.192Z",
+  "upcomingFixtures": [
+    {
+      "id": 52416856,
+      "competitionId": "51454018",
+      "competitionName": "AUL / UCFL Division 2A",
+      "date": "2027-01-09T11:00:00.000Z",
+      "round": "16",
+      "opponent": "Glenmalure Rovers FC",
+      "isHome": true
+    }
+  ],
   "extraCompetitions": [
     {
       "id": "52540339",
@@ -1051,7 +1061,17 @@
           ]
         }
       ],
-      "fixtures": [],
+      "fixtures": [
+        {
+          "id": 52416856,
+          "competitionId": "51454018",
+          "competitionName": "AUL / UCFL Division 2A",
+          "date": "2027-01-09T11:00:00.000Z",
+          "round": "16",
+          "opponent": "Glenmalure Rovers FC",
+          "isHome": true
+        }
+      ],
       "displayName": "2026/27 League (Division 2A)",
       "standings": [
         {
