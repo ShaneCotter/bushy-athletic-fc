@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T03:01:49.225Z",
+  "generatedAt": "2026-12-17T18:14:39.721Z",
   "upcomingFixtures": [
     {
       "id": 52416856,
@@ -8,6 +8,15 @@
       "date": "2027-01-09T11:00:00.000Z",
       "round": "16",
       "opponent": "Glenmalure Rovers FC",
+      "isHome": true
+    },
+    {
+      "id": 52416863,
+      "competitionId": "51454018",
+      "competitionName": "AUL / UCFL Division 2A",
+      "date": "2027-01-16T11:00:00.000Z",
+      "round": "17",
+      "opponent": "St Teresa’s FC",
       "isHome": true
     }
   ],
@@ -1069,6 +1078,15 @@
           "date": "2027-01-09T11:00:00.000Z",
           "round": "16",
           "opponent": "Glenmalure Rovers FC",
+          "isHome": true
+        },
+        {
+          "id": 52416863,
+          "competitionId": "51454018",
+          "competitionName": "AUL / UCFL Division 2A",
+          "date": "2027-01-16T11:00:00.000Z",
+          "round": "17",
+          "opponent": "St Teresa’s FC",
           "isHome": true
         }
       ],
